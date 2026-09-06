@@ -54,6 +54,32 @@ python -m venv .venv
 
 同人相似度 ≈ 0.59~0.95，不同人全部 < 0.15，分离清晰。默认阈值 `MATCH_THRESHOLD = 0.4`（见 `src/face_demo/config.py`）。
 
+## 大规模统计试验（LFW，200 人 × 3 张）
+
+数据：LFW（真实人脸数据集，13233 张 / 5749 人）。协议：每人第 1 张注册（共 200 人入库），
+第 2、3 张作 probe（共 400 张），1:N 全库比对。
+
+```bash
+# 先下载 LFW parquet（188MB，hf-mirror）到 data/lfw_full.parquet，然后：
+.venv/Scripts/python scripts/benchmark_lfw.py
+# 报告: output/benchmark_lfw_report.txt, 明细: output/benchmark_lfw_probes.csv
+```
+
+| 分数分布 | Genuine(同人) | Impostor(异人最高分) |
+|---|---|---|
+| mean | 0.519 | 0.208 |
+| median | 0.524 | 0.203 |
+| p5 / p95 | 0.282 / 0.718 | 0.157 / 0.271 |
+| max | 0.836 | 0.327 |
+
+- **top-1 识别率（无阈值 argmax）= 98.0%（392/400）**
+- 阈值扫描：t=0.25 → Acc 0.990（FAR 0.125 / FRR 0.8%）；t=0.30 → Acc 0.958（FAR 0 / FRR 4.3%）
+- 默认 0.4 在 demo 精选图上合适；在 LFW 非受控图上偏严（FRR 13.8%），
+  推荐工作点 **0.25~0.30**（FAR≈0，FRR 0.8~4.3%）
+
+结论：同人/异人分数分布分离清晰（中位 0.52 vs 0.20），1:N 识别率 98%；调阈值即可在
+"少拒识（FRR）"和"零误识（FAR）"之间选择工作点。
+
 ## 模块结构
 
 ```

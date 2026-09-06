@@ -9,6 +9,7 @@ assets/images/
 output/
 registry.json
 *.sqlite3
+data/
 
 # 系统杂项
 __pycache__/
