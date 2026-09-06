@@ -8,7 +8,8 @@
 ```
 
 对应项目架构中的"手机端向量转化 + 云端匹配"链路：检测/对齐/特征在本地（`src/face_demo`），
-特征库与比对用 `registry.json` + `matcher.py` 模拟云端特征库。
+特征库用 **SQLite**（`face_db.sqlite3`，表 `face_entries(name, source, embedding BLOB)`）模拟云端
+PostgreSQL 特征库；匹配是全库余弦扫描（对应答辩口径：小规模全扫，规模化换 pgvector/FAISS 做 ANN）。
 
 ## 安装
 
@@ -61,8 +62,8 @@ src/face_demo/
 ├── detector.py     # YuNet 检测（框 + 5 关键点）
 ├── aligner.py      # 5 点 → ArcFace 模板 112×112
 ├── embedder.py     # MobileFaceNet 512 维 L2 归一化
-├── registry.py     # 注册库（JSON，模拟云端特征库）
-└── matcher.py      # 余弦相似度 + 阈值判定
+├── registry.py     # 注册库（SQLite：name + source + embedding BLOB）
+└── matcher.py      # 余弦相似度 + 阈值判定（全库扫描）
 ```
 
 > 注意：landmark 顺序与预处理口径（(x-127.5)/127.5）已在真实图片上验证，修改需回归相似度矩阵。

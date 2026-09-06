@@ -8,6 +8,7 @@ MODELS_DIR = ASSETS / "models"
 IMAGES_DIR = ASSETS / "images"
 OUTPUT_DIR = ROOT / "output"
 REGISTRY_FILE = ROOT / "registry.json"
+DB_PATH = ROOT / "face_db.sqlite3"
 
 # 模型文件名（由 scripts/download_assets.py 拉取）
 DET_MODEL = MODELS_DIR / "face_detection_yunet_2023mar.onnx"
@@ -18,6 +19,3 @@ ALIGN_SIZE = 112
 
 # 识别阈值：cosine similarity >= 该值判为同一人（M6 实测标定）
 MATCH_THRESHOLD = 0.4
-
-# 注册库文件不存在时自动创建
-REGISTRY_FILE.parent.mkdir(parents=True, exist_ok=True)

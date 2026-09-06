@@ -1,60 +1,79 @@
-"""注册库：JSON 持久化 {name: {"embedding": [...], "source": str}}。
+"""注册库：SQLite 后端，模拟云端特征库。
 
-注册库在"手机/云端"层级里对应云端特征库；这里用本地 JSON 模拟。
+表结构 face_entries(id, name, source, embedding BLOB)：
+- name     身份（逻辑主键）
+- embedding 512 维 float32 的原始字节（向量列，用于余弦检索）
+- 匹配仍是全库扫描；规模化后可换 pgvector/FAISS 做 ANN 检索（答辩口径）
 """
 
-import json
+import sqlite3
 from pathlib import Path
 
 import numpy as np
 
-from .config import REGISTRY_FILE
+from .config import DB_PATH
 
 
 class FaceRegistry:
-    def __init__(self, path: Path = REGISTRY_FILE):
+    def __init__(self, path: Path = DB_PATH):
         self.path = path
-        self._data: dict = {}
-        self.load()
-
-    def load(self) -> None:
-        if self.path.exists():
-            self._data = json.loads(self.path.read_text(encoding="utf-8"))
-
-    def save(self) -> None:
-        self.path.write_text(
-            json.dumps(self._data, ensure_ascii=False, indent=2),
-            encoding="utf-8",
+        self._conn = sqlite3.connect(str(path))
+        self._conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS face_entries (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                name TEXT NOT NULL,
+                source TEXT,
+                embedding BLOB NOT NULL
+            )
+            """
         )
+        self._conn.execute(
+            "CREATE INDEX IF NOT EXISTS idx_face_name ON face_entries(name)")
+        self._conn.commit()
+
+    def close(self) -> None:
+        self._conn.close()
 
     def enroll(self, name: str, embedding: np.ndarray, source: str = "") -> None:
-        """注册一个人脸（可多次注册同一人，匹配时取最高分）。"""
-        if name not in self._data:
-            self._data[name] = {"embeddings": [], "sources": []}
-        self._data[name]["embeddings"].append(
-            np.asarray(embedding, dtype=np.float32).tolist())
-        self._data[name]["sources"].append(source)
-        self.save()
+        """注册一个人脸样本（同一人可多条，匹配时取最高分）。"""
+        blob = np.asarray(embedding, dtype=np.float32).tobytes()
+        self._conn.execute(
+            "INSERT INTO face_entries(name, source, embedding) VALUES (?, ?, ?)",
+            (name, source, blob),
+        )
+        self._conn.commit()
 
     def names(self) -> list[str]:
-        return sorted(self._data.keys())
+        rows = self._conn.execute(
+            "SELECT DISTINCT name FROM face_entries ORDER BY name").fetchall()
+        return [r[0] for r in rows]
 
     def all_embeddings(self) -> tuple[list[str], np.ndarray]:
-        """返回 (名字列表, (N,512) 矩阵)，每条注册样本对应一行。"""
+        """返回 (每条样本的名字, (N,512) 矩阵)。"""
+        rows = self._conn.execute(
+            "SELECT name, embedding FROM face_entries ORDER BY id").fetchall()
         names: list[str] = []
         vecs: list[np.ndarray] = []
-        for name, rec in self._data.items():
-            for v in rec["embeddings"]:
-                names.append(name)
-                vecs.append(np.asarray(v, dtype=np.float32))
-        return names, np.vstack(vecs) if vecs else np.zeros((0, 512), dtype=np.float32)
+        for name, blob in rows:
+            names.append(name)
+            vecs.append(np.frombuffer(blob, dtype=np.float32))
+        mat = np.vstack(vecs) if vecs else np.zeros((0, 512), dtype=np.float32)
+        return names, mat
+
+    def count_samples(self, name: str | None = None) -> int:
+        if name is None:
+            return int(self._conn.execute(
+                "SELECT COUNT(*) FROM face_entries").fetchone()[0])
+        return int(self._conn.execute(
+            "SELECT COUNT(*) FROM face_entries WHERE name = ?", (name,)).fetchone()[0])
 
     def remove(self, name: str) -> bool:
-        if name in self._data:
-            del self._data[name]
-            self.save()
-            return True
-        return False
+        cur = self._conn.execute(
+            "DELETE FROM face_entries WHERE name = ?", (name,))
+        self._conn.commit()
+        return cur.rowcount > 0
 
     def __len__(self) -> int:
-        return len(self._data)
+        return int(self._conn.execute(
+            "SELECT COUNT(DISTINCT name) FROM face_entries").fetchone()[0])

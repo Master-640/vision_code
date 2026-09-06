@@ -89,7 +89,9 @@ def main() -> None:
     print(f"[visual] output/demo_result.jpg 已保存（{len(res)} 张脸标注）")
 
     # --- 4) 注册库内容 ---
-    print(f"[db    ] 注册库现有 {len(reg)} 人: {', '.join(reg.names())} -> registry.json")
+    print(f"[db    ] SQLite 注册库 {len(reg)} 人: {', '.join(reg.names())}"
+          f"（样本 {reg.count_samples()} 条）-> face_db.sqlite3")
+    reg.close()
 
 
 if __name__ == "__main__":

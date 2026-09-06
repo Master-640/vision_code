@@ -8,6 +8,7 @@ assets/images/
 # 运行产物
 output/
 registry.json
+*.sqlite3
 
 # 系统杂项
 __pycache__/
