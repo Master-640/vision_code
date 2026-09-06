@@ -1,0 +1,16 @@
+# venv
+.venv/
+
+# assets 由 scripts/download_assets.py 拉取，不入库
+assets/models/
+assets/images/
+
+# 运行产物
+output/
+registry.json
+
+# 系统杂项
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
