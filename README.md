@@ -24,6 +24,12 @@ GlassID 是一个可复现的 PC 端人脸识别软件原型。它保留已有�
 4. **组合根与入口**：`engine.py` 将观测、注册与判定串起来；`scripts/demo_reliable.py`
    是接口演示，`scripts/study_reliability.py` 是预注册定量实验。
 
+## 主指标与数据集口径（2026-12-17 固定）
+
+主任务是**人脸身份识别**。主指标按以下顺序报告：**①闭环 Top-1 准确率 → ②FAR → ③TAR**。时延、FPS、稳定性、mTLS、资源占用和量化收益都是保障或工程权衡指标，不能替代这三项。当前留出测试集读数为：闭环 Top-1 为 **305/306 = 99.67%**（FP32、INT8 相同）；FAR 为 **16/304 = 5.26%**（FP32）和 **12/304 = 3.95%**（INT8）；TAR 为 **303/306 = 99.02%**（FP32）和 **301/306 = 98.37%**（INT8）。
+
+**本项目没有自有网络训练集**：YuNet、MobileFaceNet 的公开预训练权重冻结，不训练、不微调。实际使用的是人物隔离的 **305 人 / 1,220 张校准集**（选阈值、INT8 静态 PTQ 校准）和 **305 人 / 1,220 张留出测试集**（只用于配置冻结后的评估）；每个身份取前 4 张，known 前 2 张建原型、后 2 张查询，unknown 不注册。完整定义、分母和划分见 [docs/main_metrics_and_data_split.md](docs/main_metrics_and_data_split.md)。
+
 ## 快速开始
 
 环境：Windows、Python 3.12；在本地运行可复用现有 `.venv`，从零安装则执行：
@@ -135,6 +141,7 @@ tests/               14 个单元/集成测试（原型均值、旧库迁移、�
 docs/prereg_glassid.md  实验前冻结的协议与判读
 docs/prereg_glassid_expanded.md  扩大复核的预注册
 docs/paper_GlassID.md   小论文式研究报告源稿
+docs/main_metrics_and_data_split.md  主指标顺序、训练/校准/测试集口径与分母
 docs/expanded_LFW_report.md  扩大复核报告（含旧 tie-break 勘误）
 docs/GlassID_小论文_审阅稿.pdf / .docx  更新后的小论文审阅稿
 docs/GlassID_LFW扩大复核报告.pdf / .docx  扩大复核报告审阅稿
