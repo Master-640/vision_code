@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 1110" width="1580" height="1110" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">
+  <rect width="1580" height="1110" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#EA580C"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#C62828"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#0D47A1"/>
+    </marker>
+    <marker id="arrow-c6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#1B5E20"/>
+    </marker>
+    <marker id="arrow-c7" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#4A148C"/>
+    </marker>
+    <marker id="arrow-c8" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#BF360C"/>
+    </marker>
+    <marker id="arrow-c9" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#37474F"/>
+    </marker>
+  </defs>
+  <path d="M 260.0,158.0 L 260.0,209.0" stroke="#0D9488" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 260.0,301.0 L 260.0,350.0" stroke="#C2410C" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 425.0,400.0 L 590.0,400.0" stroke="#15803D" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="484.5" y="382.0" width="46.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="507.5" y="394.0" font-size="19" fill="#777777" text-anchor="middle">通过</text>
+  <path d="M 260.0,450.0 L 260.0,507.0" stroke="#C2410C" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="227.5" y="460.5" width="65.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="260.0" y="472.5" font-size="19" fill="#777777" text-anchor="middle">未通过</text>
+  <path d="M 425.0,550.0 L 590.0,550.0" stroke="#0D9488" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="465.5" y="532.0" width="84.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="507.5" y="544.0" font-size="19" fill="#777777" text-anchor="middle">继续采集</text>
+  <path d="M 676.9,593.0 L 570.5,648.0" stroke="#0D9488" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 409.3,752.0 L 318.3,830.0" stroke="#C2410C" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 445.0,880.0 L 600.0,880.0" stroke="#15803D" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="499.5" y="862.0" width="46.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="522.5" y="874.0" font-size="19" fill="#777777" text-anchor="middle">通过</text>
+  <path d="M 445.0,923.5 L 600.0,960.0" stroke="#64748B" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="490.0" y="923.8" width="65.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="522.5" y="935.8" font-size="19" fill="#777777" text-anchor="middle">未通过</text>
+  <rect x="95.0" y="66.0" width="330.0" height="92.0" fill="#E6FFFA" stroke="#0D9488" stroke-width="2" rx="8"/>
+  <text x="260.0" y="107.7" font-size="22" fill="#0F172A" text-anchor="middle" font-weight="bold">第 1 帧观测</text>
+  <text x="260.0" y="131.7" font-size="22" fill="#0F172A" text-anchor="middle" font-weight="bold">检测 → 对齐 → 512 维嵌入</text>
+  <rect x="95.0" y="209.0" width="330.0" height="92.0" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" rx="8"/>
+  <text x="260.0" y="250.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">原型库余弦评分</text>
+  <text x="260.0" y="274.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">s₁, s₂, m = s₁ − s₂</text>
+  <rect x="95.0" y="350.0" width="330.0" height="100.0" fill="#FFEDD5" stroke="#C2410C" stroke-width="2" rx="8"/>
+  <text x="260.0" y="395.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">可靠性门</text>
+  <text x="260.0" y="419.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">s₁ ≥ τ  且  m ≥ γ ？</text>
+  <rect x="590.0" y="352.0" width="340.0" height="96.0" fill="#DCFCE7" stroke="#15803D" stroke-width="2" rx="8"/>
+  <text x="760.0" y="395.7" font-size="22" fill="#14532D" text-anchor="middle" font-weight="bold">IDENTIFIED</text>
+  <text x="760.0" y="419.7" font-size="22" fill="#14532D" text-anchor="middle" font-weight="bold">报出 top-1 姓名 · 1 帧</text>
+  <rect x="95.0" y="507.0" width="330.0" height="86.0" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" rx="8"/>
+  <text x="260.0" y="545.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">DEFER</text>
+  <text x="260.0" y="569.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">证据不足，暂不报姓名</text>
+  <rect x="590.0" y="507.0" width="340.0" height="86.0" fill="#E6FFFA" stroke="#0D9488" stroke-width="2" rx="8"/>
+  <text x="760.0" y="545.7" font-size="22" fill="#0F172A" text-anchor="middle" font-weight="bold">第 2 帧观测</text>
+  <text x="760.0" y="569.7" font-size="22" fill="#0F172A" text-anchor="middle" font-weight="bold">只新增一次嵌入</text>
+  <rect x="220.0" y="648.0" width="500.0" height="104.0" fill="#FFEDD5" stroke="#C2410C" stroke-width="2" rx="8"/>
+  <text x="470.0" y="695.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">证据融合 → 重打分</text>
+  <text x="470.0" y="719.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">均值嵌入先 L2 归一化，再取 top-1 / margin</text>
+  <rect x="75.0" y="830.0" width="370.0" height="100.0" fill="#FFEDD5" stroke="#C2410C" stroke-width="2" rx="8"/>
+  <text x="260.0" y="875.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">融合可靠性门</text>
+  <text x="260.0" y="899.7" font-size="22" fill="#7C2D12" text-anchor="middle" font-weight="bold">s₁ ≥ τ_f  且  m ≥ γ_f ？</text>
+  <rect x="600.0" y="834.0" width="340.0" height="92.0" fill="#DCFCE7" stroke="#15803D" stroke-width="2" rx="8"/>
+  <text x="770.0" y="875.7" font-size="22" fill="#14532D" text-anchor="middle" font-weight="bold">IDENTIFIED</text>
+  <text x="770.0" y="899.7" font-size="22" fill="#14532D" text-anchor="middle" font-weight="bold">报出 top-1 姓名 · 2 帧</text>
+  <rect x="600.0" y="954.0" width="340.0" height="92.0" fill="#F1F5F9" stroke="#64748B" stroke-width="2" rx="8"/>
+  <text x="770.0" y="995.7" font-size="22" fill="#334155" text-anchor="middle" font-weight="bold">ABSTAIN</text>
+  <text x="770.0" y="1019.7" font-size="22" fill="#334155" text-anchor="middle" font-weight="bold">不报姓名，请对方确认</text>
+  <text x="40.0" y="54.0" font-size="24" fill="#0F172A" text-anchor="start">帧预算 = 1 → 2；通过门控即结束；证据不足永不硬猜</text>
+  <text x="1150.0" y="112.0" font-size="22" fill="#475569" text-anchor="start">预先冻结的原则</text>
+  <text x="1150.0" y="166.0" font-size="21" fill="#334155" text-anchor="start">• 仅用 s₁ 与候选间隔 m</text>
+  <text x="1150.0" y="220.0" font-size="21" fill="#334155" text-anchor="start">• 阈值只在独立校准集选择</text>
+  <text x="1150.0" y="274.0" font-size="21" fill="#334155" text-anchor="start">• 未过门只表示存疑，非陌生人</text>
+  <text x="1150.0" y="328.0" font-size="21" fill="#334155" text-anchor="start">• 单帧与融合门限独立校准</text>
+  <text x="1150.0" y="450.0" font-size="23" fill="#C2410C" text-anchor="start">延迟只在不确定时发生</text>
+  <text x="1150.0" y="496.0" font-size="21" fill="#15803D" text-anchor="start">首帧通过 → 立即输出姓名</text>
+  <text x="1150.0" y="542.0" font-size="21" fill="#C2410C" text-anchor="start">首帧未过 → 请求第 2 帧</text>
+  <text x="1150.0" y="588.0" font-size="21" fill="#475569" text-anchor="start">预算耗尽 → ABSTAIN</text>
+</svg>

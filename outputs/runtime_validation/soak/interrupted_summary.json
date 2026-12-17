@@ -1,0 +1,73 @@
+{
+  "status": "interrupted_incomplete",
+  "planned_seconds": 86400.0,
+  "planned_end": "2026-12-18T21:35:46+08:00",
+  "last_window_end": "2026-12-17T21:58:27+08:00",
+  "observed_duration_s": 1362.371,
+  "observed_hours": 0.3784363888888889,
+  "completion_fraction_of_24h": 0.01576818287037037,
+  "windows": 136,
+  "total_frames": 41407,
+  "outcomes": {
+    "identified_correct": 41407,
+    "identified_wrong": 0,
+    "abstain": 0,
+    "no_face": 0,
+    "exceptions": 0
+  },
+  "latency": {
+    "frame_weighted_mean_ms": 32.880549312918106,
+    "window_p50_ms_median": 32.7915,
+    "window_p95_ms_median": 37.097449999999995,
+    "worst_window_p95_ms": 45.7821,
+    "max_single_frame_ms": 69.8583
+  },
+  "resources": {
+    "process_cpu_percent": {
+      "mean": 1036.2573529411766,
+      "min": 995.5,
+      "max": 1061.9,
+      "p95": 1056.675
+    },
+    "process_machine_cpu_percent": {
+      "mean": 86.35475,
+      "min": 82.958,
+      "max": 88.492,
+      "p95": 88.0565
+    },
+    "system_cpu_percent": {
+      "mean": 98.56470588235294,
+      "min": 91.8,
+      "max": 100.0,
+      "p95": 100.0
+    },
+    "rss_mb": {
+      "mean": 152.547375,
+      "min": 122.629,
+      "max": 254.137,
+      "p95": 254.122
+    },
+    "vms_mb": {
+      "mean": 608.7875294117648,
+      "min": 607.773,
+      "max": 609.336,
+      "p95": 609.336
+    },
+    "process_memory_percent": {
+      "mean": 0.947164705882353,
+      "min": 0.7614,
+      "max": 1.5779,
+      "p95": 1.577825
+    },
+    "system_memory_percent": {
+      "mean": 81.53750000000001,
+      "min": 74.4,
+      "max": 91.0,
+      "p95": 87.7
+    },
+    "windows_system_cpu_gt_50pct": 136,
+    "windows_process_machine_cpu_gt_50pct": 136,
+    "windows_system_memory_gt_70pct": 136
+  },
+  "note": "Process was no longer running after 136 complete windows; no Python traceback/exceptions; result.json was not produced. This is NOT a completed 24h soak."
+}

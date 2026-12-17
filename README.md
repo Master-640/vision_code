@@ -1,95 +1,156 @@
-# vision_code — 端侧人脸识别 Demo
+# GlassID — 可靠性感知的本地人脸身份解析原型
 
-本地可跑的人脸识别 demo，流程与答辩口径一致：
+GlassID 是一个可复现的 PC 端人脸识别软件原型。它保留已有开源感知主干，新增
+**原型身份库**与**可靠性感知解析器**：先看最高相似度和候选间隔，证据不足时不
+报姓名，而是按需请求第二帧；两帧后仍不可靠就返回 `ABSTAIN`。
 
-```
-输入照片 → 人脸检测(YuNet) → 5 点对齐(112×112) → MobileFaceNet 512 维特征
-→ 余弦相似度比对注册库 → 输出"是谁 + 分数"（低于阈值判为陌生人）
-```
+> 这是 CPU 上的软件原型，不是已经集成到智能眼镜的产品，也不宣称已经达到原
+> 申报书的硬件、续航或通用识别率指标。架构、预注册协议和当前证据见
+> [docs/paper_GlassID.md](docs/paper_GlassID.md) 与 [docs/prereg_glassid.md](docs/prereg_glassid.md)。
 
-对应项目架构中的"手机端向量转化 + 云端匹配"链路：检测/对齐/特征在本地（`src/face_demo`），
-特征库用 **SQLite**（`face_db.sqlite3`，表 `face_entries(name, source, embedding BLOB)`）模拟云端
-PostgreSQL 特征库；匹配是全库余弦扫描（对应答辩口径：小规模全扫，规模化换 pgvector/FAISS 做 ANN）。
+## 架构
 
-## 安装
+![GlassID architecture](figures/fig1_glassid_architecture.png)
+
+1. **冻结感知主干**：`src/face_demo/detector.py` 用 YuNet 检脸；`aligner.py` 用五点
+   相似变换对齐到 112×112；`embedder.py` 跑 MobileFaceNet ONNX，L2 归一化到 512 维。
+   三个模型权重固定，不训练、不占 GPU。
+2. **原型身份库**：`registry.py` 在 SQLite 中为每个身份保留一个归一化原型和观测
+   计数。再注册会增量并入均值；原始嵌入/来源图不落库，查询是一张“原型矩阵 ×
+   查询向量”的乘法。旧 `face_entries` 表打开时自动合并迁移并删除。
+3. **可靠性感知解析器**：`resolver.py` 用 $s_1$ 与 $m=s_1-s_2$。单帧门为
+   $s_1\ge\tau$ 且 $m\ge\gamma$；未通过则 `DEFER` 到第二帧，归一化均值融合后使用
+   独立校准的 $\tau_f,\gamma_f$。只有通过门才输出姓名，否则输出 `ABSTAIN`。
+4. **组合根与入口**：`engine.py` 将观测、注册与判定串起来；`scripts/demo_reliable.py`
+   是接口演示，`scripts/study_reliability.py` 是预注册定量实验。
+
+## 快速开始
+
+环境：Windows、Python 3.12；在本地运行可复用现有 `.venv`，从零安装则执行：
 
 ```bash
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt
-.venv/Scripts/python scripts/download_assets.py   # 拉测试图 + 模型（不入库）
+.venv/Scripts/python scripts/download_assets.py
 ```
 
-素材说明（assets/images，来自 face_recognition 官方示例）：
-- Barack Obama：obama.jpg / obama2.jpg / obama_small.jpg / obama-240p / 480p / 720p / 1080p
-- Joe Biden：biden.jpg
-- Lin-Manuel Miranda：lin-manuel-miranda.png
-- Alex Lacamoire：alex-lacamoire.png（未注册，用于"陌生人"测试）
-- two_people.jpg（双人图，测多脸标注）
-
-模型说明（assets/models）：
-- `face_detection_yunet_2023mar.onnx`：OpenCV Zoo YuNet 人脸检测（~0.2 MB）
-- `mobilefacenet.onnx`：InsightFace buffalo_s 的 w600k_mbf（~13 MB），112×112 → 512 维
-
-## 运行
+模型图片约 16 MB，由 `download_assets.py` 从 OpenCV Zoo / InsightFace / face_recognition
+官方示例下载。脚本按相对文件所在仓库定位资产；OpenCV 5 的 ONNX 导入器在本机读取
+含中文的路径失败，因此复跑时请把仓库放到纯 ASCII 路径，或直接使用附带验证日志。
 
 ```bash
-# 1) M3-M5 联测：检测 → 对齐 → 特征 → 相似度矩阵
-.venv/Scripts/python scripts/test_pipeline.py
-
-# 2) 端到端 demo：注册 Obama/Biden/Lin-Manuel → 识别新照片 → 双人图标注
-.venv/Scripts/python scripts/demo.py
+python -m unittest discover -s tests -v       # 7 个测试，含真实模型集成
+python scripts/demo_reliable.py               # 公开示例图，仅作接口冒烟
+python scripts/demo.py                        # 原始 TOP-1 基线
+python scripts/test_pipeline.py               # 原始检测/对齐/嵌入检查
 ```
 
-输出在 `output/`：`detect_*.jpg`（检测画框）、`aligned_*.jpg`（对齐人脸）、
-`demo_result.jpg`（双人图标注识别结果）。
-
-## 实测结果
-
-| 查询图 | 识别结果 | 分数 | 说明 |
-|---|---|---|---|
-| obama2.jpg | Barack Obama | 0.587 | 同人跨图 |
-| obama-240p.jpg | Barack Obama | 0.912 | 低分辨率鲁棒性 |
-| obama-1080p.jpg | Barack Obama | 0.950 | 高分辨率 |
-| alex-lacamoire.png | UNKNOWN | 0.002 | 未注册陌生人，低于阈值被拒 |
-
-同人相似度 ≈ 0.59~0.95，不同人全部 < 0.15，分离清晰。默认阈值 `MATCH_THRESHOLD = 0.4`（见 `src/face_demo/config.py`）。
-
-## 大规模统计试验（LFW，200 人 × 3 张）
-
-数据：LFW（真实人脸数据集，13233 张 / 5749 人）。协议：每人第 1 张注册（共 200 人入库），
-第 2、3 张作 probe（共 400 张），1:N 全库比对。
+`scripts/study_reliability.py` 需要 `data/lfw_full.parquet`（13233 张 / 5749 人；本机
+已有 188 MB 缓存，哈希见 `outputs/reliability/results.json`）。仓库不重新分发数据集；
+README 原先只写了从 hf-mirror 获取，未记下确切 URL，复现者需自备同名同内容 parquet。
 
 ```bash
-# 先下载 LFW parquet（188MB，hf-mirror）到 data/lfw_full.parquet，然后：
-.venv/Scripts/python scripts/benchmark_lfw.py
-# 报告: output/benchmark_lfw_report.txt, 明细: output/benchmark_lfw_probes.csv
+python scripts/study_reliability.py --parquet data/lfw_full.parquet
+python figures/generate_architecture.py
+python figures/generate_results.py
 ```
 
-| 分数分布 | Genuine(同人) | Impostor(异人最高分) |
-|---|---|---|
-| mean | 0.519 | 0.208 |
-| median | 0.524 | 0.203 |
-| p5 / p95 | 0.282 / 0.718 | 0.157 / 0.271 |
-| max | 0.836 | 0.327 |
+## 已有证据
 
-- **top-1 识别率（无阈值 argmax）= 98.0%（392/400）**
-- 阈值扫描：t=0.25 → Acc 0.990（FAR 0.125 / FRR 0.8%）；t=0.30 → Acc 0.958（FAR 0 / FRR 4.3%）
-- 默认 0.4 在 demo 精选图上合适；在 LFW 非受控图上偏严（FRR 13.8%），
-  推荐工作点 **0.25~0.30**（FAR≈0，FRR 0.8~4.3%）
+- 原始闭集协议（200 人各 1 张注册、2 张查询，1:N 无拒识）：`392/400 = 98.0%` top-1。
+  它**不是**开放集准确率或 Precision，更不是原申报书“准确率≥99%、F1≥0.98”的达标证明。
+  原 README 把阈值 0.25 时的 `FAR 0.125` 写成“FAR≈0”有误；0.25 只有 1 个误接受但
+  错误候选样本仅来自 8 个 top-1 错误，不能外推成可靠误接受率。
+- 预注册新协议（610 人各 ≥4 图；305 人校准、305 人测试；测试 153 已知 / 152 未知）：
+  2 帧嵌入共 2440 次推理，CPU 23.1 s。校准选出的 α=0.05 门限为
+  $\tau=0.275,\gamma=0.09,\tau_f=0.05,\gamma_f=0.165$。测试读数：
 
-结论：同人/异人分数分布分离清晰（中位 0.52 vs 0.20），1:N 识别率 98%；调阈值即可在
-"少拒识（FRR）"和"零误识（FAR）"之间选择工作点。
+> **勘误（2026-12-17）**：旧预注册要求并列时取更严格（阈值更大）的点，但旧
+> `choose_gate` 实际取更小阈值。下表是旧代码实际运行值，文件保持原样；按预注册
+> 文字用严格并列规则重算，RAIF-2 的 TAR 为 152/153（与基线相同），原 H3 的
+> “TAR 高于基线”点判据也不成立。差异与重算见
+> [docs/expanded_LFW_report.md](docs/expanded_LFW_report.md) 和
+> `outputs/expanded_lfw/old_tiebreak_sensitivity.json`。
 
-## 模块结构
+| 方法 | 已知正确接受 TAR | 未知误接受 FAR | 说明 |
+|---|---:|---:|---|
+| 单阈值基线（τ=0.275） | 152/153 = 99.35% | 13/152 = 8.55% | 校准目标 5%，测试超过，说明经验分位不保证迁移 |
+| RAIF-1（加间隔门） | 150/153 = 98.04% | 6/152 = 3.95% | H2 失败：更保守，召回下降 |
+| RAIF-2（延迟解析，旧代码实际值） | 153/153 = 100% | 6/152 = 3.95% | 仅比基线多 1 例；并列规则按预注册文字复核时不成立，见上方勘误 |
+| 两帧总融合（消融） | 151/153 = 98.69% | 0/152 = 0% | 更安全但更常弃权，未超过基线 |
 
+- H1（两帧提升闭集 top-1）失败：单帧与两帧都是 153/153；融合没有提升排序，只恢复了
+  一个被单帧门控挡住的正确候选。
+- α=0.01 次要操作点见 `outputs/reliability/results.json`。AUROC 从 0.99784（单相似度）
+  到 0.99796（加间隔等权），差异可忽略。旧脚本实际运行下 H3 的点估计方向通过，
+  但只多 1 例且依赖较宽松的并列取点，按预注册严格并列规则不通过；**不能称为
+  按预注册得到显著优越。**
+
+## 扩大 LFW 复核（2026-12-17）
+
+新协议在运行前冻结于 [docs/prereg_glassid_expanded.md](docs/prereg_glassid_expanded.md)，
+只增加评测，不改旧输出。结果、主图与完整解释见
+[docs/expanded_LFW_report.md](docs/expanded_LFW_report.md) 和
+[figures/fig4_expanded_lfw.png](figures/fig4_expanded_lfw.png)。
+
+| 设置（α=0.05） | 方法 | TAR | FAR |
+|---|---|---:|---:|
+| 核心 610 人，5 折×20 次人物隔离重复校准 | 单阈值基线 | 98.75% | 2.90% |
+| 同左 | RAIF-1 | 98.48% | 3.11% |
+| 同左 | RAIF-2 | 99.97% | 3.44% |
+| 同左 | 两帧总融合 | 99.52% | 0.33% |
+| 扩大 1,680 人，一次性单帧开放集 | 单阈值基线 | 94.32% | 4.20% |
+| 同左 | RAIF-1 | 94.12% | 4.12% |
+
+- **RAIF-2 不再能写成支配基线**：核心集 TAR 差 $+1.21$ pp（身份簇 95% CI
+  $[0.23,2.52]$），但 FAR 也高 $+0.54$ pp（$[-0.77,1.82]$）；预注册 R1 判 FAIL。
+  RAIF-1 对基线同时点估计略差（R2 FAIL）。两帧总融合相对基线的 FAR 低
+  $2.57$ pp（$[-4.54,-0.64]$），TAR 差 $+0.77$ pp 区间含 0：它更保守，但不是已证
+  的全面更准，且固定用两帧。
+- 扩大 1,680 人单帧实验中，RAIF-1 对基线的 TAR 差 $-0.20$ pp（$[-0.48,0.01]$）、
+  FAR 差 $-0.08$ pp（$[-0.52,0.26]$）；两者点估计都在 5% 内，但 95% 区间上界
+  超过 5%，不能当风险保证。AUROC 从 0.99321 到 0.99363，差异可忽略。
+- 额外 4,069 个单张未知身份压力集（零检测失败）：基线接受 101/4069（FAR
+  2.48%，Wilson 95% CI [2.05,3.01]%）；RAIF-1 接受 98/4069（2.41%，
+  [1.98,2.93]%）。这是当前 LFW 分布内的压力结果，不是外部跨库证明。
+- 本轮复用旧核心缓存 2,440 张并新提取 6,209 张，共 8,649 张，未下载、未训练。
+  **冻结主干的扩大证据只支持“软件架构与审慎边界”，不支持 RAIF-2 的稳健支配。**
+
+## 三项软件补齐实测（2026-12-17）
+
+协议见 [docs/prereg_emergency_20261217.md](docs/prereg_emergency_20261217.md)，三份报告的源稿在 `docs/emergency_0*_report.md`。
+
+- **运行时**：500 帧端到端（内存 BGR→判定）均值 37.46 ms、P95 76.28 ms、500/500 正确，串行 26.68 fps；随后长稳连续运行 22.7 分钟（41,407 帧全对、无应用异常），用户已确认二十多分钟足够作为本轮口径并据此收口。原申报的 24 h 未测满，不写成 24 h 长稳达标。原始数据在 `outputs/runtime_validation/`，命令为 `python scripts/runtime_validation.py latency` 或 `... soak --duration-seconds 86400`。
+- **INT8 量化**：静态 QDQ 将模型从 12.99 MiB 压到 3.51 MiB（−73.0%），留出测试集闭环 Top-1 同为 99.67%；但 CPU 单图嵌入均值 34.03→74.13 ms（+117.8%），是体积收益而非提速。只完成“量化与裁剪”中的量化部分。命令：`python scripts/quantization_eval.py --out-dir outputs/quantization_repro`，结果在 `outputs/quantization/`。
+- **本机 mTLS**：TLS 1.3，双向证书认证，30/30 合法会话通过、20/20 负例拒绝，4 MiB 双向回显 69.3 MiB/s；仅本机回环，未接入识别默认路径或真实眼镜/云端。命令：`python scripts/mtls_experiment.py run --out-dir outputs/tcp_mtls_repro --pki-dir outputs/tcp_mtls_repro/pki`，结果在 `outputs/tcp_mtls/`。
+
+三项实测的图表由 `figures/generate_emergency.py` 从原始 JSON/CSV 生成；unittest 增至 14 个并全通过（日志 `outputs/verification/emergency_unittest.log`）。这些新增测试不等于原申报摄像头/眼镜指标达标。
+
+## 文件地图
+
+```text
+src/face_demo/       检测、对齐、冻结嵌入、原型库、解析器、引擎
+scripts/             资产下载、原始基线、可靠性演示、预注册实验
+tests/               14 个单元/集成测试（原型均值、旧库迁移、门控、真实模型冒烟、扩大评测设计、新增辅助逻辑）
+docs/prereg_glassid.md  实验前冻结的协议与判读
+docs/prereg_glassid_expanded.md  扩大复核的预注册
+docs/paper_GlassID.md   小论文式研究报告源稿
+docs/expanded_LFW_report.md  扩大复核报告（含旧 tie-break 勘误）
+docs/GlassID_小论文_审阅稿.pdf / .docx  更新后的小论文审阅稿
+docs/GlassID_LFW扩大复核报告.pdf / .docx  扩大复核报告审阅稿
+figures/             四张图的 PNG/PDF/SVG 与可复现生成脚本/spec
+outputs/reliability/ 逐帧/逐身份 CSV、校准 JSON、结果 JSON、嵌入缓存
+outputs/expanded_lfw/ 扩大复核的结果、逐身份记录、探针与嵌入缓存
+outputs/verification/ 测试、旧基线回归、可靠性演示日志
+outputs/runtime_validation/ 端到端时延逐帧数据与未完成的 24 h 长稳窗口
+outputs/quantization/ INT8 模型、配置、逐查询 CSV、嵌入时延与结果 JSON
+outputs/tcp_mtls/ 本机 TLS 1.3 双向认证证据（私钥仅在本地 pki/，不归档）
 ```
-src/face_demo/
-├── config.py       # 路径 / 模型名 / 阈值
-├── detector.py     # YuNet 检测（框 + 5 关键点）
-├── aligner.py      # 5 点 → ArcFace 模板 112×112
-├── embedder.py     # MobileFaceNet 512 维 L2 归一化
-├── registry.py     # 注册库（SQLite：name + source + embedding BLOB）
-└── matcher.py      # 余弦相似度 + 阈值判定（全库扫描）
-```
 
-> 注意：landmark 顺序与预处理口径（(x-127.5)/127.5）已在真实图片上验证，修改需回归相似度矩阵。
+## 边界
+
+当前是固定 LFW 上的系统实证（核心 610、扩大 1,680、单张探针 4,069）；两帧来自
+同一人不同照片，不是连续视频；未测
+视频流时延、功耗、跨设备泛化、活体/攻击、数据库加密或真实眼镜集成。报告中的
+“端侧/眼镜”只指目标场景，当前部署为 PC 端 CPU。欲用于智能手机/眼镜还需单独
+移植、量化和真机测试。

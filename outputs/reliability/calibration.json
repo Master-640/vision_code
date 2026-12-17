@@ -1,0 +1,105 @@
+{
+  "protocol": {
+    "seed": 20261217,
+    "salt": "GlassID-2026|",
+    "min_images": 4,
+    "n_identities": 610,
+    "split_counts": {
+      "true": 153,
+      "false": 152
+    },
+    "calibration_identities": 305,
+    "test_identities": 305,
+    "calibration_known": 153,
+    "calibration_unknown": 152,
+    "test_known": 153,
+    "test_unknown": 152,
+    "embedded": 2440,
+    "failed": [],
+    "parquet_sha256": "f0f046b07a3c59cc2bdaa218000948efc5c841b61e0e728022bd6274c3f5a69e"
+  },
+  "thresholds": {
+    "alpha_0.05": {
+      "alpha": 0.05,
+      "tar_count": 152,
+      "far": 0.013157894736842105,
+      "tau": 0.275,
+      "gamma": 0.09,
+      "baseline_tar_count": 152,
+      "baseline_far": 0.046052631578947366,
+      "baseline_tau": 0.275,
+      "known_n": 153,
+      "unknown_n": 152,
+      "tau2": 0.05,
+      "gamma2": 0.165
+    },
+    "alpha_0.01": {
+      "alpha": 0.01,
+      "tar_count": 151,
+      "far": 0.006578947368421052,
+      "tau": 0.05,
+      "gamma": 0.125,
+      "baseline_tar_count": 150,
+      "baseline_far": 0.0,
+      "baseline_tau": 0.33,
+      "known_n": 153,
+      "unknown_n": 152,
+      "tau2": 0.05,
+      "gamma2": 0.165
+    }
+  },
+  "details": {
+    "alpha_0.05": {
+      "single": {
+        "alpha": 0.05,
+        "tar_count": 152,
+        "far": 0.013157894736842105,
+        "tau": 0.275,
+        "gamma": 0.09,
+        "baseline_tar_count": 152,
+        "baseline_far": 0.046052631578947366,
+        "baseline_tau": 0.275,
+        "known_n": 153,
+        "unknown_n": 152
+      },
+      "fused": {
+        "alpha": 0.05,
+        "tar_count": 153,
+        "far": 0.0,
+        "tau": 0.05,
+        "gamma": 0.165,
+        "baseline_tar_count": 153,
+        "baseline_far": 0.0,
+        "baseline_tau": 0.375,
+        "known_n": 153,
+        "unknown_n": 152
+      }
+    },
+    "alpha_0.01": {
+      "single": {
+        "alpha": 0.01,
+        "tar_count": 151,
+        "far": 0.006578947368421052,
+        "tau": 0.05,
+        "gamma": 0.125,
+        "baseline_tar_count": 150,
+        "baseline_far": 0.0,
+        "baseline_tau": 0.33,
+        "known_n": 153,
+        "unknown_n": 152
+      },
+      "fused": {
+        "alpha": 0.01,
+        "tar_count": 153,
+        "far": 0.0,
+        "tau": 0.05,
+        "gamma": 0.165,
+        "baseline_tar_count": 153,
+        "baseline_far": 0.0,
+        "baseline_tau": 0.375,
+        "known_n": 153,
+        "unknown_n": 152
+      }
+    }
+  }
+}

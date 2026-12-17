@@ -1,0 +1,288 @@
+{
+  "title": "Deferred reliability-aware resolution",
+  "canvas": {
+    "width": 1580,
+    "height": 1110
+  },
+  "style": {
+    "font_family": "Microsoft YaHei, Noto Sans SC, sans-serif",
+    "font_size": 22,
+    "bg_color": "#FFFFFF"
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "label": "第 1 帧观测\n检测 → 对齐 → 512 维嵌入",
+      "x": 260,
+      "y": 112,
+      "width": 330,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#E6FFFA",
+      "stroke": "#0D9488",
+      "text_color": "#0F172A",
+      "font_size": 22
+    },
+    {
+      "id": "score1",
+      "label": "原型库余弦评分\ns₁, s₂, m = s₁ − s₂",
+      "x": 260,
+      "y": 255,
+      "width": 330,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#FFF7ED",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "gate",
+      "label": "可靠性门\ns₁ ≥ τ  且  m ≥ γ ？",
+      "x": 260,
+      "y": 400,
+      "width": 330,
+      "height": 100,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "ok1",
+      "label": "IDENTIFIED\n报出 top-1 姓名 · 1 帧",
+      "x": 760,
+      "y": 400,
+      "width": 340,
+      "height": 96,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#15803D",
+      "text_color": "#14532D",
+      "font_size": 22
+    },
+    {
+      "id": "defer",
+      "label": "DEFER\n证据不足，暂不报姓名",
+      "x": 260,
+      "y": 550,
+      "width": 330,
+      "height": 86,
+      "shape": "rounded",
+      "fill": "#FFF7ED",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "frame2",
+      "label": "第 2 帧观测\n只新增一次嵌入",
+      "x": 760,
+      "y": 550,
+      "width": 340,
+      "height": 86,
+      "shape": "rounded",
+      "fill": "#E6FFFA",
+      "stroke": "#0D9488",
+      "text_color": "#0F172A",
+      "font_size": 22
+    },
+    {
+      "id": "fuse",
+      "label": "证据融合 → 重打分\n均值嵌入先 L2 归一化，再取 top-1 / margin",
+      "x": 470,
+      "y": 700,
+      "width": 500,
+      "height": 104,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "gate2",
+      "label": "融合可靠性门\ns₁ ≥ τ_f  且  m ≥ γ_f ？",
+      "x": 260,
+      "y": 880,
+      "width": 370,
+      "height": 100,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "known",
+      "label": "IDENTIFIED\n报出 top-1 姓名 · 2 帧",
+      "x": 770,
+      "y": 880,
+      "width": 340,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#15803D",
+      "text_color": "#14532D",
+      "font_size": 22
+    },
+    {
+      "id": "unk",
+      "label": "ABSTAIN\n不报姓名，请对方确认",
+      "x": 770,
+      "y": 1000,
+      "width": 340,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#64748B",
+      "text_color": "#334155",
+      "font_size": 22
+    }
+  ],
+  "edges": [
+    {
+      "from": "frame",
+      "to": "score1",
+      "thickness": 3,
+      "color": "#0D9488"
+    },
+    {
+      "from": "score1",
+      "to": "gate",
+      "thickness": 3,
+      "color": "#C2410C"
+    },
+    {
+      "from": "gate",
+      "to": "ok1",
+      "thickness": 3,
+      "label": "通过",
+      "color": "#15803D"
+    },
+    {
+      "from": "gate",
+      "to": "defer",
+      "thickness": 3,
+      "label": "未通过",
+      "color": "#C2410C"
+    },
+    {
+      "from": "defer",
+      "to": "frame2",
+      "thickness": 3,
+      "label": "继续采集",
+      "color": "#0D9488"
+    },
+    {
+      "from": "frame2",
+      "to": "fuse",
+      "thickness": 3,
+      "color": "#0D9488"
+    },
+    {
+      "from": "fuse",
+      "to": "gate2",
+      "thickness": 3,
+      "color": "#C2410C"
+    },
+    {
+      "from": "gate2",
+      "to": "known",
+      "thickness": 3,
+      "label": "通过",
+      "color": "#15803D"
+    },
+    {
+      "from": "gate2",
+      "to": "unk",
+      "thickness": 3,
+      "label": "未通过",
+      "color": "#64748B"
+    }
+  ],
+  "groups": [],
+  "labels": [
+    {
+      "text": "帧预算 = 1 → 2；通过门控即结束；证据不足永不硬猜",
+      "x": 40,
+      "y": 54,
+      "font_size": 24,
+      "color": "#0F172A",
+      "anchor": "start"
+    },
+    {
+      "text": "预先冻结的原则",
+      "x": 1150,
+      "y": 112,
+      "font_size": 22,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "• 仅用 s₁ 与候选间隔 m",
+      "x": 1150,
+      "y": 166,
+      "font_size": 21,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "• 阈值只在独立校准集选择",
+      "x": 1150,
+      "y": 220,
+      "font_size": 21,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "• 未过门只表示存疑，非陌生人",
+      "x": 1150,
+      "y": 274,
+      "font_size": 21,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "• 单帧与融合门限独立校准",
+      "x": 1150,
+      "y": 328,
+      "font_size": 21,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "延迟只在不确定时发生",
+      "x": 1150,
+      "y": 450,
+      "font_size": 23,
+      "color": "#C2410C",
+      "anchor": "start"
+    },
+    {
+      "text": "首帧通过 → 立即输出姓名",
+      "x": 1150,
+      "y": 496,
+      "font_size": 21,
+      "color": "#15803D",
+      "anchor": "start"
+    },
+    {
+      "text": "首帧未过 → 请求第 2 帧",
+      "x": 1150,
+      "y": 542,
+      "font_size": 21,
+      "color": "#C2410C",
+      "anchor": "start"
+    },
+    {
+      "text": "预算耗尽 → ABSTAIN",
+      "x": 1150,
+      "y": 588,
+      "font_size": 21,
+      "color": "#475569",
+      "anchor": "start"
+    }
+  ]
+}

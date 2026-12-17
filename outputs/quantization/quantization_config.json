@@ -1,0 +1,24 @@
+{
+  "created": "2026-12-17T21:20:19+08:00",
+  "source_model": "assets\\models\\mobilefacenet.onnx",
+  "source_sha256": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f",
+  "source_size_bytes": 13616099,
+  "source_opset": 11,
+  "quantized_model": "outputs\\quantization\\mobilefacenet_int8_qdq.onnx",
+  "quantized_sha256": "55d2dc98cef4dffa1ba80a9be1c407a0cf41c9cd54006d3eadc998493ad23a9a",
+  "quantized_size_bytes": 3675859,
+  "method": "ONNX Runtime static post-training quantization",
+  "quant_format": "QDQ",
+  "activation_type": "QUInt8",
+  "weight_type": "QInt8",
+  "per_channel": true,
+  "calibration_method": "MinMax",
+  "calibration_images": 1220,
+  "input_name": "input.1",
+  "input_shape": "['None', 3, 112, 112]",
+  "opset_after_upgrade": 13,
+  "quantize_seconds": 25.944,
+  "providers": [
+    "CPUExecutionProvider"
+  ]
+}

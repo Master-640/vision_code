@@ -1,0 +1,179 @@
+{
+  "note": "Post-run sensitivity audit; old outputs and old script left unchanged.",
+  "old_prereg_tie": "strict (larger tau, then larger gamma)",
+  "old_implementation_tie": "looser (smaller tau, then smaller gamma)",
+  "actual_run_thresholds": {
+    "alpha_0.05": {
+      "alpha": 0.05,
+      "tar_count": 152,
+      "far": 0.013157894736842105,
+      "tau": 0.275,
+      "gamma": 0.09,
+      "baseline_tar_count": 152,
+      "baseline_far": 0.046052631578947366,
+      "baseline_tau": 0.275,
+      "known_n": 153,
+      "unknown_n": 152,
+      "tau2": 0.05,
+      "gamma2": 0.165
+    },
+    "alpha_0.01": {
+      "alpha": 0.01,
+      "tar_count": 151,
+      "far": 0.006578947368421052,
+      "tau": 0.05,
+      "gamma": 0.125,
+      "baseline_tar_count": 150,
+      "baseline_far": 0.0,
+      "baseline_tau": 0.33,
+      "known_n": 153,
+      "unknown_n": 152,
+      "tau2": 0.05,
+      "gamma2": 0.165
+    }
+  },
+  "strict_tie_sensitivity": {
+    "alpha_0.05": {
+      "thresholds": {
+        "baseline": {
+          "tau": 0.275,
+          "gamma": 0.0,
+          "known_correct_accept": 152,
+          "unknown_accept": 7,
+          "alpha": 0.05,
+          "known_n": 153,
+          "unknown_n": 152,
+          "calibration_far": 0.046052631578947366,
+          "margin_gate": false
+        },
+        "raif1": {
+          "tau": 0.275,
+          "gamma": 0.1,
+          "known_correct_accept": 152,
+          "unknown_accept": 2,
+          "alpha": 0.05,
+          "known_n": 153,
+          "unknown_n": 152,
+          "calibration_far": 0.013157894736842105,
+          "margin_gate": true
+        },
+        "fused": {
+          "tau": 0.375,
+          "gamma": 0.205,
+          "known_correct_accept": 153,
+          "unknown_accept": 0,
+          "alpha": 0.05,
+          "known_n": 153,
+          "unknown_n": 152,
+          "calibration_far": 0.0,
+          "margin_gate": true
+        }
+      },
+      "test": {
+        "baseline": {
+          "known_correct_accept": 152,
+          "known_wrong_accept": 0,
+          "unknown_accept": 13,
+          "tar": 0.9934640522875817,
+          "far": 0.08552631578947369,
+          "precision": 0.9212121212121213
+        },
+        "raif1": {
+          "known_correct_accept": 150,
+          "known_wrong_accept": 0,
+          "unknown_accept": 2,
+          "tar": 0.9803921568627451,
+          "far": 0.013157894736842105,
+          "precision": 0.9868421052631579
+        },
+        "raif2": {
+          "known_correct_accept": 152,
+          "known_wrong_accept": 0,
+          "unknown_accept": 2,
+          "tar": 0.9934640522875817,
+          "far": 0.013157894736842105,
+          "precision": 0.987012987012987
+        },
+        "always_fused": {
+          "known_correct_accept": 149,
+          "known_wrong_accept": 0,
+          "unknown_accept": 0,
+          "tar": 0.9738562091503268,
+          "far": 0.0,
+          "precision": 1.0
+        }
+      }
+    },
+    "alpha_0.01": {
+      "thresholds": {
+        "baseline": {
+          "tau": 0.33,
+          "gamma": 0.0,
+          "known_correct_accept": 150,
+          "unknown_accept": 0,
+          "alpha": 0.01,
+          "known_n": 153,
+          "unknown_n": 152,
+          "calibration_far": 0.0,
+          "margin_gate": false
+        },
+        "raif1": {
+          "tau": 0.315,
+          "gamma": 0.135,
+          "known_correct_accept": 151,
+          "unknown_accept": 1,
+          "alpha": 0.01,
+          "known_n": 153,
+          "unknown_n": 152,
+          "calibration_far": 0.006578947368421052,
+          "margin_gate": true
+        },
+        "fused": {
+          "tau": 0.375,
+          "gamma": 0.205,
+          "known_correct_accept": 153,
+          "unknown_accept": 0,
+          "alpha": 0.01,
+          "known_n": 153,
+          "unknown_n": 152,
+          "calibration_far": 0.0,
+          "margin_gate": true
+        }
+      },
+      "test": {
+        "baseline": {
+          "known_correct_accept": 150,
+          "known_wrong_accept": 0,
+          "unknown_accept": 2,
+          "tar": 0.9803921568627451,
+          "far": 0.013157894736842105,
+          "precision": 0.9868421052631579
+        },
+        "raif1": {
+          "known_correct_accept": 146,
+          "known_wrong_accept": 0,
+          "unknown_accept": 0,
+          "tar": 0.954248366013072,
+          "far": 0.0,
+          "precision": 1.0
+        },
+        "raif2": {
+          "known_correct_accept": 151,
+          "known_wrong_accept": 0,
+          "unknown_accept": 0,
+          "tar": 0.9869281045751634,
+          "far": 0.0,
+          "precision": 1.0
+        },
+        "always_fused": {
+          "known_correct_accept": 149,
+          "known_wrong_accept": 0,
+          "unknown_accept": 0,
+          "tar": 0.9738562091503268,
+          "far": 0.0,
+          "precision": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "title": "GlassID reliability-aware identity resolution architecture",
+  "canvas": {
+    "width": 1740,
+    "height": 1210
+  },
+  "style": {
+    "font_family": "Microsoft YaHei, Noto Sans SC, sans-serif",
+    "font_size": 22,
+    "bg_color": "#FFFFFF"
+  },
+  "nodes": [
+    {
+      "id": "input",
+      "label": "输入帧",
+      "x": 118,
+      "y": 162,
+      "width": 176,
+      "height": 84,
+      "shape": "rounded",
+      "fill": "#E6FFFA",
+      "stroke": "#0D9488",
+      "text_color": "#0F172A",
+      "font_size": 22
+    },
+    {
+      "id": "detect",
+      "label": "YuNet 检测\n框 + 5 个关键点",
+      "x": 354,
+      "y": 162,
+      "width": 226,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#E6FFFA",
+      "stroke": "#0D9488",
+      "text_color": "#0F172A",
+      "font_size": 21
+    },
+    {
+      "id": "align",
+      "label": "五点对齐\n112 × 112",
+      "x": 624,
+      "y": 162,
+      "width": 206,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#E6FFFA",
+      "stroke": "#0D9488",
+      "text_color": "#0F172A",
+      "font_size": 22
+    },
+    {
+      "id": "embed",
+      "label": "MobileFaceNet\n512 维 L2 嵌入",
+      "x": 906,
+      "y": 162,
+      "width": 256,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#E6FFFA",
+      "stroke": "#0D9488",
+      "text_color": "#0F172A",
+      "font_size": 22
+    },
+    {
+      "id": "vault",
+      "label": "身份原型库 · SQLite\n每人 1 个原型 + 观测计数",
+      "x": 1350,
+      "y": 162,
+      "width": 360,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#EEF2FF",
+      "stroke": "#4F46E5",
+      "text_color": "#1E1B4B",
+      "font_size": 21
+    },
+    {
+      "id": "score",
+      "label": "① 原型相似度评分\n得到 s₁、s₂ 与间隔 m = s₁ − s₂",
+      "x": 1320,
+      "y": 360,
+      "width": 400,
+      "height": 104,
+      "shape": "rounded",
+      "fill": "#FFF7ED",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 21
+    },
+    {
+      "id": "gate1",
+      "label": "② 首帧可靠性门\ns₁ ≥ τ  且  m ≥ γ",
+      "x": 1320,
+      "y": 518,
+      "width": 400,
+      "height": 100,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 23
+    },
+    {
+      "id": "accept1",
+      "label": "IDENTIFIED\n识别成功\n仅用 1 帧",
+      "x": 1620,
+      "y": 518,
+      "width": 170,
+      "height": 112,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#15803D",
+      "text_color": "#14532D",
+      "font_size": 20
+    },
+    {
+      "id": "defer",
+      "label": "③ DEFER · 证据不足\n暂不报姓名，请求下一帧",
+      "x": 1320,
+      "y": 686,
+      "width": 400,
+      "height": 96,
+      "shape": "rounded",
+      "fill": "#FFF7ED",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "fuse",
+      "label": "④ 两帧证据融合\n归一化均值 → 重打分",
+      "x": 1040,
+      "y": 836,
+      "width": 360,
+      "height": 100,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22,
+      "sublabel": "仅首帧未过门时触发"
+    },
+    {
+      "id": "gate2",
+      "label": "⑤ 融合门\ns₁ ≥ τ_f  且  m ≥ γ_f",
+      "x": 1040,
+      "y": 1002,
+      "width": 400,
+      "height": 92,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 22
+    },
+    {
+      "id": "accept2",
+      "label": "IDENTIFIED\n识别成功\n用 2 帧",
+      "x": 806,
+      "y": 1124,
+      "width": 245,
+      "height": 94,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#15803D",
+      "text_color": "#14532D",
+      "font_size": 20
+    },
+    {
+      "id": "abstain",
+      "label": "ABSTAIN\n不输出姓名\n最多 2 帧",
+      "x": 1238,
+      "y": 1124,
+      "width": 270,
+      "height": 94,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#64748B",
+      "text_color": "#334155",
+      "font_size": 20
+    },
+    {
+      "id": "p1",
+      "label": "主干冻结 · CPU ONNX 推理\n不更新预训练权重，不占 GPU",
+      "x": 250,
+      "y": 428,
+      "width": 390,
+      "height": 86,
+      "shape": "rounded",
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "text_color": "#334155",
+      "font_size": 19
+    },
+    {
+      "id": "p2",
+      "label": "原型记忆 · 每人 1 个原型\n原始嵌入不落库，注册越多越省",
+      "x": 250,
+      "y": 548,
+      "width": 390,
+      "height": 86,
+      "shape": "rounded",
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "text_color": "#334155",
+      "font_size": 19
+    },
+    {
+      "id": "p3",
+      "label": "默认不猜 · 证据不足即弃权\n低可信才请求第 2 帧，不硬猜",
+      "x": 250,
+      "y": 668,
+      "width": 390,
+      "height": 86,
+      "shape": "rounded",
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "text_color": "#334155",
+      "font_size": 19
+    }
+  ],
+  "edges": [
+    {
+      "from": "input",
+      "to": "detect",
+      "thickness": 3,
+      "color": "#0D9488"
+    },
+    {
+      "from": "detect",
+      "to": "align",
+      "thickness": 3,
+      "color": "#0D9488"
+    },
+    {
+      "from": "align",
+      "to": "embed",
+      "thickness": 3,
+      "color": "#0D9488"
+    },
+    {
+      "from": "embed",
+      "to": "vault",
+      "thickness": 3,
+      "label": "注册观测",
+      "color": "#4F46E5"
+    },
+    {
+      "from": "embed",
+      "to": "score",
+      "thickness": 3,
+      "label": "查询嵌入",
+      "color": "#C2410C"
+    },
+    {
+      "from": "vault",
+      "to": "score",
+      "thickness": 3,
+      "label": "读取原型",
+      "color": "#4F46E5"
+    },
+    {
+      "from": "score",
+      "to": "gate1",
+      "thickness": 3,
+      "color": "#C2410C"
+    },
+    {
+      "from": "gate1",
+      "to": "accept1",
+      "thickness": 3,
+      "color": "#15803D"
+    },
+    {
+      "from": "gate1",
+      "to": "defer",
+      "thickness": 3,
+      "label": "未通过",
+      "color": "#C2410C"
+    },
+    {
+      "from": "defer",
+      "to": "fuse",
+      "thickness": 3,
+      "label": "请求第 2 帧",
+      "color": "#C2410C"
+    },
+    {
+      "from": "embed",
+      "to": "fuse",
+      "thickness": 3,
+      "label": "下一帧特征（按需）",
+      "style": "dashed",
+      "color": "#C2410C"
+    },
+    {
+      "from": "fuse",
+      "to": "gate2",
+      "thickness": 3,
+      "color": "#C2410C"
+    },
+    {
+      "from": "gate2",
+      "to": "accept2",
+      "thickness": 3,
+      "color": "#15803D"
+    },
+    {
+      "from": "gate2",
+      "to": "abstain",
+      "thickness": 3,
+      "color": "#64748B"
+    }
+  ],
+  "groups": [
+    {
+      "node_ids": [
+        "input",
+        "detect",
+        "align",
+        "embed"
+      ],
+      "fill": "#F0FDFA",
+      "stroke": "#99F6E4",
+      "padding": 28
+    },
+    {
+      "node_ids": [
+        "vault"
+      ],
+      "fill": "#F5F3FF",
+      "stroke": "#C4B5FD",
+      "padding": 24
+    },
+    {
+      "node_ids": [
+        "score",
+        "gate1",
+        "defer",
+        "fuse",
+        "gate2"
+      ],
+      "fill": "#FFFBF5",
+      "stroke": "#FED7AA",
+      "padding": 26
+    }
+  ],
+  "labels": [
+    {
+      "text": "01  感知主干 · 预训练 ONNX，权重冻结",
+      "x": 36,
+      "y": 66,
+      "font_size": 23,
+      "color": "#0F766E",
+      "anchor": "start"
+    },
+    {
+      "text": "02  身份记忆",
+      "x": 1178,
+      "y": 66,
+      "font_size": 23,
+      "color": "#4338CA",
+      "anchor": "start"
+    },
+    {
+      "text": "03  可靠性感知解析 · 本工作新增",
+      "x": 42,
+      "y": 306,
+      "font_size": 23,
+      "color": "#C2410C",
+      "anchor": "start"
+    },
+    {
+      "text": "设计不变量",
+      "x": 42,
+      "y": 372,
+      "font_size": 23,
+      "color": "#334155",
+      "anchor": "start"
+    }
+  ]
+}

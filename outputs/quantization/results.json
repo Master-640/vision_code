@@ -1,0 +1,242 @@
+{
+  "status": "completed",
+  "finished": "2026-12-17T21:25:34+08:00",
+  "scope": "Only the MobileFaceNet embedder is quantized; detector/alignment unchanged. Quantization is only one part of the application task '量化与裁剪'.",
+  "protocol": {
+    "parquet_sha256": "f0f046b07a3c59cc2bdaa218000948efc5c841b61e0e728022bd6274c3f5a69e",
+    "identities": 610,
+    "calibration_identities": 305,
+    "test_identities": 305,
+    "images": 2440,
+    "calibration_images": 1220,
+    "test_images": 1220,
+    "split": "study_reliability.build_plan, person-disjoint, fixed prior salt",
+    "queries": "per identity imgs[2:4]; gallery prototypes from imgs[0:2]",
+    "alpha": 0.05
+  },
+  "quantization": {
+    "created": "2026-12-17T21:20:19+08:00",
+    "source_model": "assets\\models\\mobilefacenet.onnx",
+    "source_sha256": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f",
+    "source_size_bytes": 13616099,
+    "source_opset": 11,
+    "quantized_model": "outputs\\quantization\\mobilefacenet_int8_qdq.onnx",
+    "quantized_sha256": "55d2dc98cef4dffa1ba80a9be1c407a0cf41c9cd54006d3eadc998493ad23a9a",
+    "quantized_size_bytes": 3675859,
+    "method": "ONNX Runtime static post-training quantization",
+    "quant_format": "QDQ",
+    "activation_type": "QUInt8",
+    "weight_type": "QInt8",
+    "per_channel": true,
+    "calibration_method": "MinMax",
+    "calibration_images": 1220,
+    "input_name": "input.1",
+    "input_shape": "['None', 3, 112, 112]",
+    "opset_after_upgrade": 13,
+    "quantize_seconds": 25.944,
+    "providers": [
+      "CPUExecutionProvider"
+    ]
+  },
+  "consistency_with_prior_fp32_cache": {
+    "old_cache_files": 2440,
+    "overlap": 2440,
+    "max_abs_diff_fp32_recomputed_vs_old_cache": 0.0,
+    "identical_within_1e-5": true
+  },
+  "embedding_fidelity": {
+    "n": 2440,
+    "cosine_mean": 0.9664499759674072,
+    "cosine_min": 0.8762127757072449,
+    "cosine_p05": 0.9505473971366882,
+    "cosine_median": 0.9677478075027466,
+    "fraction_cos_ge_0.99": 0.0
+  },
+  "top1_agreement": {
+    "calibration": {
+      "all_query_top1_same": 0.8049180327868852,
+      "known_query_top1_same": 0.9967320261437909
+    },
+    "test": {
+      "all_query_top1_same": 0.8344262295081967,
+      "known_query_top1_same": 1.0
+    }
+  },
+  "metrics": {
+    "fp32": {
+      "threshold_calibrated": {
+        "tau": 0.275,
+        "known_correct_accept": 303,
+        "unknown_accept": 14,
+        "calibration_far": 0.046052631578947366,
+        "alpha": 0.05
+      },
+      "calibration": {
+        "known_n": 306,
+        "unknown_n": 304,
+        "closed_set_top1_correct": 304,
+        "closed_set_top1": 0.9934640522875817,
+        "closed_set_top1_wilson95": [
+          0.9764862548049794,
+          0.9982057736584161
+        ],
+        "threshold_tau": 0.275,
+        "tar_correct_accept": 303,
+        "known_wrong_accept": 0,
+        "known_other": 3,
+        "unknown_accept": 14,
+        "tar": 0.9901960784313726,
+        "tar_wilson95": [
+          0.971576826097823,
+          0.9966602882697886
+        ],
+        "far": 0.046052631578947366,
+        "far_wilson95": [
+          0.027627890002655753,
+          0.0758067121548157
+        ],
+        "precision": 0.9558359621451105,
+        "coverage": 0.519672131147541
+      },
+      "test": {
+        "known_n": 306,
+        "unknown_n": 304,
+        "closed_set_top1_correct": 305,
+        "closed_set_top1": 0.9967320261437909,
+        "closed_set_top1_wilson95": [
+          0.9817240533065157,
+          0.9994228892526642
+        ],
+        "threshold_tau": 0.275,
+        "tar_correct_accept": 303,
+        "known_wrong_accept": 0,
+        "known_other": 3,
+        "unknown_accept": 16,
+        "tar": 0.9901960784313726,
+        "tar_wilson95": [
+          0.971576826097823,
+          0.9966602882697886
+        ],
+        "far": 0.05263157894736842,
+        "far_wilson95": [
+          0.03265302152391186,
+          0.08377528205156724
+        ],
+        "precision": 0.9498432601880877,
+        "coverage": 0.5229508196721312
+      }
+    },
+    "int8": {
+      "threshold_calibrated": {
+        "tau": 0.305,
+        "known_correct_accept": 302,
+        "unknown_accept": 4,
+        "calibration_far": 0.013157894736842105,
+        "alpha": 0.05
+      },
+      "calibration": {
+        "known_n": 306,
+        "unknown_n": 304,
+        "closed_set_top1_correct": 303,
+        "closed_set_top1": 0.9901960784313726,
+        "closed_set_top1_wilson95": [
+          0.971576826097823,
+          0.9966602882697886
+        ],
+        "threshold_tau": 0.305,
+        "tar_correct_accept": 302,
+        "known_wrong_accept": 0,
+        "known_other": 4,
+        "unknown_accept": 4,
+        "tar": 0.9869281045751634,
+        "tar_wilson95": [
+          0.966877031135695,
+          0.9949051691361325
+        ],
+        "far": 0.013157894736842105,
+        "far_wilson95": [
+          0.005128425527647062,
+          0.033337669539786084
+        ],
+        "precision": 0.9869281045751634,
+        "coverage": 0.5016393442622951
+      },
+      "test": {
+        "known_n": 306,
+        "unknown_n": 304,
+        "closed_set_top1_correct": 305,
+        "closed_set_top1": 0.9967320261437909,
+        "closed_set_top1_wilson95": [
+          0.9817240533065157,
+          0.9994228892526642
+        ],
+        "threshold_tau": 0.305,
+        "tar_correct_accept": 301,
+        "known_wrong_accept": 0,
+        "known_other": 5,
+        "unknown_accept": 12,
+        "tar": 0.9836601307189542,
+        "tar_wilson95": [
+          0.9623263777276142,
+          0.9930009084484291
+        ],
+        "far": 0.039473684210526314,
+        "far_wilson95": [
+          0.022722420852894686,
+          0.0677184798865691
+        ],
+        "precision": 0.9616613418530351,
+        "coverage": 0.5131147540983606
+      }
+    }
+  },
+  "efficiency": {
+    "protocol": {
+      "calls_per_model": 1000,
+      "block_calls": 100,
+      "warmup_calls_per_model": 50,
+      "order": "10 blocks of 100 calls; FP32/INT8 order alternates by block",
+      "segment": "FaceEmbedder.embed on in-memory aligned 112x112 BGR crops only",
+      "threads": "ONNX Runtime defaults (CPUExecutionProvider)"
+    },
+    "fp32": {
+      "n": 1000,
+      "mean_ms": 34.0296515,
+      "std_ms": 44.27268116033789,
+      "min_ms": 3.4309,
+      "p50_ms": 5.72495,
+      "p95_ms": 108.51483999999999,
+      "p99_ms": 187.53729199999995,
+      "max_ms": 247.065,
+      "serial_throughput_img_s": 29.386136969401523,
+      "session_init_s": 0.18352530000265688
+    },
+    "int8": {
+      "n": 1000,
+      "mean_ms": 74.1330868,
+      "std_ms": 80.58334429495767,
+      "min_ms": 14.2928,
+      "p50_ms": 22.785249999999998,
+      "p95_ms": 204.656005,
+      "p99_ms": 315.4175109999999,
+      "max_ms": 413.7267,
+      "serial_throughput_img_s": 13.48925349213976,
+      "session_init_s": 0.6405863999971189
+    }
+  },
+  "decision": {
+    "closed_set_top1_drop_pp": 0.0,
+    "size_reduction_pct": 73.0035820097959,
+    "embedding_mean_latency_change_pct": 117.84850426693323,
+    "embedding_throughput_ratio_int8_over_fp32": 0.45903459533267404,
+    "quality_gate_drop_le_1pp": true,
+    "efficiency_gate_size_or_latency_improved": true,
+    "recommend_direct_replacement": true
+  },
+  "environment": {
+    "onnx": "1.23.2",
+    "onnxruntime": "1.29.0",
+    "numpy": "2.5.2",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  }
+}

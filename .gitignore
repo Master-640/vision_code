@@ -16,3 +16,17 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# local test scratch and generated Python caches
+.test_tmp/
+
+# 本地凭据/中间缓存：私钥不入库，大体积可再生成缓存不入库
+outputs/tcp_mtls/pki/
+outputs/tcp_mtls/server.port
+outputs/tcp_mtls/server_stdout.log
+outputs/reliability/lfw480_embeddings.npz
+outputs/expanded_lfw/lfw480_embeddings.npz
+outputs/quantization/aligned_core_4.npz
+outputs/quantization/embeddings.npz
+outputs/quantization/mobilefacenet_prepared_fp32.onnx
+outputs/quantization/mobilefacenet_prepared_opset13.onnx

@@ -1,0 +1,84 @@
+{
+  "all_passed": true,
+  "checks": {
+    "protocol_populations": true,
+    "embedding_no_failures": true,
+    "per_identity_unique_and_complete": true,
+    "row_counts_per_repeat_method": true,
+    "all_repeats_present": true,
+    "csv_replays_results": true,
+    "thresholds_respect_calibration_budget": true,
+    "fold_design_disjoint_balanced_repeatable": true,
+    "singleton_count": true,
+    "singleton_0.05_baseline_count": true,
+    "singleton_0.05_raif1_count": true,
+    "singleton_0.01_baseline_count": true,
+    "singleton_0.01_raif1_count": true,
+    "old_results_still_present": true
+  },
+  "replay": {
+    "core_610:0.05:baseline": {
+      "tar": 0.9875409836065574,
+      "far": 0.02901639344262295,
+      "match": true
+    },
+    "core_610:0.05:raif1": {
+      "tar": 0.9847540983606557,
+      "far": 0.03114754098360656,
+      "match": true
+    },
+    "core_610:0.05:raif2": {
+      "tar": 0.9996721311475409,
+      "far": 0.03442622950819672,
+      "match": true
+    },
+    "core_610:0.05:always_fused": {
+      "tar": 0.9952459016393442,
+      "far": 0.003278688524590164,
+      "match": true
+    },
+    "core_610:0.01:baseline": {
+      "tar": 0.9752459016393442,
+      "far": 0.009672131147540983,
+      "match": true
+    },
+    "core_610:0.01:raif1": {
+      "tar": 0.9754098360655737,
+      "far": 0.00819672131147541,
+      "match": true
+    },
+    "core_610:0.01:raif2": {
+      "tar": 0.9991803278688525,
+      "far": 0.011475409836065573,
+      "match": true
+    },
+    "core_610:0.01:always_fused": {
+      "tar": 0.9952459016393442,
+      "far": 0.003278688524590164,
+      "match": true
+    },
+    "expanded_1680:0.05:baseline": {
+      "tar": 0.9432142857142857,
+      "far": 0.042023809523809526,
+      "match": true
+    },
+    "expanded_1680:0.05:raif1": {
+      "tar": 0.94125,
+      "far": 0.04119047619047619,
+      "match": true
+    },
+    "expanded_1680:0.01:baseline": {
+      "tar": 0.9186904761904762,
+      "far": 0.007142857142857143,
+      "match": true
+    },
+    "expanded_1680:0.01:raif1": {
+      "tar": 0.9176785714285715,
+      "far": 0.008095238095238095,
+      "match": true
+    }
+  },
+  "csv_rows": 232000,
+  "singleton_rows": 4069,
+  "old_tiebreak_audit": "looser (smaller tau, then smaller gamma)"
+}

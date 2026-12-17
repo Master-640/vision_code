@@ -4,3 +4,9 @@ onnxruntime==1.29.0
 opencv-python==5.0.0.93
 packaging==26.3
 protobuf==7.36.1
+pyarrow==25.0.1
+# 以下用于三项补齐实验（运行时测试、INT8 量化、本机 mTLS 演示）
+psutil==7.2.2
+matplotlib==3.11.2
+onnx==1.23.2
+cryptography==51.0.1

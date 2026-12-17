@@ -1,0 +1,619 @@
+{
+  "status": "completed",
+  "started": "2026-12-17T21:27:14+08:00",
+  "finished": "2026-12-17T21:27:15+08:00",
+  "port": 52268,
+  "server_return_code": 0,
+  "expected_server_events": 51,
+  "server_events": 51,
+  "server_status_ok": 31,
+  "protocol": {
+    "tls_version": "TLS 1.3 only",
+    "role": "client and server both verify the peer",
+    "hostname": "127.0.0.1",
+    "san": [
+      "localhost",
+      "127.0.0.1"
+    ],
+    "valid_sessions": 30,
+    "negative_attempts_per_kind": 5,
+    "ready": "GLASSID_MTLS_READY_V1",
+    "ping": "PING",
+    "pong": "PONG",
+    "echo_bytes_each_direction": 4194304
+  },
+  "valid_sessions": [
+    {
+      "success": true,
+      "handshake_ms": 14.2378,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.3195,
+      "session": 0
+    },
+    {
+      "success": true,
+      "handshake_ms": 9.9219,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.3872,
+      "session": 1
+    },
+    {
+      "success": true,
+      "handshake_ms": 9.9391,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2448,
+      "session": 2
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.7716,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2316,
+      "session": 3
+    },
+    {
+      "success": true,
+      "handshake_ms": 12.767,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2682,
+      "session": 4
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.6991,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2246,
+      "session": 5
+    },
+    {
+      "success": true,
+      "handshake_ms": 2.2541,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.0764,
+      "session": 6
+    },
+    {
+      "success": true,
+      "handshake_ms": 1.9939,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.0539,
+      "session": 7
+    },
+    {
+      "success": true,
+      "handshake_ms": 3.0594,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.1568,
+      "session": 8
+    },
+    {
+      "success": true,
+      "handshake_ms": 13.6235,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.316,
+      "session": 9
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.3159,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.297,
+      "session": 10
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.7326,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.3298,
+      "session": 11
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.444,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.306,
+      "session": 12
+    },
+    {
+      "success": true,
+      "handshake_ms": 11.3478,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2238,
+      "session": 13
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.9588,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2195,
+      "session": 14
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.4717,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.1584,
+      "session": 15
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.868,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.204,
+      "session": 16
+    },
+    {
+      "success": true,
+      "handshake_ms": 2.201,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.1852,
+      "session": 17
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.3139,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2323,
+      "session": 18
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.0231,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2477,
+      "session": 19
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.8581,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2428,
+      "session": 20
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.0824,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2773,
+      "session": 21
+    },
+    {
+      "success": true,
+      "handshake_ms": 11.9619,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2484,
+      "session": 22
+    },
+    {
+      "success": true,
+      "handshake_ms": 10.9703,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2308,
+      "session": 23
+    },
+    {
+      "success": true,
+      "handshake_ms": 8.9093,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2335,
+      "session": 24
+    },
+    {
+      "success": true,
+      "handshake_ms": 11.0834,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2925,
+      "session": 25
+    },
+    {
+      "success": true,
+      "handshake_ms": 9.5388,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.5376,
+      "session": 26
+    },
+    {
+      "success": true,
+      "handshake_ms": 5.1292,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.1636,
+      "session": 27
+    },
+    {
+      "success": true,
+      "handshake_ms": 12.6296,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2754,
+      "session": 28
+    },
+    {
+      "success": true,
+      "handshake_ms": 11.2168,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "ready_ok": true,
+      "pong_ok": true,
+      "roundtrip_ms": 0.2454,
+      "session": 29
+    }
+  ],
+  "valid_summary": {
+    "n": 30,
+    "passed": 30,
+    "all_passed": true,
+    "handshake_ms": {
+      "n": 30,
+      "mean_ms": 9.244133333333334,
+      "p50_ms": 9.9811,
+      "p95_ms": 13.238074999999997,
+      "p99_ms": 14.059653,
+      "min_ms": 1.9939,
+      "max_ms": 14.2378
+    },
+    "roundtrip_ms": {
+      "n": 30,
+      "mean_ms": 0.24766666666666667,
+      "p50_ms": 0.2438,
+      "p95_ms": 0.3613699999999998,
+      "p99_ms": 0.4939840000000001,
+      "min_ms": 0.0539,
+      "max_ms": 0.5376
+    },
+    "protocols": [
+      "TLSv1.3"
+    ],
+    "ciphers": [
+      "TLS_AES_256_GCM_SHA384"
+    ]
+  },
+  "echo": {
+    "ok": true,
+    "handshake_ms": 10.3048,
+    "roundtrip_seconds": 0.1154309,
+    "payload_bytes_each_direction": 4194304,
+    "echo_equal": true,
+    "sha256_payload": "8f8705bff07dcadf200f11116080cd2cae7b46c0f066a284e70ee6a2c881a41c",
+    "bidirectional_payload_mib_s": 69.30553257403346,
+    "one_way_payload_mib_s": 34.65276628701673
+  },
+  "negative": [
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: TLSV13_ALERT_CERTIFICATE_REQUIRED] tlsv13 alert certificate required (_ssl.c:2580)",
+      "kind": "missing_client_cert",
+      "attempt": 0
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "EOFError",
+      "client_error_message": "peer closed during frame",
+      "kind": "missing_client_cert",
+      "attempt": 1
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "EOFError",
+      "client_error_message": "peer closed during frame",
+      "kind": "missing_client_cert",
+      "attempt": 2
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: TLSV13_ALERT_CERTIFICATE_REQUIRED] tlsv13 alert certificate required (_ssl.c:2580)",
+      "kind": "missing_client_cert",
+      "attempt": 3
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "EOFError",
+      "client_error_message": "peer closed during frame",
+      "kind": "missing_client_cert",
+      "attempt": 4
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "EOFError",
+      "client_error_message": "peer closed during frame",
+      "kind": "untrusted_client_ca",
+      "attempt": 0
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "EOFError",
+      "client_error_message": "peer closed during frame",
+      "kind": "untrusted_client_ca",
+      "attempt": 1
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:2580)",
+      "kind": "untrusted_client_ca",
+      "attempt": 2
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "EOFError",
+      "client_error_message": "peer closed during frame",
+      "kind": "untrusted_client_ca",
+      "attempt": 3
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:2580)",
+      "kind": "untrusted_client_ca",
+      "attempt": 4
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": false,
+      "client_error_type": "ConnectionResetError",
+      "kind": "plaintext_tcp",
+      "attempt": 0
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": false,
+      "client_error_type": "ConnectionResetError",
+      "kind": "plaintext_tcp",
+      "attempt": 1
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": false,
+      "client_error_type": "ConnectionResetError",
+      "kind": "plaintext_tcp",
+      "attempt": 2
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": false,
+      "client_error_type": "ConnectionResetError",
+      "kind": "plaintext_tcp",
+      "attempt": 3
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": false,
+      "client_error_type": "ConnectionResetError",
+      "kind": "plaintext_tcp",
+      "attempt": 4
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "protocol": "TLSv1.3",
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:2580)",
+      "tamper": {
+        "app_data_tampered": true,
+        "client_finished_record_len": 1684,
+        "outer_content_type": 23,
+        "record_len": 79,
+        "flipped_byte_from_record_end": 1,
+        "xor_mask": 1,
+        "proxy_error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+      },
+      "kind": "tampered_tls_application_data",
+      "attempt": 0
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "protocol": "TLSv1.3",
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:2580)",
+      "tamper": {
+        "app_data_tampered": true,
+        "client_finished_record_len": 1684,
+        "outer_content_type": 23,
+        "record_len": 79,
+        "flipped_byte_from_record_end": 1,
+        "xor_mask": 1,
+        "proxy_error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+      },
+      "kind": "tampered_tls_application_data",
+      "attempt": 1
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "protocol": "TLSv1.3",
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:2580)",
+      "tamper": {
+        "app_data_tampered": true,
+        "client_finished_record_len": 1684,
+        "outer_content_type": 23,
+        "record_len": 79,
+        "flipped_byte_from_record_end": 1,
+        "xor_mask": 1,
+        "proxy_error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+      },
+      "kind": "tampered_tls_application_data",
+      "attempt": 2
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "protocol": "TLSv1.3",
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:2580)",
+      "tamper": {
+        "app_data_tampered": true,
+        "client_finished_record_len": 1684,
+        "outer_content_type": 23,
+        "record_len": 79,
+        "flipped_byte_from_record_end": 1,
+        "xor_mask": 1,
+        "proxy_error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+      },
+      "kind": "tampered_tls_application_data",
+      "attempt": 3
+    },
+    {
+      "rejected": true,
+      "tls_handshake_returned": true,
+      "protocol": "TLSv1.3",
+      "client_error_type": "SSLError",
+      "client_error_message": "[SSL: DECRYPTION_FAILED_OR_BAD_RECORD_MAC] decryption failed or bad record mac (_ssl.c:2580)",
+      "tamper": {
+        "app_data_tampered": true,
+        "client_finished_record_len": 1684,
+        "outer_content_type": 23,
+        "record_len": 79,
+        "flipped_byte_from_record_end": 1,
+        "xor_mask": 1,
+        "proxy_error": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+      },
+      "kind": "tampered_tls_application_data",
+      "attempt": 4
+    }
+  ],
+  "negative_summary": {
+    "n": 20,
+    "rejected": 20,
+    "all_rejected": true,
+    "by_kind": {
+      "missing_client_cert": {
+        "n": 5,
+        "rejected": 5
+      },
+      "untrusted_client_ca": {
+        "n": 5,
+        "rejected": 5
+      },
+      "plaintext_tcp": {
+        "n": 5,
+        "rejected": 5
+      },
+      "tampered_tls_application_data": {
+        "n": 5,
+        "rejected": 5
+      }
+    }
+  },
+  "server_log_summary": {
+    "handshake_ok": 36,
+    "status_ok": 31,
+    "status_counts": {
+      "exchange_error": 5,
+      "handshake_rejected": 15,
+      "ok": 31
+    },
+    "authenticated_client_cert_sha256": "dc54d49a04eecb8d204dbcdb8537eb87437dbebefc1fc3395a72d68e93a45830"
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+    "platform": "win32",
+    "loopback_only": true
+  },
+  "judgement": {
+    "valid_30_of_30": true,
+    "negative_20_of_20": true,
+    "event_accounting_ok": true,
+    "echo_ok": true,
+    "functional_closure": true
+  }
+}

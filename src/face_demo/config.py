@@ -9,6 +9,7 @@ IMAGES_DIR = ASSETS / "images"
 OUTPUT_DIR = ROOT / "output"
 REGISTRY_FILE = ROOT / "registry.json"
 DB_PATH = ROOT / "face_db.sqlite3"
+RELIABILITY_CALIBRATION = ROOT / "outputs" / "reliability" / "calibration.json"
 
 # 模型文件名（由 scripts/download_assets.py 拉取）
 DET_MODEL = MODELS_DIR / "face_detection_yunet_2023mar.onnx"

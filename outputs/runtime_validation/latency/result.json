@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "started": "2026-12-17T21:17:11+08:00",
+  "finished": "2026-12-17T21:17:30+08:00",
+  "protocol": {
+    "warmup_frames": 20,
+    "timed_frames": 500,
+    "query": "obama2.jpg",
+    "enrolled": [
+      "Barack Obama",
+      "Joe Biden",
+      "Lin-Manuel Miranda"
+    ],
+    "expected": "Barack Obama",
+    "timed_segment": "in-memory BGR image -> observe -> identify(max_frames=1)",
+    "excluded": [
+      "camera capture",
+      "file read",
+      "JPEG decode",
+      "display",
+      "glasses link"
+    ]
+  },
+  "environment": {
+    "timestamp": "2026-12-17T21:17:30+08:00",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "opencv": "5.0.0",
+    "onnxruntime": "1.29.0",
+    "numpy": "2.5.2",
+    "pyarrow": "25.0.1",
+    "psutil": "7.2.2",
+    "physical_cpus": 8,
+    "logical_cpus": 12
+  },
+  "latency": {
+    "n": 500,
+    "mean_ms": 37.4648336,
+    "std_ms": 17.093074047366407,
+    "min_ms": 23.9627,
+    "p50_ms": 32.293549999999996,
+    "p90_ms": 53.7861,
+    "p95_ms": 76.28085999999998,
+    "p99_ms": 109.46962099999988,
+    "max_ms": 153.4413,
+    "sum_ms": 18732.4168,
+    "serial_fps_from_latency_sum": 26.691697357492068,
+    "serial_fps_from_wall": 26.683102319284252,
+    "serial_wall_s": 18.73845079995226
+  },
+  "outcomes": {
+    "identified_correct": 500,
+    "identified_wrong": 0,
+    "abstain": 0,
+    "no_face": 0
+  }
+}

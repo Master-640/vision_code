@@ -1,0 +1,45 @@
+{
+  "created": "2026-12-17T21:27:14+08:00",
+  "ca": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\ca.pem",
+  "server_cert": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\server.pem",
+  "server_key": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\server.key",
+  "client_cert": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\client.pem",
+  "client_key": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\client.key",
+  "rogue_client_cert": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\rogue_client.pem",
+  "rogue_client_key": "D:\\code_in_vscode\\vision_code\\outputs\\tcp_mtls\\pki\\rogue_client.key",
+  "certificates": [
+    {
+      "role": "local-demo-root-ca",
+      "subject": "CN=GlassID Local Demo Root CA",
+      "issuer": "CN=GlassID Local Demo Root CA",
+      "sha256_fingerprint": "ded47c992908c4eb30a48230a284ba1aaee6f2855fa03557c58f3d637f68e090",
+      "not_before_utc": "2026-12-17T13:22:13+00:00",
+      "not_after_utc": "2027-01-16T13:27:13+00:00"
+    },
+    {
+      "role": "server",
+      "subject": "CN=glassid-local-server",
+      "issuer": "CN=GlassID Local Demo Root CA",
+      "sha256_fingerprint": "717cb182c99c7c613210011413ea1736879ab10fa470b0f30ddab935e757c2eb",
+      "not_before_utc": "2026-12-17T13:22:13+00:00",
+      "not_after_utc": "2027-01-16T13:27:13+00:00"
+    },
+    {
+      "role": "trusted-client",
+      "subject": "CN=glassid-local-client",
+      "issuer": "CN=GlassID Local Demo Root CA",
+      "sha256_fingerprint": "dc54d49a04eecb8d204dbcdb8537eb87437dbebefc1fc3395a72d68e93a45830",
+      "not_before_utc": "2026-12-17T13:22:13+00:00",
+      "not_after_utc": "2027-01-16T13:27:13+00:00"
+    },
+    {
+      "role": "untrusted-client",
+      "subject": "CN=glassid-local-client-rogue",
+      "issuer": "CN=GlassID Untrusted Test CA",
+      "sha256_fingerprint": "3590854c8ba8c37a1a63784ed52ad41d0c6a7c94d16d16cb2648025f9d5ffc5c",
+      "not_before_utc": "2026-12-17T13:22:13+00:00",
+      "not_after_utc": "2027-01-16T13:27:13+00:00"
+    }
+  ],
+  "install_note": "disposable localhost demo keys; never trust or deploy these in production"
+}
