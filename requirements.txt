@@ -10,3 +10,5 @@ psutil==7.2.2
 matplotlib==3.11.2
 onnx==1.23.2
 cryptography==51.0.1
+# FAR 探索的数据下载（仅下载原始 AgeDB 的 metadata 与入选图）
+huggingface_hub==2.8.0

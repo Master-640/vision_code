@@ -1,0 +1,711 @@
+{
+  "status": "completed",
+  "seed": 20261218,
+  "bootstrap": 2000,
+  "protocol": {
+    "prereg": "docs/prereg_far_exploration_20261218.md",
+    "data": {
+      "metadata_rows": 16488,
+      "age_identities": 567,
+      "lfw_name_matches_removed": 138,
+      "eligible_ge6": 426,
+      "selected_images": 2556
+    },
+    "models": {
+      "fp32": "assets\\models\\mobilefacenet.onnx",
+      "int8": "outputs\\quantization\\mobilefacenet_int8_qdq.onnx"
+    },
+    "candidate_order": [
+      "B0",
+      "B1",
+      "B1b",
+      "B2",
+      "B3"
+    ]
+  },
+  "models": {
+    "fp32": {
+      "single_frame_top1": {
+        "test_correct": 285,
+        "test_n": 428,
+        "test_top1": 0.6658878504672897,
+        "test_top1_wilson95": [
+          0.6199007753709371,
+          0.7089236047332439
+        ]
+      },
+      "rules": [
+        {
+          "id": "B0",
+          "name": "单帧单阈值基线",
+          "alpha": 0.05,
+          "tau": 0.42,
+          "unit": "single_frame",
+          "calibration": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 290,
+            "closed_set_top1": 0.677570093457944,
+            "closed_set_top1_wilson95": [
+              0.631878253390259,
+              0.720102773200132
+            ],
+            "correct_accept": 150,
+            "known_wrong_accept": 15,
+            "unknown_accept": 21,
+            "tar": 0.35046728971962615,
+            "tar_wilson95": [
+              0.30677804869916253,
+              0.39681687627735013
+            ],
+            "far": 0.049528301886792456,
+            "far_wilson95": [
+              0.032619822527458445,
+              0.07452607901058306
+            ],
+            "tau": 0.42
+          },
+          "test": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 285,
+            "closed_set_top1": 0.6658878504672897,
+            "closed_set_top1_wilson95": [
+              0.6199007753709371,
+              0.7089236047332439
+            ],
+            "correct_accept": 159,
+            "known_wrong_accept": 24,
+            "unknown_accept": 12,
+            "tar": 0.37149532710280375,
+            "tar_wilson95": [
+              0.3270501408949304,
+              0.4182267477567602
+            ],
+            "far": 0.02830188679245283,
+            "far_wilson95": [
+              0.016262620646061078,
+              0.04881162180214991
+            ],
+            "tau": 0.42
+          },
+          "promising": false
+        },
+        {
+          "id": "B1",
+          "name": "严格单阈值",
+          "alpha": 0.01,
+          "tau": 0.47,
+          "unit": "single_frame",
+          "calibration": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 290,
+            "closed_set_top1": 0.677570093457944,
+            "closed_set_top1_wilson95": [
+              0.631878253390259,
+              0.720102773200132
+            ],
+            "correct_accept": 81,
+            "known_wrong_accept": 5,
+            "unknown_accept": 4,
+            "tar": 0.18925233644859812,
+            "tar_wilson95": [
+              0.15496886521108286,
+              0.22906433825573272
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0036746267893276036,
+              0.024002585356811823
+            ],
+            "tau": 0.47
+          },
+          "test": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 285,
+            "closed_set_top1": 0.6658878504672897,
+            "closed_set_top1_wilson95": [
+              0.6199007753709371,
+              0.7089236047332439
+            ],
+            "correct_accept": 112,
+            "known_wrong_accept": 7,
+            "unknown_accept": 3,
+            "tar": 0.2616822429906542,
+            "tar_wilson95": [
+              0.22229133920693395,
+              0.30531307247438316
+            ],
+            "far": 0.007075471698113208,
+            "far_wilson95": [
+              0.0024091574545238373,
+              0.020593425903856644
+            ],
+            "tau": 0.47
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": -13.551401869158877,
+            "delta_far_pp": -3.0660377358490565,
+            "delta_tar_ci95_pp": [
+              -15.771028037383179,
+              -11.214953271028037
+            ],
+            "delta_far_ci95_pp": [
+              -4.363207547169811,
+              -1.8867924528301887
+            ]
+          }
+        },
+        {
+          "id": "B1b",
+          "name": "更严格单阈值",
+          "alpha": 0.005,
+          "tau": 0.48,
+          "unit": "single_frame",
+          "calibration": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 290,
+            "closed_set_top1": 0.677570093457944,
+            "closed_set_top1_wilson95": [
+              0.631878253390259,
+              0.720102773200132
+            ],
+            "correct_accept": 70,
+            "known_wrong_accept": 4,
+            "unknown_accept": 2,
+            "tar": 0.16355140186915887,
+            "tar_wilson95": [
+              0.1315316248456517,
+              0.20155695635150203
+            ],
+            "far": 0.0047169811320754715,
+            "far_wilson95": [
+              0.0012945208940232517,
+              0.01703343367659828
+            ],
+            "tau": 0.48
+          },
+          "test": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 285,
+            "closed_set_top1": 0.6658878504672897,
+            "closed_set_top1_wilson95": [
+              0.6199007753709371,
+              0.7089236047332439
+            ],
+            "correct_accept": 98,
+            "known_wrong_accept": 4,
+            "unknown_accept": 1,
+            "tar": 0.22897196261682243,
+            "tar_wilson95": [
+              0.19168071710344992,
+              0.2710850844164795
+            ],
+            "far": 0.0023584905660377358,
+            "far_wilson95": [
+              0.0004164528882086129,
+              0.013236872894653976
+            ],
+            "tau": 0.48
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": -16.47196261682243,
+            "delta_far_pp": -3.5377358490566038,
+            "delta_tar_ci95_pp": [
+              -19.042056074766357,
+              -13.901869158878505
+            ],
+            "delta_far_ci95_pp": [
+              -4.952830188679245,
+              -2.240566037735849
+            ]
+          }
+        },
+        {
+          "id": "B2",
+          "name": "两帧平均融合",
+          "alpha": 0.01,
+          "tau": 0.49,
+          "unit": "two_query_pair",
+          "calibration": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 92,
+            "closed_set_top1": 0.8598130841121495,
+            "closed_set_top1_wilson95": [
+              0.7815182005609461,
+              0.9131677122666834
+            ],
+            "correct_accept": 45,
+            "known_wrong_accept": 0,
+            "unknown_accept": 1,
+            "tar": 0.4205607476635514,
+            "tar_wilson95": [
+              0.3313727075937229,
+              0.5152550778858915
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0016672717027588907,
+              0.051513548029704405
+            ],
+            "tau": 0.49
+          },
+          "test": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 81,
+            "closed_set_top1": 0.7570093457943925,
+            "closed_set_top1_wilson95": [
+              0.6677627943120699,
+              0.828441429136237
+            ],
+            "correct_accept": 53,
+            "known_wrong_accept": 2,
+            "unknown_accept": 1,
+            "tar": 0.4953271028037383,
+            "tar_wilson95": [
+              0.402410704021837,
+              0.5885674010063757
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0016672717027588907,
+              0.051513548029704405
+            ],
+            "tau": 0.49
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": 9.69626168224299,
+            "delta_far_pp": -2.94811320754717,
+            "delta_tar_ci95_pp": [
+              4.789719626168224,
+              15.070093457943926
+            ],
+            "delta_far_ci95_pp": [
+              -4.481132075471698,
+              -1.650943396226415
+            ]
+          }
+        },
+        {
+          "id": "B3",
+          "name": "两帧一致确认",
+          "alpha": 0.01,
+          "tau": 0.39,
+          "unit": "two_query_pair",
+          "calibration": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 51,
+            "closed_set_top1": 0.4766355140186916,
+            "closed_set_top1_wilson95": [
+              0.384461146514527,
+              0.5704293786265361
+            ],
+            "correct_accept": 23,
+            "known_wrong_accept": 0,
+            "unknown_accept": 1,
+            "tar": 0.21495327102803738,
+            "tar_wilson95": [
+              0.1477222464053879,
+              0.30194216031558097
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0016672717027588907,
+              0.051513548029704405
+            ],
+            "tau": 0.39
+          },
+          "test": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 57,
+            "closed_set_top1": 0.5327102803738317,
+            "closed_set_top1_wilson95": [
+              0.4386868443759583,
+              0.6244664204265534
+            ],
+            "correct_accept": 27,
+            "known_wrong_accept": 0,
+            "unknown_accept": 0,
+            "tar": 0.2523364485981308,
+            "tar_wilson95": [
+              0.17960432348612343,
+              0.34223524300914465
+            ],
+            "far": 0.0,
+            "far_wilson95": [
+              0.0,
+              0.034972758573472214
+            ],
+            "tau": 0.39
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": -12.733644859813085,
+            "delta_far_pp": -3.4198113207547167,
+            "delta_tar_ci95_pp": [
+              -17.289719626168225,
+              -8.177570093457943
+            ],
+            "delta_far_ci95_pp": [
+              -4.834905660377359,
+              -2.1226415094339623
+            ]
+          }
+        }
+      ]
+    },
+    "int8": {
+      "single_frame_top1": {
+        "test_correct": 273,
+        "test_n": 428,
+        "test_top1": 0.6378504672897196,
+        "test_top1_wilson95": [
+          0.5912772547007256,
+          0.6819711738365516
+        ]
+      },
+      "rules": [
+        {
+          "id": "B0",
+          "name": "单帧单阈值基线",
+          "alpha": 0.05,
+          "tau": 0.41,
+          "unit": "single_frame",
+          "calibration": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 283,
+            "closed_set_top1": 0.6612149532710281,
+            "closed_set_top1_wilson95": [
+              0.615118325438138,
+              0.7044433960715593
+            ],
+            "correct_accept": 143,
+            "known_wrong_accept": 16,
+            "unknown_accept": 20,
+            "tar": 0.3341121495327103,
+            "tar_wilson95": [
+              0.29107639526675605,
+              0.3800992246290628
+            ],
+            "far": 0.04716981132075472,
+            "far_wilson95": [
+              0.030739859843520876,
+              0.07173141290676169
+            ],
+            "tau": 0.41
+          },
+          "test": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 273,
+            "closed_set_top1": 0.6378504672897196,
+            "closed_set_top1_wilson95": [
+              0.5912772547007256,
+              0.6819711738365516
+            ],
+            "correct_accept": 158,
+            "known_wrong_accept": 26,
+            "unknown_accept": 10,
+            "tar": 0.3691588785046729,
+            "tar_wilson95": [
+              0.32479310661924177,
+              0.41585245273520677
+            ],
+            "far": 0.02358490566037736,
+            "far_wilson95": [
+              0.012860322927153087,
+              0.04286466194554002
+            ],
+            "tau": 0.41
+          },
+          "promising": false
+        },
+        {
+          "id": "B1",
+          "name": "严格单阈值",
+          "alpha": 0.01,
+          "tau": 0.49,
+          "unit": "single_frame",
+          "calibration": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 283,
+            "closed_set_top1": 0.6612149532710281,
+            "closed_set_top1_wilson95": [
+              0.615118325438138,
+              0.7044433960715593
+            ],
+            "correct_accept": 46,
+            "known_wrong_accept": 2,
+            "unknown_accept": 4,
+            "tar": 0.10747663551401869,
+            "tar_wilson95": [
+              0.08154896822821016,
+              0.14038770983513593
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0036746267893276036,
+              0.024002585356811823
+            ],
+            "tau": 0.49
+          },
+          "test": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 273,
+            "closed_set_top1": 0.6378504672897196,
+            "closed_set_top1_wilson95": [
+              0.5912772547007256,
+              0.6819711738365516
+            ],
+            "correct_accept": 73,
+            "known_wrong_accept": 2,
+            "unknown_accept": 1,
+            "tar": 0.1705607476635514,
+            "tar_wilson95": [
+              0.13789582465164413,
+              0.20908674443723557
+            ],
+            "far": 0.0023584905660377358,
+            "far_wilson95": [
+              0.0004164528882086129,
+              0.013236872894653976
+            ],
+            "tau": 0.49
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": -21.261682242990652,
+            "delta_far_pp": -2.94811320754717,
+            "delta_tar_ci95_pp": [
+              -23.948598130841123,
+              -18.574766355140188
+            ],
+            "delta_far_ci95_pp": [
+              -4.363207547169811,
+              -1.7688679245283019
+            ]
+          }
+        },
+        {
+          "id": "B1b",
+          "name": "更严格单阈值",
+          "alpha": 0.005,
+          "tau": 0.505,
+          "unit": "single_frame",
+          "calibration": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 283,
+            "closed_set_top1": 0.6612149532710281,
+            "closed_set_top1_wilson95": [
+              0.615118325438138,
+              0.7044433960715593
+            ],
+            "correct_accept": 37,
+            "known_wrong_accept": 0,
+            "unknown_accept": 2,
+            "tar": 0.08644859813084112,
+            "tar_wilson95": [
+              0.0633680616492449,
+              0.1168866527389233
+            ],
+            "far": 0.0047169811320754715,
+            "far_wilson95": [
+              0.0012945208940232517,
+              0.01703343367659828
+            ],
+            "tau": 0.505
+          },
+          "test": {
+            "known_n": 428,
+            "unknown_n": 424,
+            "closed_set_top1_correct": 273,
+            "closed_set_top1": 0.6378504672897196,
+            "closed_set_top1_wilson95": [
+              0.5912772547007256,
+              0.6819711738365516
+            ],
+            "correct_accept": 56,
+            "known_wrong_accept": 2,
+            "unknown_accept": 0,
+            "tar": 0.1308411214953271,
+            "tar_wilson95": [
+              0.10215001404418605,
+              0.16609995699157987
+            ],
+            "far": 0.0,
+            "far_wilson95": [
+              0.0,
+              0.008978696995103645
+            ],
+            "tau": 0.505
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": -24.299065420560748,
+            "delta_far_pp": -3.30188679245283,
+            "delta_tar_ci95_pp": [
+              -27.2196261682243,
+              -21.49240654205609
+            ],
+            "delta_far_ci95_pp": [
+              -4.834905660377359,
+              -2.0047169811320753
+            ]
+          }
+        },
+        {
+          "id": "B2",
+          "name": "两帧平均融合",
+          "alpha": 0.01,
+          "tau": 0.465,
+          "unit": "two_query_pair",
+          "calibration": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 91,
+            "closed_set_top1": 0.8504672897196262,
+            "closed_set_top1_wilson95": [
+              0.7708304349721777,
+              0.9058116879118769
+            ],
+            "correct_accept": 49,
+            "known_wrong_accept": 0,
+            "unknown_accept": 1,
+            "tar": 0.45794392523364486,
+            "tar_wilson95": [
+              0.3666376045158097,
+              0.5521653407381039
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0016672717027588907,
+              0.051513548029704405
+            ],
+            "tau": 0.465
+          },
+          "test": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 80,
+            "closed_set_top1": 0.7476635514018691,
+            "closed_set_top1_wilson95": [
+              0.6577647569908553,
+              0.8203956765138767
+            ],
+            "correct_accept": 53,
+            "known_wrong_accept": 6,
+            "unknown_accept": 1,
+            "tar": 0.4953271028037383,
+            "tar_wilson95": [
+              0.402410704021837,
+              0.5885674010063757
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0016672717027588907,
+              0.051513548029704405
+            ],
+            "tau": 0.465
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": 12.5,
+            "delta_far_pp": -2.5943396226415096,
+            "delta_tar_ci95_pp": [
+              7.476635514018691,
+              17.640186915887853
+            ],
+            "delta_far_ci95_pp": [
+              -4.127358490566038,
+              -1.179245283018868
+            ]
+          }
+        },
+        {
+          "id": "B3",
+          "name": "两帧一致确认",
+          "alpha": 0.01,
+          "tau": 0.355,
+          "unit": "two_query_pair",
+          "calibration": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 53,
+            "closed_set_top1": 0.4953271028037383,
+            "closed_set_top1_wilson95": [
+              0.402410704021837,
+              0.5885674010063757
+            ],
+            "correct_accept": 30,
+            "known_wrong_accept": 0,
+            "unknown_accept": 1,
+            "tar": 0.2803738317757009,
+            "tar_wilson95": [
+              0.2040180222120727,
+              0.3719529141139197
+            ],
+            "far": 0.009433962264150943,
+            "far_wilson95": [
+              0.0016672717027588907,
+              0.051513548029704405
+            ],
+            "tau": 0.355
+          },
+          "test": {
+            "known_n": 107,
+            "unknown_n": 106,
+            "closed_set_top1_correct": 53,
+            "closed_set_top1": 0.4953271028037383,
+            "closed_set_top1_wilson95": [
+              0.402410704021837,
+              0.5885674010063757
+            ],
+            "correct_accept": 36,
+            "known_wrong_accept": 1,
+            "unknown_accept": 2,
+            "tar": 0.3364485981308411,
+            "tar_wilson95": [
+              0.2539726954082616,
+              0.4302609805791796
+            ],
+            "far": 0.018867924528301886,
+            "far_wilson95": [
+              0.0051896087795957335,
+              0.06619927211185865
+            ],
+            "tau": 0.355
+          },
+          "promising": false,
+          "delta_vs_B0": {
+            "delta_tar_pp": -4.322429906542056,
+            "delta_far_pp": -2.1226415094339623,
+            "delta_tar_ci95_pp": [
+              -9.579439252336448,
+              1.0514018691588785
+            ],
+            "delta_far_ci95_pp": [
+              -3.891509433962264,
+              -0.2329009433962425
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "finished": "2026-12-18T10:25:54+08:00"
+}

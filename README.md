@@ -134,6 +134,10 @@ python figures/generate_results.py
 
 三项实测的图表由 `figures/generate_emergency.py` 从原始 JSON/CSV 生成；unittest 增至 14 个并全通过（日志 `outputs/verification/emergency_unittest.log`）。这些新增测试不等于原申报摄像头/眼镜指标达标。
 
+## FAR 降低初探（2026-12-18，探索性）
+
+为回应“FAR 4%–5% 能否降下来”，另取 AgeDB 做独立人物隔离留出探索（排除与 LFW 同名的 138 个身份后 426 人；校准/测试各 213 人），预注册了固定阈值和两帧规则。完整口径、图表与限制见 [docs/far_exploration_report_20261218.md](docs/far_exploration_report_20261218.md)。结论：**没有候选达到预设的 FAR≤1%、TAR≥95% 门槛，不能替换上述主结果。** 唯一稳定的相对正信号是“两帧平均融合 B2”：FP32 留出 TAR 85.98%→91.59%、FAR 8.96%→1.89%；INT8 TAR 85.05%→89.72%、FAR 8.25%→2.83%。这些是另一数据集的探索性读数，不能与 LFW 主表拼口径。
+
 ## 文件地图
 
 ```text
@@ -144,6 +148,7 @@ docs/prereg_glassid.md  实验前冻结的协议与判读
 docs/prereg_glassid_expanded.md  扩大复核的预注册
 docs/paper_GlassID.md   小论文式研究报告源稿
 docs/main_metrics_and_data_split.md  主指标顺序、训练/校准/测试集口径与分母
+docs/far_exploration_report_20261218.md  FAR 降低初探的本地报告（AgeDB，未达预设门槛）
 docs/expanded_LFW_report.md  扩大复核报告（含旧 tie-break 勘误）
 docs/GlassID_小论文_审阅稿.pdf / .docx  更新后的小论文审阅稿
 docs/GlassID_LFW扩大复核报告.pdf / .docx  扩大复核报告审阅稿

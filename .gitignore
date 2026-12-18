@@ -30,3 +30,7 @@ outputs/quantization/aligned_core_4.npz
 outputs/quantization/embeddings.npz
 outputs/quantization/mobilefacenet_prepared_fp32.onnx
 outputs/quantization/mobilefacenet_prepared_opset13.onnx
+
+# FAR 探索的可重算嵌入缓存（逐查询结果与图已保留）
+outputs/far_exploration_20261218_aligned/embeddings_*.npz
+outputs/far_exploration_20261218_direct_resize/embeddings_*.npz
