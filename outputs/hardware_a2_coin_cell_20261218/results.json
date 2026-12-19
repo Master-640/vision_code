@@ -1,0 +1,100 @@
+{
+  "status": "finished",
+  "created": "2026-12-18T20:21:11+08:00",
+  "prereg": "docs/prereg_hardware_a2_coin_cell_20261218.md",
+  "prereg_sha256": "0c1c4bd0071b2c5b585e6b9e4f769c7a6f6861d28b188eac91d28f8a48ea50e1",
+  "render_sha256": "e1310969f24aa696791e2242bbd7c806a557b864a57c24f6b7fb1b2f13e0c217",
+  "scope": "10 min window; Energizer handbook typical CR2032 quasi-static pulse/buffer model; not hardware measurement",
+  "constants": {
+    "q_mah_min": 0.0,
+    "q_mah_max": 205.0,
+    "v_cutoff": 2.0,
+    "dt_s": 0.1,
+    "window_s": 600.0,
+    "delta_v": 0.0029493087557603687,
+    "delta_r_ohm": 0.14746543778801843,
+    "direct_loads_mw": [
+      10.0,
+      20.0,
+      46.0,
+      182.0,
+      1000.0
+    ],
+    "etas": [
+      1.0,
+      0.8,
+      0.6
+    ],
+    "event_rates_per_min": [
+      1,
+      6,
+      30,
+      60
+    ],
+    "workloads": [
+      "mean",
+      "p95"
+    ],
+    "rail_windows_v": {
+      "3v3_to_3v0": [
+        3.3,
+        3.0
+      ],
+      "3v3_to_2v8": [
+        3.3,
+        2.8
+      ],
+      "5v0_to_4v5": [
+        5.0,
+        4.5
+      ]
+    },
+    "ble_reference": {
+      "mode": "2M_DLE251",
+      "ci_ms": 15.0,
+      "cap": 6,
+      "loss_prob": 0.01
+    }
+  },
+  "counts": {
+    "curve_rows": 206,
+    "raw_pixel_columns": 501,
+    "envelope_rows": 42,
+    "direct_limits_rows": 15,
+    "direct_600s_rows": 15,
+    "pulse_rows": 5,
+    "session_rows": 48,
+    "trace_rows": 6000
+  },
+  "headline": {
+    "fresh_ocv_v": 3.1705069124423964,
+    "fresh_ir_ohm": 10.396313364055299,
+    "fresh_pmax_nominal_mw": 225.17730496453902,
+    "ccv_residual_vs_digitized_plot": {
+      "max_abs_v": 0.029117321653316708,
+      "mean_abs_v": 0.0012868915696148929
+    },
+    "direct600_nominal_survived_by_load_mw": {
+      "10.0": true,
+      "20.0": true,
+      "46.0": true,
+      "182.0": false,
+      "1000.0": false
+    },
+    "session_rows": 48,
+    "session_rows_conditional_pass": 48,
+    "session_rows_failed": 0,
+    "all_buffer_nonnegative": true
+  },
+  "files": [
+    "digitized_cr2032_columns.csv",
+    "digitized_cr2032_curves.csv",
+    "direct_envelope.csv",
+    "direct_limits.csv",
+    "direct_600s.csv",
+    "pulse_buffer_requirements.csv",
+    "offload_session_grid.csv",
+    "buffer_trace_high_p95_30permin_eta08.csv",
+    "source_register.json"
+  ]
+}

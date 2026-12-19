@@ -1,0 +1,5 @@
+battery,target_hours,budget_mw_at_phi1,reference_wake_mw,wake_over_budget_ratio,reference_exceeds_total_budget
+CR2032,24,29.375,2.0,0.06808510638297872,False
+CR2032,1000,0.705,2.0,2.8368794326241136,True
+CR2450,24,77.5,2.0,0.025806451612903226,False
+CR2450,1000,1.86,2.0,1.075268817204301,True

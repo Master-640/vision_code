@@ -1,0 +1,100 @@
+{
+  "hostname": "autodl-container-25494b9550-3b7e9eef",
+  "platform": "Linux-5.4.0-126-generic-x86_64-with-glibc2.35",
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "opencv": "5.0.0",
+  "onnxruntime": "1.22.0",
+  "available_providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "gpu": "NVIDIA RTX A4000, GPU-357ab61a-70a8-c5d9-0383-5b00d9c3b265, 16376 MiB, 595.71.05",
+  "phase_timings": {
+    "providers": {
+      "fp32": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ]
+    },
+    "batch_size": 256,
+    "detection_workers": 1,
+    "wall_seconds_FP32_all_conditions": 309.8,
+    "warmup": "FP32 session warmed on a random 256-image batch before timing",
+    "parity_seconds": {
+      "cpu_fp32_batch1": 49.78710540384054,
+      "cpu_int8_batch1": 52.903129282873124,
+      "gpu_fp32_batch256": 12.927181289996952,
+      "gpu_int8_batch256": 9.158289056038484
+    }
+  },
+  "models_in_primary_results": [
+    "fp32"
+  ],
+  "rejected_backend": {
+    "model": "int8",
+    "provider": "CUDAExecutionProvider",
+    "reason": "parity failure versus CPU single-image reference: cosine_min=0.95890, score_max_abs_diff=0.05124, top1_label_disagreements=56/610",
+    "disposition": "excluded from GPU result table; INT8 remains CPU-only in original P1 protocol"
+  },
+  "parity_checks": {
+    "fp32": {
+      "aligned_n": 610,
+      "cpu_providers": [
+        "CPUExecutionProvider"
+      ],
+      "gpu_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "cpu_batch1_seconds": 49.78710540384054,
+      "gpu_batched_seconds": 12.927181289996952,
+      "batch_size": 256,
+      "embedding_max_abs_diff": 0.0003048442304134369,
+      "embedding_mean_abs_diff": 4.1545500198034525e-05,
+      "cosine_min": 0.9999986886978149,
+      "cosine_mean": 0.9999994039535522,
+      "score_max_abs_diff": 0.0003247074782848358,
+      "score_mean_abs_diff": 5.7222026953240857e-05,
+      "top1_label_disagreements": 1
+    },
+    "int8": {
+      "aligned_n": 610,
+      "cpu_providers": [
+        "CPUExecutionProvider"
+      ],
+      "gpu_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "cpu_batch1_seconds": 52.903129282873124,
+      "gpu_batched_seconds": 9.158289056038484,
+      "batch_size": 256,
+      "embedding_max_abs_diff": 0.045341361314058304,
+      "embedding_mean_abs_diff": 0.006800472672927351,
+      "cosine_min": 0.9589025974273682,
+      "cosine_mean": 0.9810482859611511,
+      "score_max_abs_diff": 0.05123748630285263,
+      "score_mean_abs_diff": 0.0094263581559062,
+      "top1_label_disagreements": 56
+    }
+  },
+  "dataset_integrity": {
+    "frozen_manifest": "outputs/imaging_p1_20261219/dataset.json",
+    "all_39_canonical_array_payload_hashes_equal_local": true,
+    "22_originals_uploaded_with_matching_file_sha256": true,
+    "17_remotely_regenerated_arrays_payload_equal_but_npz_container_hash_differs": true
+  },
+  "recovery": {
+    "issue": "first complete FP32 pass wrote all 23790 per_query rows then summary.csv DictWriter rejected resolution-only expected_side field",
+    "action": "header fixed; summary.csv/results.json independently rebuilt from unchanged per-query rows by finalize_gpu_results.py",
+    "rerun_performed": false
+  },
+  "artifacts": {
+    "per_query_rows": 23790,
+    "conditions": 39,
+    "summary_rows": 39,
+    "headline_stage_errors": "GPU INT8 rejected; GPU FP32 clean anchor exact 305/303/16"
+  }
+}

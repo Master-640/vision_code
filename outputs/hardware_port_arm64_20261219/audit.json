@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "checked_items": 70,
+  "independent_issue_count": 0,
+  "issues": [],
+  "x86_runtime": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "python": "3.12.10"
+  },
+  "arm64_runtime": {
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-aarch64-with-glibc2.39",
+    "machine": "aarch64",
+    "python": "3.12.3",
+    "python_executable": "/opt/glassid-venv/bin/python"
+  },
+  "packages": {
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "onnxruntime": "1.29.0"
+  },
+  "elf_machines": [
+    "AArch64",
+    "AArch64",
+    "AArch64",
+    "AArch64"
+  ],
+  "windows_tests": 92,
+  "arm64_tests": 18,
+  "max_abs_similarity_diff": 3.0875205993652344e-05,
+  "max_abs_margin_diff": 5.111098289489746e-05,
+  "parity_tolerance": 0.0001,
+  "per_frame": [
+    {
+      "image": "obama2.jpg",
+      "fp32_state": "identified",
+      "identity": "Barack Obama",
+      "x86_similarity": 0.5871460437774658,
+      "arm64_similarity": 0.5871769189834595,
+      "similarity_abs_diff": 3.0875205993652344e-05,
+      "x86_margin": 0.49383699893951416,
+      "arm64_margin": 0.49388810992240906,
+      "margin_abs_diff": 5.111098289489746e-05
+    },
+    {
+      "image": "obama-240p.jpg",
+      "fp32_state": "identified",
+      "identity": "Barack Obama",
+      "x86_similarity": 0.9123965501785278,
+      "arm64_similarity": 0.9123931527137756,
+      "similarity_abs_diff": 3.3974647521972656e-06,
+      "x86_margin": 0.8985517621040344,
+      "arm64_margin": 0.8985481262207031,
+      "margin_abs_diff": 3.635883331298828e-06
+    },
+    {
+      "image": "alex-lacamoire.png",
+      "fp32_state": "abstain",
+      "identity": null,
+      "x86_similarity": 0.00226774625480175,
+      "arm64_similarity": 0.0022808685898780823,
+      "similarity_abs_diff": 1.3122335076332092e-05,
+      "x86_margin": 0.09878141433000565,
+      "arm64_margin": 0.09879452735185623,
+      "margin_abs_diff": 1.3113021850585938e-05
+    }
+  ],
+  "elapsed_s": {
+    "x86": 2.963,
+    "arm64_qemu": 11.995
+  },
+  "note": "QEMU user-mode timing is recorded only, not a hardware performance benchmark."
+}

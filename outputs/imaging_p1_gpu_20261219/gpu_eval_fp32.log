@@ -1,0 +1,90 @@
+providers {'fp32': ['CUDAExecutionProvider', 'CPUExecutionProvider']}
+[ WARN:0@0.215] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@4.160] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@7.225] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[01/39] clean detected=610/610 wall=13.4s
+[ WARN:0@9.142] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@10.217] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@11.265] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@11.995] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@12.458] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@12.921] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@13.345] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@13.473] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@16.741] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[02/39] res_s080 detected=610/610 wall=21.9s
+[ WARN:0@21.079] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@24.995] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[03/39] res_s060 detected=610/610 wall=30.4s
+[ WARN:0@29.455] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@32.559] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[04/39] res_s050 detected=610/610 wall=38.6s
+[ WARN:0@35.970] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@39.008] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[05/39] res_s040 detected=610/610 wall=46.6s
+[ WARN:0@42.389] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@45.452] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@48.885] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[06/39] res_s030 detected=610/610 wall=54.3s
+[ WARN:0@52.935] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@56.064] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[07/39] res_s025 detected=607/610 wall=62.0s
+[ WARN:0@59.416] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@62.478] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[08/39] res_s020 detected=597/610 wall=70.0s
+[ WARN:0@65.768] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@69.066] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@73.073] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[09/39] res_s015 detected=439/610 wall=78.6s
+[10/39] res_s010 detected=0/610 wall=78.6s
+[ WARN:0@76.353] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@79.984] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[11/39] light_e0 detected=610/610 wall=86.2s
+[ WARN:0@83.343] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@86.479] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[12/39] light_e1 detected=610/610 wall=93.9s
+[ WARN:0@89.929] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@93.094] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@96.351] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[13/39] light_e2 detected=610/610 wall=102.8s
+[ WARN:0@100.966] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@104.433] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[14/39] light_e3 detected=610/610 wall=111.5s
+[ WARN:0@108.430] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@111.607] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[15/39] light_e4 detected=610/610 wall=120.5s
+[16/39] light_e5 detected=608/610 wall=129.1s
+[17/39] backlight_e1_g10 detected=610/610 wall=136.4s
+[18/39] backlight_e1_g20 detected=610/610 wall=144.0s
+[19/39] backlight_e1_g30 detected=610/610 wall=152.8s
+[20/39] backlight_e2_g10 detected=610/610 wall=160.0s
+[21/39] backlight_e2_g20 detected=609/610 wall=167.4s
+[22/39] backlight_e2_g30 detected=606/610 wall=175.5s
+[23/39] backlight_e3_g10 detected=609/610 wall=183.1s
+[24/39] backlight_e3_g20 detected=601/610 wall=190.6s
+[25/39] backlight_e3_g30 detected=585/610 wall=198.8s
+[26/39] backlight_e4_g10 detected=596/610 wall=206.7s
+[27/39] backlight_e4_g20 detected=487/610 wall=214.1s
+[28/39] backlight_e4_g30 detected=306/610 wall=222.3s
+[29/39] motion_L02_A00 detected=610/610 wall=229.7s
+[30/39] motion_L04_A00 detected=610/610 wall=237.3s
+[31/39] motion_L08_A00 detected=610/610 wall=245.9s
+[32/39] motion_L12_A00 detected=610/610 wall=255.3s
+[33/39] motion_L16_A00 detected=610/610 wall=263.3s
+[34/39] motion_L24_A00 detected=608/610 wall=270.8s
+[35/39] motion_L32_A00 detected=543/610 wall=278.4s
+[36/39] motion_L08_A45 detected=610/610 wall=286.6s
+[37/39] motion_L08_A90 detected=610/610 wall=294.4s
+[38/39] motion_L16_A45 detected=610/610 wall=302.0s
+[39/39] motion_L16_A90 detected=608/610 wall=309.8s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/glassid_gpu_20261219/repo/scripts/imaging_p1_gpu_eval.py", line 427, in <module>
+    main()
+  File "/root/autodl-tmp/glassid_gpu_20261219/repo/scripts/imaging_p1_gpu_eval.py", line 400, in main
+    w.writerows(flat_rows)
+  File "/root/miniconda3/lib/python3.12/csv.py", line 167, in writerows
+    return self.writer.writerows(map(self._dict_to_list, rowdicts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/csv.py", line 159, in _dict_to_list
+    raise ValueError("dict contains fields not in fieldnames: "
+ValueError: dict contains fields not in fieldnames: 'expected_side'

@@ -1,0 +1,246 @@
+{
+  "status": "finished",
+  "created": "2026-12-18T12:15:02+08:00",
+  "prereg": "docs\\prereg_cache_20261218.md",
+  "prereg_sha256": "c6c869ca6d25caf68e974ffed375d2ef88846508f162d17d10649ca18d20fb17",
+  "protocol": {
+    "seed": 20261218,
+    "rounds": 9,
+    "warmup": 30,
+    "n_queries": 610
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.5.2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "sqlite": "3.49.1"
+  },
+  "galleries": {
+    "3": {
+      "n_identities": 3,
+      "n_queries": 610,
+      "uncached": {
+        "median_of_query_medians_ms": 0.0359,
+        "p95_of_query_medians_ms": 0.0418,
+        "round_median_range_ms": [
+          0.0336,
+          0.0439
+        ],
+        "median": 0.0359,
+        "p95": 0.0919,
+        "min": 0.0317,
+        "max": 0.6041
+      },
+      "cached": {
+        "median_of_query_medians_ms": 0.0283,
+        "p95_of_query_medians_ms": 0.0322,
+        "round_median_range_ms": [
+          0.0267,
+          0.0338
+        ],
+        "median": 0.0284,
+        "p95": 0.0708,
+        "min": 0.0254,
+        "max": 1.0127
+      },
+      "paired_median_difference_ms": 0.0076,
+      "paired_median_difference_ci95_ms": [
+        0.0074,
+        0.0078
+      ],
+      "speedup": 1.269,
+      "median_reduction_pct": 21.17,
+      "correctness": {
+        "array_equal": true,
+        "read_only_snapshot": true,
+        "exact_evidence": 610,
+        "exact_decisions": 610,
+        "legacy": null
+      },
+      "memory": {
+        "matrix_nbytes": 6144,
+        "name_strings_nbytes": 151,
+        "snapshot_tuple_nbytes": 64
+      }
+    },
+    "153": {
+      "n_identities": 153,
+      "n_queries": 610,
+      "uncached": {
+        "median_of_query_medians_ms": 0.2711,
+        "p95_of_query_medians_ms": 0.3099,
+        "round_median_range_ms": [
+          0.2616,
+          0.336
+        ],
+        "median": 0.2712,
+        "p95": 0.6053,
+        "min": 0.2443,
+        "max": 6.3373
+      },
+      "cached": {
+        "median_of_query_medians_ms": 0.0469,
+        "p95_of_query_medians_ms": 0.0565,
+        "round_median_range_ms": [
+          0.044,
+          0.0595
+        ],
+        "median": 0.0468,
+        "p95": 0.1387,
+        "min": 0.0344,
+        "max": 1.2859
+      },
+      "paired_median_difference_ms": 0.2242,
+      "paired_median_difference_ci95_ms": [
+        0.2231,
+        0.2256
+      ],
+      "speedup": 5.78,
+      "median_reduction_pct": 82.7,
+      "correctness": {
+        "array_equal": true,
+        "read_only_snapshot": true,
+        "exact_evidence": 610,
+        "exact_decisions": 610,
+        "legacy": {
+          "legacy_csv": "outputs/quantization/per_query_fp32_test.csv",
+          "queries": 610,
+          "top1_mismatch": 0,
+          "max_abs_score_diff": 1.1920928955078125e-07
+        }
+      },
+      "memory": {
+        "matrix_nbytes": 313344,
+        "name_strings_nbytes": 8315,
+        "snapshot_tuple_nbytes": 1264
+      }
+    },
+    "1680": {
+      "n_identities": 1680,
+      "n_queries": 610,
+      "uncached": {
+        "median_of_query_medians_ms": 8.8118,
+        "p95_of_query_medians_ms": 11.2274,
+        "round_median_range_ms": [
+          8.0738,
+          32.8957
+        ],
+        "median": 8.8166,
+        "p95": 36.056,
+        "min": 6.829,
+        "max": 90.9149
+      },
+      "cached": {
+        "median_of_query_medians_ms": 0.4456,
+        "p95_of_query_medians_ms": 0.6205,
+        "round_median_range_ms": [
+          0.3688,
+          1.046
+        ],
+        "median": 0.4472,
+        "p95": 1.3386,
+        "min": 0.1711,
+        "max": 9.7452
+      },
+      "paired_median_difference_ms": 8.3661,
+      "paired_median_difference_ci95_ms": [
+        8.3131,
+        8.4239
+      ],
+      "speedup": 19.775,
+      "median_reduction_pct": 94.94,
+      "correctness": {
+        "array_equal": true,
+        "read_only_snapshot": true,
+        "exact_evidence": 610,
+        "exact_decisions": 610,
+        "legacy": null
+      },
+      "memory": {
+        "matrix_nbytes": 3440640,
+        "name_strings_nbytes": 91445,
+        "snapshot_tuple_nbytes": 13480
+      }
+    },
+    "5749": {
+      "n_identities": 5749,
+      "n_queries": 610,
+      "uncached": {
+        "median_of_query_medians_ms": 30.0859,
+        "p95_of_query_medians_ms": 32.7633,
+        "round_median_range_ms": [
+          29.0959,
+          34.5179
+        ],
+        "median": 30.1506,
+        "p95": 46.0723,
+        "min": 24.298,
+        "max": 188.8601
+      },
+      "cached": {
+        "median_of_query_medians_ms": 0.8502,
+        "p95_of_query_medians_ms": 1.0017,
+        "round_median_range_ms": [
+          0.7962,
+          0.9487
+        ],
+        "median": 0.8495,
+        "p95": 1.498,
+        "min": 0.4859,
+        "max": 9.2755
+      },
+      "paired_median_difference_ms": 29.2357,
+      "paired_median_difference_ci95_ms": [
+        29.1409,
+        29.344
+      ],
+      "speedup": 35.387,
+      "median_reduction_pct": 97.17,
+      "correctness": {
+        "array_equal": true,
+        "read_only_snapshot": true,
+        "exact_evidence": 610,
+        "exact_decisions": 610,
+        "legacy": null
+      },
+      "memory": {
+        "matrix_nbytes": 11773952,
+        "name_strings_nbytes": 313026,
+        "snapshot_tuple_nbytes": 46032
+      }
+    }
+  },
+  "full_pipeline": {
+    "timed_segment": "in-memory BGR image -> observe -> identify(max_frames=1)",
+    "calibration": "outputs\\reliability\\calibration.json",
+    "enrolled_identities": 3,
+    "n_frames_per_round": 100,
+    "rounds": 6,
+    "uncached": {
+      "median": 34.0306,
+      "p95": 53.7344,
+      "min": 25.5157,
+      "max": 257.0186,
+      "round_median_range_ms": [
+        31.0855,
+        35.6715
+      ]
+    },
+    "cached": {
+      "median": 35.8417,
+      "p95": 57.2774,
+      "min": 25.8563,
+      "max": 145.5839,
+      "round_median_range_ms": [
+        33.0981,
+        39.1486
+      ]
+    },
+    "difference_of_medians_ms": -1.8111,
+    "median_reduction_pct": -5.32
+  },
+  "process_rss_mib_start": 58.77,
+  "process_rss_mib": 69.62,
+  "wall_seconds_including_setup": 385.37,
+  "finished": "2026-12-18T12:21:27+08:00"
+}

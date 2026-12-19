@@ -1,0 +1,7 @@
+created=2026-12-18T20:21:11+08:00
+prereg_sha256=0c1c4bd0071b2c5b585e6b9e4f769c7a6f6861d28b188eac91d28f8a48ea50e1
+render_sha256=e1310969f24aa696791e2242bbd7c806a557b864a57c24f6b7fb1b2f13e0c217
+curve_rows=206 sessions=48 failed_sessions=0
+fresh ocv=3.170507 V ir=10.396313 ohm pmax=225.177305 mW
+status=finished
+NOTE: handbook-curve quasi-static model, not cell measurement or validated 1W supply

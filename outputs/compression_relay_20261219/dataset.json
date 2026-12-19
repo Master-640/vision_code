@@ -1,0 +1,5118 @@
+{
+  "schema": "glassid.compression_relay.dataset.v1",
+  "status": "completed",
+  "finished": "2026-12-19T17:01:27+08:00",
+  "scope": "frozen LFW queries; image JPEG/PNG compression, loopback byte relay, conditional BLE cost; descriptive simulation",
+  "prereg": {
+    "path": "docs/prereg_compression_relay_20261219.md",
+    "sha256": "c4e5b081e76d6ce42b8135cf0479b195d7a3cb9cf42e8e3d08c0076d64142174"
+  },
+  "source": {
+    "parquet": "data/lfw_full.parquet",
+    "parquet_sha256": "f0f046b07a3c59cc2bdaa218000948efc5c841b61e0e728022bd6274c3f5a69e",
+    "split": "frozen P1/C2 test identities; 306 known + 304 unknown queries",
+    "queries": 610,
+    "known": 306,
+    "unknown": 304
+  },
+  "queries": [
+    {
+      "index": 0,
+      "identity": "Abdoulaye_Wade",
+      "role": "known",
+      "frame": 0,
+      "source": "Abdoulaye_Wade_0003.jpg",
+      "original_pixel_sha256": "314fe39ef0c0cd20268365cd3ee873d03d2dd46e928c23603bd64ee7bc11841a"
+    },
+    {
+      "index": 1,
+      "identity": "Abdoulaye_Wade",
+      "role": "known",
+      "frame": 1,
+      "source": "Abdoulaye_Wade_0004.jpg",
+      "original_pixel_sha256": "77ad7f582874bd136104a8bf9e69e82427c166eec2f8d57cbf412b61a2975801"
+    },
+    {
+      "index": 2,
+      "identity": "Abdullah",
+      "role": "known",
+      "frame": 0,
+      "source": "Abdullah_0003.jpg",
+      "original_pixel_sha256": "54cf4002e1072230bce7e9cdbae6d843fc4b48c756589f83446b991250a8c684"
+    },
+    {
+      "index": 3,
+      "identity": "Abdullah",
+      "role": "known",
+      "frame": 1,
+      "source": "Abdullah_0004.jpg",
+      "original_pixel_sha256": "4bf92d8393d60da288109fe9d696ef207357e17878c847d65629f1b628d8936b"
+    },
+    {
+      "index": 4,
+      "identity": "Abdullah_Gul",
+      "role": "known",
+      "frame": 0,
+      "source": "Abdullah_Gul_0003.jpg",
+      "original_pixel_sha256": "cc7420a68ec435c12ca1ed70072a230fd9a04f66b905dfc2993c0d20cf85be5a"
+    },
+    {
+      "index": 5,
+      "identity": "Abdullah_Gul",
+      "role": "known",
+      "frame": 1,
+      "source": "Abdullah_Gul_0004.jpg",
+      "original_pixel_sha256": "eb9026b29a8e8026748f19ce08bd7a06f823b8c232c172807d558c403cd5a0d5"
+    },
+    {
+      "index": 6,
+      "identity": "Abel_Pacheco",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Abel_Pacheco_0003.jpg",
+      "original_pixel_sha256": "f275e510b0937dcaa9a1fe234c2f3308ce3d1667fdb8e97b08281f39a7402102"
+    },
+    {
+      "index": 7,
+      "identity": "Abel_Pacheco",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Abel_Pacheco_0004.jpg",
+      "original_pixel_sha256": "3fce77b82ea6b3adf7125d4d3df926d8e628dfd117f5a2979f4346035644fb8f"
+    },
+    {
+      "index": 8,
+      "identity": "Adam_Sandler",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Adam_Sandler_0003.jpg",
+      "original_pixel_sha256": "6be61cf91af8b8055a7f0f9142f243a0b2e51b0f4c2d848eeab4c49f3a314960"
+    },
+    {
+      "index": 9,
+      "identity": "Adam_Sandler",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Adam_Sandler_0004.jpg",
+      "original_pixel_sha256": "7e938c621336ed27bd7110822b379fe0280fa5a46402d9e4c5b6975ea19154c1"
+    },
+    {
+      "index": 10,
+      "identity": "Adrien_Brody",
+      "role": "known",
+      "frame": 0,
+      "source": "Adrien_Brody_0003.jpg",
+      "original_pixel_sha256": "fac1d4890d33ccde7f8533e8ed52adb97a58598bb6174bdc0b658101f11a83aa"
+    },
+    {
+      "index": 11,
+      "identity": "Adrien_Brody",
+      "role": "known",
+      "frame": 1,
+      "source": "Adrien_Brody_0004.jpg",
+      "original_pixel_sha256": "014b0cb2743c8d60d116751217e8b6408bb4e677d547deb0d3c85eb6c347bc42"
+    },
+    {
+      "index": 12,
+      "identity": "Al_Sharpton",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Al_Sharpton_0003.jpg",
+      "original_pixel_sha256": "2cf2a293a53a4c8dd60a39e64d95ca74c95274a1384c52a96838ee2c9095180d"
+    },
+    {
+      "index": 13,
+      "identity": "Al_Sharpton",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Al_Sharpton_0004.jpg",
+      "original_pixel_sha256": "81a14522aca53068e664fb1c3a121aa20b824c82feb1103be62bbcbc92e169fb"
+    },
+    {
+      "index": 14,
+      "identity": "Alastair_Campbell",
+      "role": "known",
+      "frame": 0,
+      "source": "Alastair_Campbell_0003.jpg",
+      "original_pixel_sha256": "2ca5c3d48bd2126a2f4b261e91a217abe0379d041ad817c457624f776cd8ffe8"
+    },
+    {
+      "index": 15,
+      "identity": "Alastair_Campbell",
+      "role": "known",
+      "frame": 1,
+      "source": "Alastair_Campbell_0004.jpg",
+      "original_pixel_sha256": "10a559b6617c643178e6958509bee8201c47beefaa685b0f1549eae38acc758a"
+    },
+    {
+      "index": 16,
+      "identity": "Alexander_Losyukov",
+      "role": "known",
+      "frame": 0,
+      "source": "Alexander_Losyukov_0003.jpg",
+      "original_pixel_sha256": "c55d99e469f1fee1a259e5e783c3179068879459f1788303b9f866a52a37f5f0"
+    },
+    {
+      "index": 17,
+      "identity": "Alexander_Losyukov",
+      "role": "known",
+      "frame": 1,
+      "source": "Alexander_Losyukov_0004.jpg",
+      "original_pixel_sha256": "52f22f48addd78e0e63fbe7ba3c1b80bd3b1aad7163bfb019d48bc105af7d55d"
+    },
+    {
+      "index": 18,
+      "identity": "Ali_Naimi",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ali_Naimi_0003.jpg",
+      "original_pixel_sha256": "898193fb6962590438f34ea426e38378981433a0d39ad1fb99c629a85a3b78a6"
+    },
+    {
+      "index": 19,
+      "identity": "Ali_Naimi",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ali_Naimi_0004.jpg",
+      "original_pixel_sha256": "99ab6e14c6d2cefaaec3cdb37ab381f4fac2f22c1d2e7424c25af831a4910a7d"
+    },
+    {
+      "index": 20,
+      "identity": "Amanda_Bynes",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Amanda_Bynes_0003.jpg",
+      "original_pixel_sha256": "b256c2bf74f648a007c1c010bb40cbb226af57b1c7ec48ccec7ca770f07fac27"
+    },
+    {
+      "index": 21,
+      "identity": "Amanda_Bynes",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Amanda_Bynes_0004.jpg",
+      "original_pixel_sha256": "1d9d69d99084407ab596f588fb612435e03b8061fbf600e26902df83c3e5d581"
+    },
+    {
+      "index": 22,
+      "identity": "Amelia_Vega",
+      "role": "known",
+      "frame": 0,
+      "source": "Amelia_Vega_0003.jpg",
+      "original_pixel_sha256": "68e98862c84d3dda55f075cbfc0dd156621d861b6c1bc96fa541882254cd2163"
+    },
+    {
+      "index": 23,
+      "identity": "Amelia_Vega",
+      "role": "known",
+      "frame": 1,
+      "source": "Amelia_Vega_0004.jpg",
+      "original_pixel_sha256": "7386c13e91be42893a08907280ad26f7560f736865264e1d5637ab53bc400af6"
+    },
+    {
+      "index": 24,
+      "identity": "Andy_Roddick",
+      "role": "known",
+      "frame": 0,
+      "source": "Andy_Roddick_0003.jpg",
+      "original_pixel_sha256": "1b47d1f3f998d7053b8cb458da6b400de372d3cdfb59d0d93ab7833893b3f3ac"
+    },
+    {
+      "index": 25,
+      "identity": "Andy_Roddick",
+      "role": "known",
+      "frame": 1,
+      "source": "Andy_Roddick_0004.jpg",
+      "original_pixel_sha256": "91351de127c628eee8ec8ef2ec620ed1fe6e7d0c3680d8c7b2a8c3eacc637118"
+    },
+    {
+      "index": 26,
+      "identity": "Angela_Bassett",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Angela_Bassett_0003.jpg",
+      "original_pixel_sha256": "e759e3336d70d97ddc0e274eb002739dc468193256995a838e495b882d537ed0"
+    },
+    {
+      "index": 27,
+      "identity": "Angela_Bassett",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Angela_Bassett_0004.jpg",
+      "original_pixel_sha256": "69de161fefeff84ea8427d94df5d4bbb82ecc44bea0e83cbf3e12f603c10cc68"
+    },
+    {
+      "index": 28,
+      "identity": "Angela_Merkel",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Angela_Merkel_0003.jpg",
+      "original_pixel_sha256": "e80236d9cdd67386ef0035d91a72eafa9ffc288600c39faaa4097f796ccee263"
+    },
+    {
+      "index": 29,
+      "identity": "Angela_Merkel",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Angela_Merkel_0004.jpg",
+      "original_pixel_sha256": "71b9479eb0c5d2ecfb848385fd25e3c0bfd6e4e090897dc08b8e623147292116"
+    },
+    {
+      "index": 30,
+      "identity": "Angelina_Jolie",
+      "role": "known",
+      "frame": 0,
+      "source": "Angelina_Jolie_0003.jpg",
+      "original_pixel_sha256": "3b8a31268dc79b9c0b45c5e78be7ab2124959ef92b7578bdc08bbe61af14d9eb"
+    },
+    {
+      "index": 31,
+      "identity": "Angelina_Jolie",
+      "role": "known",
+      "frame": 1,
+      "source": "Angelina_Jolie_0004.jpg",
+      "original_pixel_sha256": "4eba6709f3cb706f13f212dab3053ea2ada0966d65326042e2ec3ac59d48903b"
+    },
+    {
+      "index": 32,
+      "identity": "Ann_Veneman",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ann_Veneman_0003.jpg",
+      "original_pixel_sha256": "0903476fbf9dc3d863fa817d6603cc666488ac68230ac7fa0e122fab4fa1a01d"
+    },
+    {
+      "index": 33,
+      "identity": "Ann_Veneman",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ann_Veneman_0004.jpg",
+      "original_pixel_sha256": "18064a87c7ad9d23714b0f52177d20865075cb66491f473daacd3ef3eccc256f"
+    },
+    {
+      "index": 34,
+      "identity": "Anna_Kournikova",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Anna_Kournikova_0003.jpg",
+      "original_pixel_sha256": "309be6832ee40221d3f4b1f5929346f4b9f64f94380283bd0787a9e462111c76"
+    },
+    {
+      "index": 35,
+      "identity": "Anna_Kournikova",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Anna_Kournikova_0004.jpg",
+      "original_pixel_sha256": "3ddb10ef104197f72b4a1870694c173ac0929b5026d973bd0e1da128e94eefb9"
+    },
+    {
+      "index": 36,
+      "identity": "Antonio_Banderas",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Antonio_Banderas_0003.jpg",
+      "original_pixel_sha256": "dbd50f368fc05895bb38051d3d1419a899247cbf77b246353377324e895fb57f"
+    },
+    {
+      "index": 37,
+      "identity": "Antonio_Banderas",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Antonio_Banderas_0004.jpg",
+      "original_pixel_sha256": "92e75c29cd005caf6060536b0709ea6cd503916ba06bf56e85571f42f365d14a"
+    },
+    {
+      "index": 38,
+      "identity": "Antonio_Palocci",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Antonio_Palocci_0003.jpg",
+      "original_pixel_sha256": "cf82c0856fe7f9f082ed81538545615d8dfecaf5f5ab949eef6b381d9a8afb25"
+    },
+    {
+      "index": 39,
+      "identity": "Antonio_Palocci",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Antonio_Palocci_0004.jpg",
+      "original_pixel_sha256": "445ff84a364338328b6c65e98691312209b3ab838d12851349a5745bdc523bf1"
+    },
+    {
+      "index": 40,
+      "identity": "Antony_Leung",
+      "role": "known",
+      "frame": 0,
+      "source": "Antony_Leung_0003.jpg",
+      "original_pixel_sha256": "9e108d3d55d455c8825180442703d4802bd68276e217ff15471da1b551d87a03"
+    },
+    {
+      "index": 41,
+      "identity": "Antony_Leung",
+      "role": "known",
+      "frame": 1,
+      "source": "Antony_Leung_0004.jpg",
+      "original_pixel_sha256": "0beeba693d389f9fb8b5dce173ac217d27b1c2e8265f830cd3c3df22ab1bb897"
+    },
+    {
+      "index": 42,
+      "identity": "Ari_Fleischer",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ari_Fleischer_0003.jpg",
+      "original_pixel_sha256": "8e5cb56cccef44ce27744aceba8399d1fe945569529e96cb11b94baf0e67eaf3"
+    },
+    {
+      "index": 43,
+      "identity": "Ari_Fleischer",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ari_Fleischer_0004.jpg",
+      "original_pixel_sha256": "026d0ed14160b2484c63c7c553de74dc91fd10395122e1879919416ef3097940"
+    },
+    {
+      "index": 44,
+      "identity": "Arianna_Huffington",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Arianna_Huffington_0003.jpg",
+      "original_pixel_sha256": "baac85316b538d15e1bd63e25ca61e0aa0f7aef69e3697a8c028eb233df153eb"
+    },
+    {
+      "index": 45,
+      "identity": "Arianna_Huffington",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Arianna_Huffington_0004.jpg",
+      "original_pixel_sha256": "381a8970d4f9475e30f434a581cb5fecc9c9958c891ad76ebfb36879996879ca"
+    },
+    {
+      "index": 46,
+      "identity": "Ariel_Sharon",
+      "role": "known",
+      "frame": 0,
+      "source": "Ariel_Sharon_0003.jpg",
+      "original_pixel_sha256": "c2cacbf531a7776313129edd99c699f5a708c0be1af9b82a5646c4ada1504370"
+    },
+    {
+      "index": 47,
+      "identity": "Ariel_Sharon",
+      "role": "known",
+      "frame": 1,
+      "source": "Ariel_Sharon_0004.jpg",
+      "original_pixel_sha256": "9d743bab8548e4cd9530c31e3f931c05a622b8bc33645fff31ce3326dac284b0"
+    },
+    {
+      "index": 48,
+      "identity": "Arnoldo_Aleman",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Arnoldo_Aleman_0003.jpg",
+      "original_pixel_sha256": "66d2e4695a7a9e162edb07d594432880b88dda373a1cc3128d56605ec748a36c"
+    },
+    {
+      "index": 49,
+      "identity": "Arnoldo_Aleman",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Arnoldo_Aleman_0004.jpg",
+      "original_pixel_sha256": "02c55328ad03ca7e8cd89ec173e760fb6b366409028a0e0ee3dab235d3a2ab9d"
+    },
+    {
+      "index": 50,
+      "identity": "Atal_Bihari_Vajpayee",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Atal_Bihari_Vajpayee_0003.jpg",
+      "original_pixel_sha256": "650addaed6246ef55fbdda6a8e59cb103b55df9cb3fcc2fc8041889eaeb6953b"
+    },
+    {
+      "index": 51,
+      "identity": "Atal_Bihari_Vajpayee",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Atal_Bihari_Vajpayee_0004.jpg",
+      "original_pixel_sha256": "085f981e3e1fc1f150dffd0248ec5338dcf138846f61b456c5b1f10269bfb02b"
+    },
+    {
+      "index": 52,
+      "identity": "Augustin_Calleri",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Augustin_Calleri_0003.jpg",
+      "original_pixel_sha256": "faac4feddf8ab059f5ded265723f771526d64c8eccc23c820c06c2f4bc253f29"
+    },
+    {
+      "index": 53,
+      "identity": "Augustin_Calleri",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Augustin_Calleri_0004.jpg",
+      "original_pixel_sha256": "b6bac406b3c2340f9a15de81529f5bff8934a44501f9b1f22770037925f7f58a"
+    },
+    {
+      "index": 54,
+      "identity": "Azra_Akin",
+      "role": "known",
+      "frame": 0,
+      "source": "Azra_Akin_0003.jpg",
+      "original_pixel_sha256": "e0defccbe9a3f5605459093681c1769607bbedc7ed456652a79b89c9df616023"
+    },
+    {
+      "index": 55,
+      "identity": "Azra_Akin",
+      "role": "known",
+      "frame": 1,
+      "source": "Azra_Akin_0004.jpg",
+      "original_pixel_sha256": "dc8768927e84641f18d5cd0f51bfbf121886408d467b3069a6218e82919b71af"
+    },
+    {
+      "index": 56,
+      "identity": "Ben_Howland",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ben_Howland_0003.jpg",
+      "original_pixel_sha256": "51d8e8a97bc78ffbd9ab57d005d7443566ebc7c503e7a514bf5112c93f89d0f4"
+    },
+    {
+      "index": 57,
+      "identity": "Ben_Howland",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ben_Howland_0004.jpg",
+      "original_pixel_sha256": "8a6b99338771f633eb5bd22f67b9d5247f51ee712f89079540d1189cb650abf4"
+    },
+    {
+      "index": 58,
+      "identity": "Benazir_Bhutto",
+      "role": "known",
+      "frame": 0,
+      "source": "Benazir_Bhutto_0003.jpg",
+      "original_pixel_sha256": "274a103b71d5a390ce111c61f9d96ab9c67631d67f66283d7b2941d9dac17bf0"
+    },
+    {
+      "index": 59,
+      "identity": "Benazir_Bhutto",
+      "role": "known",
+      "frame": 1,
+      "source": "Benazir_Bhutto_0004.jpg",
+      "original_pixel_sha256": "4f0d2ae690a11d9113d8176072dbac9a9ceb694721fc3cd2dbbff3426bcafab9"
+    },
+    {
+      "index": 60,
+      "identity": "Benjamin_Netanyahu",
+      "role": "known",
+      "frame": 0,
+      "source": "Benjamin_Netanyahu_0003.jpg",
+      "original_pixel_sha256": "05ea6a5805137bc91a2e36345713e44ab112e72627799f94a3b875b9a1380e3b"
+    },
+    {
+      "index": 61,
+      "identity": "Benjamin_Netanyahu",
+      "role": "known",
+      "frame": 1,
+      "source": "Benjamin_Netanyahu_0004.jpg",
+      "original_pixel_sha256": "ad3f9887a948185ba5a8fe19f64b3e8ca02951794df0c9294d71734a4516e1d1"
+    },
+    {
+      "index": 62,
+      "identity": "Bernard_Law",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Bernard_Law_0003.jpg",
+      "original_pixel_sha256": "d1072403e6ae632ab0453ad30f6e708356eb5ed74d14f72eb4d53bea8c1465e9"
+    },
+    {
+      "index": 63,
+      "identity": "Bernard_Law",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Bernard_Law_0004.jpg",
+      "original_pixel_sha256": "589cf188538b93a28316ecb0d8ba5bf646b3c7efbc0e4a266752e679902da5ea"
+    },
+    {
+      "index": 64,
+      "identity": "Bertie_Ahern",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Bertie_Ahern_0003.jpg",
+      "original_pixel_sha256": "f2702706a67dda1439814b3b27ab3b3296556fafae4e6f38bf18d6600d6ebe13"
+    },
+    {
+      "index": 65,
+      "identity": "Bertie_Ahern",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Bertie_Ahern_0004.jpg",
+      "original_pixel_sha256": "661ede229a7295108bdb517d8bf71c900b20512d388177974c95485a113c9ad6"
+    },
+    {
+      "index": 66,
+      "identity": "Bill_Clinton",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Bill_Clinton_0003.jpg",
+      "original_pixel_sha256": "63612311db9142082d5f54314f8ea1502b2bde8595103ea48986d0d7445edbd6"
+    },
+    {
+      "index": 67,
+      "identity": "Bill_Clinton",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Bill_Clinton_0004.jpg",
+      "original_pixel_sha256": "57b16c3ab7fa5e3d9cb31ca164297a728cf0ee86e81029b0f5ebb0ac40fa92c3"
+    },
+    {
+      "index": 68,
+      "identity": "Bill_Gates",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Bill_Gates_0003.jpg",
+      "original_pixel_sha256": "3018e2c13433a6c87215e8d0696e090935eb2f4303ef3c0cfc847ddbc063fbf2"
+    },
+    {
+      "index": 69,
+      "identity": "Bill_Gates",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Bill_Gates_0004.jpg",
+      "original_pixel_sha256": "04a9671382ffd0eedfcf0ee676325a77ceba4afecefa7267fe8efb2ec4e593db"
+    },
+    {
+      "index": 70,
+      "identity": "Binyamin_Ben-Eliezer",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Binyamin_Ben-Eliezer_0003.jpg",
+      "original_pixel_sha256": "66f8ea5c5b8ab3a67ecf9f0d88e92910667ba710972815587a03de8944e069bb"
+    },
+    {
+      "index": 71,
+      "identity": "Binyamin_Ben-Eliezer",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Binyamin_Ben-Eliezer_0004.jpg",
+      "original_pixel_sha256": "3c5661b91cae8ab74497e28c65f067626eb831bcff22d02a48fa06ec43896a4a"
+    },
+    {
+      "index": 72,
+      "identity": "Bob_Graham",
+      "role": "known",
+      "frame": 0,
+      "source": "Bob_Graham_0003.jpg",
+      "original_pixel_sha256": "95505a7848dab74db9a8f9c56372bdec1979135a5e2c1ede81f12fd5ed12b8ad"
+    },
+    {
+      "index": 73,
+      "identity": "Bob_Graham",
+      "role": "known",
+      "frame": 1,
+      "source": "Bob_Graham_0004.jpg",
+      "original_pixel_sha256": "3efa1be51e12efb89cfd8f690de485020c6b5b40346e961909dd5efe307eff00"
+    },
+    {
+      "index": 74,
+      "identity": "Bob_Huggins",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Bob_Huggins_0003.jpg",
+      "original_pixel_sha256": "d6fcd57b0d292a21c30c8636ceec899de91ca502ac0250ac9f4385b2084fad03"
+    },
+    {
+      "index": 75,
+      "identity": "Bob_Huggins",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Bob_Huggins_0004.jpg",
+      "original_pixel_sha256": "7938c5ec03436c137d65408bfc3ee72eeed164858a6c346b72f2a3e09816a66c"
+    },
+    {
+      "index": 76,
+      "identity": "Bud_Selig",
+      "role": "known",
+      "frame": 0,
+      "source": "Bud_Selig_0003.jpg",
+      "original_pixel_sha256": "b75ca8703c6826edd540594ea6c3a56f56a23ed8218c11f41e6c4c494cc45efe"
+    },
+    {
+      "index": 77,
+      "identity": "Bud_Selig",
+      "role": "known",
+      "frame": 1,
+      "source": "Bud_Selig_0004.jpg",
+      "original_pixel_sha256": "601ec57dffb8407e2f45a78025c04c0d33749135ecd049857fffe4088ece0274"
+    },
+    {
+      "index": 78,
+      "identity": "Calista_Flockhart",
+      "role": "known",
+      "frame": 0,
+      "source": "Calista_Flockhart_0003.jpg",
+      "original_pixel_sha256": "18c9a99028d48f09a70500956019df5dbc04af71911a41af92323085a4f81a08"
+    },
+    {
+      "index": 79,
+      "identity": "Calista_Flockhart",
+      "role": "known",
+      "frame": 1,
+      "source": "Calista_Flockhart_0004.jpg",
+      "original_pixel_sha256": "85817b0dc4b8045033c412676fc0958e171a73017eedaa8d8af1101599eaf4a4"
+    },
+    {
+      "index": 80,
+      "identity": "Cameron_Diaz",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Cameron_Diaz_0003.jpg",
+      "original_pixel_sha256": "e013f83495aac0f25ea104ab832532f4a7ee04b2ff9d0ca76c75b012593e7794"
+    },
+    {
+      "index": 81,
+      "identity": "Cameron_Diaz",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Cameron_Diaz_0004.jpg",
+      "original_pixel_sha256": "5654f4e04d80c72beb904148d39b7be479638160a7293e58800499f8ec70e053"
+    },
+    {
+      "index": 82,
+      "identity": "Candie_Kung",
+      "role": "known",
+      "frame": 0,
+      "source": "Candie_Kung_0003.jpg",
+      "original_pixel_sha256": "a12c955fb685b5129e2ceac9ab9ae4609eac118a1dc99569887e0f8ad1127337"
+    },
+    {
+      "index": 83,
+      "identity": "Candie_Kung",
+      "role": "known",
+      "frame": 1,
+      "source": "Candie_Kung_0004.jpg",
+      "original_pixel_sha256": "40be533aa49d7fec3b84090e0daac204edeab765dc17af97c55d6e9bd0cca347"
+    },
+    {
+      "index": 84,
+      "identity": "Carla_Del_Ponte",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Carla_Del_Ponte_0003.jpg",
+      "original_pixel_sha256": "e3faa4b4a37a8dba24b8c63d0751d8fa1db2efa691abba11aab2848e6ade93c9"
+    },
+    {
+      "index": 85,
+      "identity": "Carla_Del_Ponte",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Carla_Del_Ponte_0004.jpg",
+      "original_pixel_sha256": "082376824aa0c3a744222d2a7dd2b94690613a81b3c05d24348afa503d7d3e83"
+    },
+    {
+      "index": 86,
+      "identity": "Carlos_Menem",
+      "role": "known",
+      "frame": 0,
+      "source": "Carlos_Menem_0003.jpg",
+      "original_pixel_sha256": "577b04b874f1f0891250513525d23710adaf6fb8073707ff8a1f1a2158681279"
+    },
+    {
+      "index": 87,
+      "identity": "Carlos_Menem",
+      "role": "known",
+      "frame": 1,
+      "source": "Carlos_Menem_0004.jpg",
+      "original_pixel_sha256": "014e19807041ae63de2c3ea153ec5a56744ebbec4b6e4e3f3f40e8c2996fc76d"
+    },
+    {
+      "index": 88,
+      "identity": "Carrie-Anne_Moss",
+      "role": "known",
+      "frame": 0,
+      "source": "Carrie-Anne_Moss_0003.jpg",
+      "original_pixel_sha256": "68486cb294b836a4b44db6be87d2c4a80ec02899b460095a8dc15d7e3fa1f99a"
+    },
+    {
+      "index": 89,
+      "identity": "Carrie-Anne_Moss",
+      "role": "known",
+      "frame": 1,
+      "source": "Carrie-Anne_Moss_0004.jpg",
+      "original_pixel_sha256": "2a3aacd5a9d57a805b3e1389f0d6297e856facb522b02802463ed18e1c3530bf"
+    },
+    {
+      "index": 90,
+      "identity": "Carson_Palmer",
+      "role": "known",
+      "frame": 0,
+      "source": "Carson_Palmer_0003.jpg",
+      "original_pixel_sha256": "69469aaf5287a54c628c94c2e22fd40a020eb4599820b00599876f8667570604"
+    },
+    {
+      "index": 91,
+      "identity": "Carson_Palmer",
+      "role": "known",
+      "frame": 1,
+      "source": "Carson_Palmer_0004.jpg",
+      "original_pixel_sha256": "60b1e8fbaf3440f1aa32d1344ff1b3b3c88925eda42b37da3c6dfb015872c5de"
+    },
+    {
+      "index": 92,
+      "identity": "Cate_Blanchett",
+      "role": "known",
+      "frame": 0,
+      "source": "Cate_Blanchett_0003.jpg",
+      "original_pixel_sha256": "12b094be14c4db0c5b8e44d79dfffdc37100869242b15b1014b591f333903dfa"
+    },
+    {
+      "index": 93,
+      "identity": "Cate_Blanchett",
+      "role": "known",
+      "frame": 1,
+      "source": "Cate_Blanchett_0004.jpg",
+      "original_pixel_sha256": "a542969f6c5e01e949b64327c514a926dd13ddf9d63e80d9334dab50cbcc0ad6"
+    },
+    {
+      "index": 94,
+      "identity": "Catherine_Deneuve",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Catherine_Deneuve_0003.jpg",
+      "original_pixel_sha256": "c5a567ceda604263e82090e7ca0051433746c4b91ac5882d9076167d54227a5c"
+    },
+    {
+      "index": 95,
+      "identity": "Catherine_Deneuve",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Catherine_Deneuve_0004.jpg",
+      "original_pixel_sha256": "dcedf7ee910b079601b2312eef03c1bf2943c0bc76bd171aee567f3a1d5e5fcb"
+    },
+    {
+      "index": 96,
+      "identity": "Catherine_Zeta-Jones",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Catherine_Zeta-Jones_0003.jpg",
+      "original_pixel_sha256": "cfc939a6305d4744f26d64df33356fd798eeae59ce28568f393d6cca9f3d1ce7"
+    },
+    {
+      "index": 97,
+      "identity": "Catherine_Zeta-Jones",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Catherine_Zeta-Jones_0004.jpg",
+      "original_pixel_sha256": "928691875f5e2bbe20af7cc3143aa36d65da6b5eed78d1f4548961a72cef1662"
+    },
+    {
+      "index": 98,
+      "identity": "Celine_Dion",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Celine_Dion_0003.jpg",
+      "original_pixel_sha256": "281b5ce22c89ef5b0f6c50a85ae6e038a72fb10400e2c60c98f87f3727fbba73"
+    },
+    {
+      "index": 99,
+      "identity": "Celine_Dion",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Celine_Dion_0004.jpg",
+      "original_pixel_sha256": "ab3410fa39c0587f66d69c0bb4b98e64e85d81236bce5c4daf569ae0f5979fb9"
+    },
+    {
+      "index": 100,
+      "identity": "Cesar_Gaviria",
+      "role": "known",
+      "frame": 0,
+      "source": "Cesar_Gaviria_0003.jpg",
+      "original_pixel_sha256": "6d83416d1dd018de2fc9a870802ece474f5163ea54abcda87419fb18b5010fbc"
+    },
+    {
+      "index": 101,
+      "identity": "Cesar_Gaviria",
+      "role": "known",
+      "frame": 1,
+      "source": "Cesar_Gaviria_0004.jpg",
+      "original_pixel_sha256": "c361f2b93b60428416a4cdff701baff6d1ef31b105b78cbfabc27e7a233f6cba"
+    },
+    {
+      "index": 102,
+      "identity": "Charles_Taylor",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Charles_Taylor_0003.jpg",
+      "original_pixel_sha256": "80792ffe40f47e164f07b910325add1ef84bc96bfbeb6a3945aaa1fb3fd483e6"
+    },
+    {
+      "index": 103,
+      "identity": "Charles_Taylor",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Charles_Taylor_0004.jpg",
+      "original_pixel_sha256": "b26110d37fa10490ae80414b11b5728788a5eb0769533d3941fb78d9169e07df"
+    },
+    {
+      "index": 104,
+      "identity": "Charlton_Heston",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Charlton_Heston_0003.jpg",
+      "original_pixel_sha256": "44b7efdd288ee00581554df94da4c032bd166467e9fe96bcdf24f6d8889c3dfd"
+    },
+    {
+      "index": 105,
+      "identity": "Charlton_Heston",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Charlton_Heston_0004.jpg",
+      "original_pixel_sha256": "7fdf642499bfe1824b6bd8c3752bf0592d74f40515339331806a26e0ba79ccfd"
+    },
+    {
+      "index": 106,
+      "identity": "Chen_Shui-bian",
+      "role": "known",
+      "frame": 0,
+      "source": "Chen_Shui-bian_0003.jpg",
+      "original_pixel_sha256": "5ce91c9c37d5da65e4952ecd6f9285a0c86b4e48b344380eca4a94d643833a15"
+    },
+    {
+      "index": 107,
+      "identity": "Chen_Shui-bian",
+      "role": "known",
+      "frame": 1,
+      "source": "Chen_Shui-bian_0004.jpg",
+      "original_pixel_sha256": "3b73423e0497407ad83f86c88208694e573107833337f5fe437ecb0a3f6a54d1"
+    },
+    {
+      "index": 108,
+      "identity": "Cherie_Blair",
+      "role": "known",
+      "frame": 0,
+      "source": "Cherie_Blair_0003.jpg",
+      "original_pixel_sha256": "2bbcab3846984cad8b5dff38a9ea83c90cdb2e31054de5c835d5125e3855978e"
+    },
+    {
+      "index": 109,
+      "identity": "Cherie_Blair",
+      "role": "known",
+      "frame": 1,
+      "source": "Cherie_Blair_0004.jpg",
+      "original_pixel_sha256": "e124fbac71e0bbab6758a815332d302dc6cf226ddd1877523bab0ab652b6cf28"
+    },
+    {
+      "index": 110,
+      "identity": "Christopher_Walken",
+      "role": "known",
+      "frame": 0,
+      "source": "Christopher_Walken_0003.jpg",
+      "original_pixel_sha256": "49cf182550a13d13a7b4f918f2cef9c5af67aab08bed1e4973d6c9ce412f90ba"
+    },
+    {
+      "index": 111,
+      "identity": "Christopher_Walken",
+      "role": "known",
+      "frame": 1,
+      "source": "Christopher_Walken_0004.jpg",
+      "original_pixel_sha256": "ed8c8bf253f5915911c48dc74dc75d47fbd1c0a0124a1630d8ae15269bc4be03"
+    },
+    {
+      "index": 112,
+      "identity": "Ciro_Gomes",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ciro_Gomes_0003.jpg",
+      "original_pixel_sha256": "2ae897eabdaca56f2cd3911c30ccbadf07e159a28fa351f6a47b6bb0e6c7ded3"
+    },
+    {
+      "index": 113,
+      "identity": "Ciro_Gomes",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ciro_Gomes_0004.jpg",
+      "original_pixel_sha256": "c9709e1b8c01363c9e7b220ace50cc4fe3c5441f2aa5b9d0daec169b75fd699e"
+    },
+    {
+      "index": 114,
+      "identity": "Clint_Eastwood",
+      "role": "known",
+      "frame": 0,
+      "source": "Clint_Eastwood_0003.jpg",
+      "original_pixel_sha256": "5d6e95dfc35b385876c5df4cd8c8553e45aa94f8bf069a57e5b6d190a5cc842a"
+    },
+    {
+      "index": 115,
+      "identity": "Clint_Eastwood",
+      "role": "known",
+      "frame": 1,
+      "source": "Clint_Eastwood_0004.jpg",
+      "original_pixel_sha256": "60f90e17cc372151065155706c6ff3e541ce1c037cb1f86ba8ab24f6eb036413"
+    },
+    {
+      "index": 116,
+      "identity": "Colin_Farrell",
+      "role": "known",
+      "frame": 0,
+      "source": "Colin_Farrell_0003.jpg",
+      "original_pixel_sha256": "403aa471b35fe7b90f74519bb860cf34e2b4326273dbe6f23ceb7631779a12a1"
+    },
+    {
+      "index": 117,
+      "identity": "Colin_Farrell",
+      "role": "known",
+      "frame": 1,
+      "source": "Colin_Farrell_0004.jpg",
+      "original_pixel_sha256": "39543cea20ab7a63ddf7b1f9658b84f61134e644a4ac05ae08f1c5dd7794f9b2"
+    },
+    {
+      "index": 118,
+      "identity": "Colin_Powell",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Colin_Powell_0003.jpg",
+      "original_pixel_sha256": "00bf446c300e9a339a575e91afeccac2e8f7e7bbca808388c6e16fa73558518a"
+    },
+    {
+      "index": 119,
+      "identity": "Colin_Powell",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Colin_Powell_0004.jpg",
+      "original_pixel_sha256": "491d162394ff6e799df203cccf8f6239aff29b4b9432cf19af003b41c20c9c10"
+    },
+    {
+      "index": 120,
+      "identity": "Condoleezza_Rice",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Condoleezza_Rice_0003.jpg",
+      "original_pixel_sha256": "02b7ff73a4579c55fc990202b0a1fc175d13ab0dedea23083dbc08f5799b7315"
+    },
+    {
+      "index": 121,
+      "identity": "Condoleezza_Rice",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Condoleezza_Rice_0004.jpg",
+      "original_pixel_sha256": "e9b6d2c51467ab98ef19518f4d5eb54ef64d5ddd7d766fc4a7f62a0806f8be69"
+    },
+    {
+      "index": 122,
+      "identity": "Costas_Simitis",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Costas_Simitis_0003.jpg",
+      "original_pixel_sha256": "4e1c9d09d14b4a07bb0ec34e715d98b142b76251e805093819bc85f942457763"
+    },
+    {
+      "index": 123,
+      "identity": "Costas_Simitis",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Costas_Simitis_0004.jpg",
+      "original_pixel_sha256": "b3491d5f1b408fa0ef5013f49105da010314f56231a53b46ab3da6b8d293118b"
+    },
+    {
+      "index": 124,
+      "identity": "Daisy_Fuentes",
+      "role": "known",
+      "frame": 0,
+      "source": "Daisy_Fuentes_0003.jpg",
+      "original_pixel_sha256": "2f935a8231e67d6d3801e6c507d9a318ea5cf12990f514ce43872f2cf01068dc"
+    },
+    {
+      "index": 125,
+      "identity": "Daisy_Fuentes",
+      "role": "known",
+      "frame": 1,
+      "source": "Daisy_Fuentes_0004.jpg",
+      "original_pixel_sha256": "be5686091dceec7686bab028c8422946f9de6f47d3d6c99949ed985193d73c40"
+    },
+    {
+      "index": 126,
+      "identity": "Dale_Earnhardt_Jr",
+      "role": "known",
+      "frame": 0,
+      "source": "Dale_Earnhardt_Jr_0003.jpg",
+      "original_pixel_sha256": "0f3e638151e0957d9db39e8cd2e01449d814927db0ff7faf0ddd1b3091d4929c"
+    },
+    {
+      "index": 127,
+      "identity": "Dale_Earnhardt_Jr",
+      "role": "known",
+      "frame": 1,
+      "source": "Dale_Earnhardt_Jr_0004.jpg",
+      "original_pixel_sha256": "82a99c669d3596dd5444120a9055022ee8db2cf37d53d332cc495a228006e77a"
+    },
+    {
+      "index": 128,
+      "identity": "Daniel_Radcliffe",
+      "role": "known",
+      "frame": 0,
+      "source": "Daniel_Radcliffe_0003.jpg",
+      "original_pixel_sha256": "651deb37be1128ad22ee7d597e725720e160d485809ced35942b269c1035d99c"
+    },
+    {
+      "index": 129,
+      "identity": "Daniel_Radcliffe",
+      "role": "known",
+      "frame": 1,
+      "source": "Daniel_Radcliffe_0004.jpg",
+      "original_pixel_sha256": "00ada3ab400d2bc59ddbe410f27ba82f34d04dd46e0a1f1249c7952cf87f7beb"
+    },
+    {
+      "index": 130,
+      "identity": "David_Anderson",
+      "role": "unknown",
+      "frame": 0,
+      "source": "David_Anderson_0003.jpg",
+      "original_pixel_sha256": "2e98277e457cb9c0b5933016a632f4f342913569cf0c99060675c18aeb703ace"
+    },
+    {
+      "index": 131,
+      "identity": "David_Anderson",
+      "role": "unknown",
+      "frame": 1,
+      "source": "David_Anderson_0004.jpg",
+      "original_pixel_sha256": "994c58eb16b2080d22f9a0aceb23e42d1d96dd518923fe074b833f38c1218a85"
+    },
+    {
+      "index": 132,
+      "identity": "David_Beckham",
+      "role": "unknown",
+      "frame": 0,
+      "source": "David_Beckham_0003.jpg",
+      "original_pixel_sha256": "b4a5082a34977323d7e2a548b5fedb4f33cd5155cd3b3c5c7a7b164d0efaef92"
+    },
+    {
+      "index": 133,
+      "identity": "David_Beckham",
+      "role": "unknown",
+      "frame": 1,
+      "source": "David_Beckham_0004.jpg",
+      "original_pixel_sha256": "7dedceec20a77a30ca370146c424766d965ea2b0640a7a1a8d6abc768fd9534d"
+    },
+    {
+      "index": 134,
+      "identity": "David_Hyde_Pierce",
+      "role": "known",
+      "frame": 0,
+      "source": "David_Hyde_Pierce_0003.jpg",
+      "original_pixel_sha256": "a8e6fbbec1a8c14c96909a6dc532371cbf9a22c2b6d2158afcf91c8026e631aa"
+    },
+    {
+      "index": 135,
+      "identity": "David_Hyde_Pierce",
+      "role": "known",
+      "frame": 1,
+      "source": "David_Hyde_Pierce_0004.jpg",
+      "original_pixel_sha256": "b9a36ec0745b518819a671bc51d32d7353139cb01b1dc1904be4fb2261f0a0eb"
+    },
+    {
+      "index": 136,
+      "identity": "David_Stern",
+      "role": "unknown",
+      "frame": 0,
+      "source": "David_Stern_0003.jpg",
+      "original_pixel_sha256": "61001f306c26f79576d4a9957d8e663a87293ef4ee19c71bac8e76424b95c083"
+    },
+    {
+      "index": 137,
+      "identity": "David_Stern",
+      "role": "unknown",
+      "frame": 1,
+      "source": "David_Stern_0004.jpg",
+      "original_pixel_sha256": "b32f9c1b8a0c696e2c0cfa4a357540f265d68c97126ed625ca115d56ffd080e1"
+    },
+    {
+      "index": 138,
+      "identity": "David_Trimble",
+      "role": "unknown",
+      "frame": 0,
+      "source": "David_Trimble_0003.jpg",
+      "original_pixel_sha256": "40f6d15741824741ffa54388b0f0a016d2edb4e3cadff0641d3cd5baf39830ac"
+    },
+    {
+      "index": 139,
+      "identity": "David_Trimble",
+      "role": "unknown",
+      "frame": 1,
+      "source": "David_Trimble_0004.jpg",
+      "original_pixel_sha256": "e05728566141f713011f9b59b18bb94475edaad7337446032191d40ef42a3f08"
+    },
+    {
+      "index": 140,
+      "identity": "Demi_Moore",
+      "role": "known",
+      "frame": 0,
+      "source": "Demi_Moore_0003.jpg",
+      "original_pixel_sha256": "e2f739f170502ea3650bb3dc61445d3ce2bbad8ee3c8eda9ec2d9df6e58a7c75"
+    },
+    {
+      "index": 141,
+      "identity": "Demi_Moore",
+      "role": "known",
+      "frame": 1,
+      "source": "Demi_Moore_0004.jpg",
+      "original_pixel_sha256": "92fa7a29fa9a3fc6cec20c0e948bd8a7dacccfaecad6868009ecbfef15aa62c9"
+    },
+    {
+      "index": 142,
+      "identity": "Denzel_Washington",
+      "role": "known",
+      "frame": 0,
+      "source": "Denzel_Washington_0003.jpg",
+      "original_pixel_sha256": "2fc5676f0522103235de1e3056b1fe3919af722846ae845a7f92e5032fef2449"
+    },
+    {
+      "index": 143,
+      "identity": "Denzel_Washington",
+      "role": "known",
+      "frame": 1,
+      "source": "Denzel_Washington_0004.jpg",
+      "original_pixel_sha256": "f342257a8ec3e8d823cb8a85ee0b43cdde4f9b2f1ffa564af5208bafd2aa5ecc"
+    },
+    {
+      "index": 144,
+      "identity": "Derek_Jeter",
+      "role": "known",
+      "frame": 0,
+      "source": "Derek_Jeter_0003.jpg",
+      "original_pixel_sha256": "b9d1dc7d05b4416dd02e36ea6b5912908873b64a8c05ed18e80c38db4a0e4aeb"
+    },
+    {
+      "index": 145,
+      "identity": "Derek_Jeter",
+      "role": "known",
+      "frame": 1,
+      "source": "Derek_Jeter_0004.jpg",
+      "original_pixel_sha256": "993d7eb731df4c3f6b97ee3e4288d14b9f40554277e51be62344113df2499df1"
+    },
+    {
+      "index": 146,
+      "identity": "Dick_Cheney",
+      "role": "known",
+      "frame": 0,
+      "source": "Dick_Cheney_0003.jpg",
+      "original_pixel_sha256": "414400eb761f46c59b806a1e46aa4eed4d1babf63109f71f62872155046bb0d6"
+    },
+    {
+      "index": 147,
+      "identity": "Dick_Cheney",
+      "role": "known",
+      "frame": 1,
+      "source": "Dick_Cheney_0004.jpg",
+      "original_pixel_sha256": "28f9d3910f5e7049d256cbb604c1e01cd9f3e7ce8f0dccf76d51044f2814e224"
+    },
+    {
+      "index": 148,
+      "identity": "Don_Siegelman",
+      "role": "known",
+      "frame": 0,
+      "source": "Don_Siegelman_0003.jpg",
+      "original_pixel_sha256": "f76d70fcb9d017d09401240ee6eed1e84f10e6267ad5f69328e0cff74b1089a1"
+    },
+    {
+      "index": 149,
+      "identity": "Don_Siegelman",
+      "role": "known",
+      "frame": 1,
+      "source": "Don_Siegelman_0004.jpg",
+      "original_pixel_sha256": "036caefe96fd3af1be6a820979dc4d6dca6630afc46a8fc610422cdef508577f"
+    },
+    {
+      "index": 150,
+      "identity": "Donald_Fehr",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Donald_Fehr_0003.jpg",
+      "original_pixel_sha256": "a833d6daa134a51df67be3472970131cba0300e9b3e21ba8b8484a94730591b8"
+    },
+    {
+      "index": 151,
+      "identity": "Donald_Fehr",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Donald_Fehr_0004.jpg",
+      "original_pixel_sha256": "a75922fee12e24dac9abfa9f9831106d9c3bee2d6cd573d387f4848574342d8e"
+    },
+    {
+      "index": 152,
+      "identity": "Eduard_Shevardnadze",
+      "role": "known",
+      "frame": 0,
+      "source": "Eduard_Shevardnadze_0003.jpg",
+      "original_pixel_sha256": "d40f16573c3fb67d75f6b46821954ee9a0f9e455b21e33acdd6951f6d7ccc4de"
+    },
+    {
+      "index": 153,
+      "identity": "Eduard_Shevardnadze",
+      "role": "known",
+      "frame": 1,
+      "source": "Eduard_Shevardnadze_0004.jpg",
+      "original_pixel_sha256": "34b907131dcf58e6df03cfd43853ad19eff71617b091b39f1f719cbb436a7d94"
+    },
+    {
+      "index": 154,
+      "identity": "Eduardo_Duhalde",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Eduardo_Duhalde_0003.jpg",
+      "original_pixel_sha256": "75748e1957064d6bfec9da520ed25aee6a0d081083a5a173cbdc0a69a25887fe"
+    },
+    {
+      "index": 155,
+      "identity": "Eduardo_Duhalde",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Eduardo_Duhalde_0004.jpg",
+      "original_pixel_sha256": "e32df9f8e6a168ed48c44eb0915834d55bde98b2188d81e6f850bc86292fd643"
+    },
+    {
+      "index": 156,
+      "identity": "Eliane_Karp",
+      "role": "known",
+      "frame": 0,
+      "source": "Eliane_Karp_0003.jpg",
+      "original_pixel_sha256": "189a23a982c2b6172946577d690ffafb9313bb7c063ebe2667fe165b28174172"
+    },
+    {
+      "index": 157,
+      "identity": "Eliane_Karp",
+      "role": "known",
+      "frame": 1,
+      "source": "Eliane_Karp_0004.jpg",
+      "original_pixel_sha256": "56e7b1914f03c50d27c0425fccafe0a5685858e210b11768757d000619c10bb3"
+    },
+    {
+      "index": 158,
+      "identity": "Elizabeth_Hurley",
+      "role": "known",
+      "frame": 0,
+      "source": "Elizabeth_Hurley_0003.jpg",
+      "original_pixel_sha256": "a1f6a91246eb85061fba1494fc9b71bcd34688e72164bcdb4a0e0600a9bfb2f3"
+    },
+    {
+      "index": 159,
+      "identity": "Elizabeth_Hurley",
+      "role": "known",
+      "frame": 1,
+      "source": "Elizabeth_Hurley_0004.jpg",
+      "original_pixel_sha256": "2b4639c212d53836f73aa1204b398c53ae5d86624e62081a289de4b8e8dad3eb"
+    },
+    {
+      "index": 160,
+      "identity": "Elton_John",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Elton_John_0003.jpg",
+      "original_pixel_sha256": "6b21d408c5bf9970dde4ea61b6eb3b50970d55a1883df5e3f433ba71db4c63f3"
+    },
+    {
+      "index": 161,
+      "identity": "Elton_John",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Elton_John_0004.jpg",
+      "original_pixel_sha256": "693f1fe384d48e291e2516fe2d34deb2205c703e2c354d7ea630dfc71f12a86d"
+    },
+    {
+      "index": 162,
+      "identity": "Emanuel_Ginobili",
+      "role": "known",
+      "frame": 0,
+      "source": "Emanuel_Ginobili_0003.jpg",
+      "original_pixel_sha256": "44e6166fa8ea00acbfc016a0da742cafb9a3716fd3f1c4b7ed1c976817676cea"
+    },
+    {
+      "index": 163,
+      "identity": "Emanuel_Ginobili",
+      "role": "known",
+      "frame": 1,
+      "source": "Emanuel_Ginobili_0004.jpg",
+      "original_pixel_sha256": "85dac4eda88393a9372496e9283ac70332767a7ea35864e3cc953af0ad00bc30"
+    },
+    {
+      "index": 164,
+      "identity": "Emma_Watson",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Emma_Watson_0003.jpg",
+      "original_pixel_sha256": "515882cbd50e6181ed6b5f89612439efed7fbcdd7afc7831295eca524710f026"
+    },
+    {
+      "index": 165,
+      "identity": "Emma_Watson",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Emma_Watson_0004.jpg",
+      "original_pixel_sha256": "c27a7394f1640792ebb07b6ca45c03878ab8db93c1567187848f580358dfe131"
+    },
+    {
+      "index": 166,
+      "identity": "Ernie_Els",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ernie_Els_0003.jpg",
+      "original_pixel_sha256": "48edbd6df41d3e4059110a2f3706891d6e3bac0744949b186d70b2ba210d8012"
+    },
+    {
+      "index": 167,
+      "identity": "Ernie_Els",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ernie_Els_0004.jpg",
+      "original_pixel_sha256": "2545c2ce9271aa69657c883bc7ab62b301e0b30e2428344ab60914913a27fa2a"
+    },
+    {
+      "index": 168,
+      "identity": "Fayssal_Mekdad",
+      "role": "known",
+      "frame": 0,
+      "source": "Fayssal_Mekdad_0003.jpg",
+      "original_pixel_sha256": "d29744cb6de293a3eb5aaecf0f5bd60109fc4e973b1350b9d33dd571875870f0"
+    },
+    {
+      "index": 169,
+      "identity": "Fayssal_Mekdad",
+      "role": "known",
+      "frame": 1,
+      "source": "Fayssal_Mekdad_0004.jpg",
+      "original_pixel_sha256": "4a81da57ea4f6f6f3e0036df83dc81dae6a6256fe2bb72d8071a26bd551b5582"
+    },
+    {
+      "index": 170,
+      "identity": "Felipe_Perez_Roque",
+      "role": "known",
+      "frame": 0,
+      "source": "Felipe_Perez_Roque_0003.jpg",
+      "original_pixel_sha256": "d7ac60e7a844981a3e49f2975124aaccf115af7a431079f20e0ecaa05f9044f5"
+    },
+    {
+      "index": 171,
+      "identity": "Felipe_Perez_Roque",
+      "role": "known",
+      "frame": 1,
+      "source": "Felipe_Perez_Roque_0004.jpg",
+      "original_pixel_sha256": "42fd87f44c5f6cf85e262040cefb798f3773e8545981e047dd9f5aefbbe08373"
+    },
+    {
+      "index": 172,
+      "identity": "Fidel_Castro",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Fidel_Castro_0003.jpg",
+      "original_pixel_sha256": "aba2b3380241ea7b2223cf6c685ea205ba94d3f1ee2de1441c58697b1a1113d5"
+    },
+    {
+      "index": 173,
+      "identity": "Fidel_Castro",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Fidel_Castro_0004.jpg",
+      "original_pixel_sha256": "6669228cabf41380e7f79c8f5d22a4d50bd39bade3c998675581e71bd67d5584"
+    },
+    {
+      "index": 174,
+      "identity": "Francisco_Flores",
+      "role": "known",
+      "frame": 0,
+      "source": "Francisco_Flores_0003.jpg",
+      "original_pixel_sha256": "7acbc48b9a08c8b4ad92956eac3384b225c88396c7a875c072138241a08f762a"
+    },
+    {
+      "index": 175,
+      "identity": "Francisco_Flores",
+      "role": "known",
+      "frame": 1,
+      "source": "Francisco_Flores_0004.jpg",
+      "original_pixel_sha256": "12977b1d7ef0ced630b8a4290b0ff163bdd8dc48749f3ea7271673aa3252a306"
+    },
+    {
+      "index": 176,
+      "identity": "Frank_Solich",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Frank_Solich_0003.jpg",
+      "original_pixel_sha256": "ddb60539acccdea3e862d8c7a9cf9ae655496ba14ca50603c913bd9cd4c3f2dd"
+    },
+    {
+      "index": 177,
+      "identity": "Frank_Solich",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Frank_Solich_0004.jpg",
+      "original_pixel_sha256": "0141221bbd885a207a71862efe6e9852d4d8cfaa6c864f7692116664521912f5"
+    },
+    {
+      "index": 178,
+      "identity": "Franz_Fischler",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Franz_Fischler_0003.jpg",
+      "original_pixel_sha256": "015f5332f0fbef69f51965fa7c883ceb7ea4edddb37f76a69bb392a34c816c01"
+    },
+    {
+      "index": 179,
+      "identity": "Franz_Fischler",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Franz_Fischler_0004.jpg",
+      "original_pixel_sha256": "49a9bd54dec3742666a7c724b93ba155bc63323e3e4c15b4680aa1ddd100890e"
+    },
+    {
+      "index": 180,
+      "identity": "Fujio_Cho",
+      "role": "known",
+      "frame": 0,
+      "source": "Fujio_Cho_0003.jpg",
+      "original_pixel_sha256": "11031515683f04aca535b8cd2b60b3741c2971a7e82fc406371fb373a6b8b5d8"
+    },
+    {
+      "index": 181,
+      "identity": "Fujio_Cho",
+      "role": "known",
+      "frame": 1,
+      "source": "Fujio_Cho_0004.jpg",
+      "original_pixel_sha256": "1f5cc170e2bb80f83e752b23ba5fcbcee972afba3a61d9e2f296ffa05cbb79eb"
+    },
+    {
+      "index": 182,
+      "identity": "GL_Peiris",
+      "role": "known",
+      "frame": 0,
+      "source": "GL_Peiris_0003.jpg",
+      "original_pixel_sha256": "13d0e0f6457563d347aa437d39c268e8b051d857018baf6b6ab9ceac0361c7ea"
+    },
+    {
+      "index": 183,
+      "identity": "GL_Peiris",
+      "role": "known",
+      "frame": 1,
+      "source": "GL_Peiris_0004.jpg",
+      "original_pixel_sha256": "0888179df7680bcf98ea5936f39a3cee3b3493319b0005ca54ec61ceed485fff"
+    },
+    {
+      "index": 184,
+      "identity": "George_HW_Bush",
+      "role": "known",
+      "frame": 0,
+      "source": "George_HW_Bush_0003.jpg",
+      "original_pixel_sha256": "c5f19e92bca1293dc404a263b8cc74b13c0c75622296d956d235c1e951e9f236"
+    },
+    {
+      "index": 185,
+      "identity": "George_HW_Bush",
+      "role": "known",
+      "frame": 1,
+      "source": "George_HW_Bush_0004.jpg",
+      "original_pixel_sha256": "19dc8e56a108c25b50a346a379f0c17e7d0f1d60928d9e642515c39f74fa6737"
+    },
+    {
+      "index": 186,
+      "identity": "George_Papandreou",
+      "role": "unknown",
+      "frame": 0,
+      "source": "George_Papandreou_0003.jpg",
+      "original_pixel_sha256": "137d011b9382a5e25d3c7ac7cf390faf3765967b551c5a807d0a6f7dcb6d198a"
+    },
+    {
+      "index": 187,
+      "identity": "George_Papandreou",
+      "role": "unknown",
+      "frame": 1,
+      "source": "George_Papandreou_0004.jpg",
+      "original_pixel_sha256": "1ffd96feedc51a213142e8c6823e22494d6c7710b9dd5f578f5cfbafe4d88ba0"
+    },
+    {
+      "index": 188,
+      "identity": "George_Pataki",
+      "role": "known",
+      "frame": 0,
+      "source": "George_Pataki_0003.jpg",
+      "original_pixel_sha256": "0697f24fb895de411a50be6bae4b7f7120dca59f40722caffd178519bcb5f03c"
+    },
+    {
+      "index": 189,
+      "identity": "George_Pataki",
+      "role": "known",
+      "frame": 1,
+      "source": "George_Pataki_0004.jpg",
+      "original_pixel_sha256": "b539ffad7f80c3e5ed964d387eb601bc741f62423a98cd554fcee903bcfbcf65"
+    },
+    {
+      "index": 190,
+      "identity": "George_Robertson",
+      "role": "known",
+      "frame": 0,
+      "source": "George_Robertson_0003.jpg",
+      "original_pixel_sha256": "5cc5bff5cb2612a0193a005df22f8e21dfe807c08fd6640e4c7bd2135ac2da83"
+    },
+    {
+      "index": 191,
+      "identity": "George_Robertson",
+      "role": "known",
+      "frame": 1,
+      "source": "George_Robertson_0004.jpg",
+      "original_pixel_sha256": "69b40f30cfc6406d2e54bdf5ac4be171378ee97cca1c18baf3934bd02574854e"
+    },
+    {
+      "index": 192,
+      "identity": "George_W_Bush",
+      "role": "known",
+      "frame": 0,
+      "source": "George_W_Bush_0003.jpg",
+      "original_pixel_sha256": "d46631ddd789aeef4dd74c16e12c7e4095f2c4c62bec8bc07c08ef4b3cca2626"
+    },
+    {
+      "index": 193,
+      "identity": "George_W_Bush",
+      "role": "known",
+      "frame": 1,
+      "source": "George_W_Bush_0004.jpg",
+      "original_pixel_sha256": "26141bc0882be8f27185765c29bae72d921886ca9d0425a87f8c15cc6f8356b7"
+    },
+    {
+      "index": 194,
+      "identity": "Gerhard_Schroeder",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Gerhard_Schroeder_0003.jpg",
+      "original_pixel_sha256": "3e9ce45737ec6a43caba6d2e7e1aab856facb70b4071b0e2f420686cdf84f3a6"
+    },
+    {
+      "index": 195,
+      "identity": "Gerhard_Schroeder",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Gerhard_Schroeder_0004.jpg",
+      "original_pixel_sha256": "f800bc38d554b6a5eba854f43221c164a0ace7c7d23f0f0c05442f98b9c5d90d"
+    },
+    {
+      "index": 196,
+      "identity": "Gerry_Adams",
+      "role": "known",
+      "frame": 0,
+      "source": "Gerry_Adams_0003.jpg",
+      "original_pixel_sha256": "cb4158b31ff03b2249e972e2076d56c0f221ed83c8f228810d7a96118124b913"
+    },
+    {
+      "index": 197,
+      "identity": "Gerry_Adams",
+      "role": "known",
+      "frame": 1,
+      "source": "Gerry_Adams_0004.jpg",
+      "original_pixel_sha256": "ccd604a5e73e55c10a347615b5ff740f523a4d0c9e6e0e2577b858db2703aeb1"
+    },
+    {
+      "index": 198,
+      "identity": "Gil_de_Ferran",
+      "role": "known",
+      "frame": 0,
+      "source": "Gil_de_Ferran_0003.jpg",
+      "original_pixel_sha256": "5ec486218c579348e5badece7304cc21fee0d7ba677feb68d44abe2c9114c206"
+    },
+    {
+      "index": 199,
+      "identity": "Gil_de_Ferran",
+      "role": "known",
+      "frame": 1,
+      "source": "Gil_de_Ferran_0004.jpg",
+      "original_pixel_sha256": "a95c5ed31ce4b15a5495ad43de6c345ca54e35900b2f802cc5bf4adc666e1e31"
+    },
+    {
+      "index": 200,
+      "identity": "Gilberto_Rodriguez_Orejuela",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Gilberto_Rodriguez_Orejuela_0003.jpg",
+      "original_pixel_sha256": "6659cf501010a3d5ab27b23742573f8554a53906180a75a9c6de017802bbdfcd"
+    },
+    {
+      "index": 201,
+      "identity": "Gilberto_Rodriguez_Orejuela",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Gilberto_Rodriguez_Orejuela_0004.jpg",
+      "original_pixel_sha256": "a7730f6f52232c73986863651d04c8827f99e57a29eeb52fc23307841cbee10b"
+    },
+    {
+      "index": 202,
+      "identity": "Giuseppe_Gibilisco",
+      "role": "known",
+      "frame": 0,
+      "source": "Giuseppe_Gibilisco_0003.jpg",
+      "original_pixel_sha256": "48d3de3aaed4e255e59f4be5c0f5113bd66701b07531fb0aa3304ad2e41d9b35"
+    },
+    {
+      "index": 203,
+      "identity": "Giuseppe_Gibilisco",
+      "role": "known",
+      "frame": 1,
+      "source": "Giuseppe_Gibilisco_0004.jpg",
+      "original_pixel_sha256": "7acb4f25dbea4d6dc14d0cebdbb8eeb178b0dd4ccac45e531f1eb4eb3d454a40"
+    },
+    {
+      "index": 204,
+      "identity": "Gloria_Macapagal_Arroyo",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Gloria_Macapagal_Arroyo_0003.jpg",
+      "original_pixel_sha256": "13aba7b408751a622e9ab5f9e079c91f3a51d3c1bd41f4ba3f77f62c651c6e5b"
+    },
+    {
+      "index": 205,
+      "identity": "Gloria_Macapagal_Arroyo",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Gloria_Macapagal_Arroyo_0004.jpg",
+      "original_pixel_sha256": "53e90792540e35587edbcc8f86e0222136b0f283e373413a61e3f014188f54c4"
+    },
+    {
+      "index": 206,
+      "identity": "Goldie_Hawn",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Goldie_Hawn_0003.jpg",
+      "original_pixel_sha256": "a9e0db13ee6b11030dacd827a0814a70d9a26a19d6a7448823b1ce25c0d2c2eb"
+    },
+    {
+      "index": 207,
+      "identity": "Goldie_Hawn",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Goldie_Hawn_0004.jpg",
+      "original_pixel_sha256": "0903e4431acba34d75959371bfd2084d5881685fc624138da3096ecabbae13ff"
+    },
+    {
+      "index": 208,
+      "identity": "Gordon_Brown",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Gordon_Brown_0003.jpg",
+      "original_pixel_sha256": "0c77cde3c3c12cb4d588d5ed2d8714156f28254242e8bc26ad29acd3b5939b49"
+    },
+    {
+      "index": 209,
+      "identity": "Gordon_Brown",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Gordon_Brown_0004.jpg",
+      "original_pixel_sha256": "783f47f0c184b2bfadd35187d3839406af805d90fc64ae282495176b289a4cd6"
+    },
+    {
+      "index": 210,
+      "identity": "Guillermo_Coria",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Guillermo_Coria_0003.jpg",
+      "original_pixel_sha256": "0f6bb942723b069caa7bd65904a3e2a7a81a33ae81cc9c11c01250c7f41a0e92"
+    },
+    {
+      "index": 211,
+      "identity": "Guillermo_Coria",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Guillermo_Coria_0004.jpg",
+      "original_pixel_sha256": "30af510335865bc13707e26e892efb4a7e0b95386e18bf02315ca0dfb51d7665"
+    },
+    {
+      "index": 212,
+      "identity": "Gunter_Pleuger",
+      "role": "known",
+      "frame": 0,
+      "source": "Gunter_Pleuger_0003.jpg",
+      "original_pixel_sha256": "ae34bd04417c29add6e81750dc3d39848f2b9403be98ef94f87c0e091c31eb65"
+    },
+    {
+      "index": 213,
+      "identity": "Gunter_Pleuger",
+      "role": "known",
+      "frame": 1,
+      "source": "Gunter_Pleuger_0004.jpg",
+      "original_pixel_sha256": "b418fcfed0b61540dd4299b7fefde65806136dbfac198b63ada1c290830f212e"
+    },
+    {
+      "index": 214,
+      "identity": "Gwyneth_Paltrow",
+      "role": "known",
+      "frame": 0,
+      "source": "Gwyneth_Paltrow_0003.jpg",
+      "original_pixel_sha256": "340e61d81acf24292d1cff949fbc2826f4e24da536f96e7ee8b2bda6259c19b5"
+    },
+    {
+      "index": 215,
+      "identity": "Gwyneth_Paltrow",
+      "role": "known",
+      "frame": 1,
+      "source": "Gwyneth_Paltrow_0004.jpg",
+      "original_pixel_sha256": "7096a2c67d28c0d01f412067d3f856cc342444e5a43ed7d1363917b50dc30a0e"
+    },
+    {
+      "index": 216,
+      "identity": "Hal_Gehman",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Hal_Gehman_0003.jpg",
+      "original_pixel_sha256": "5cc9821816176f01fa391905d6736d67948fa61945c9e9b51cc11acbf9b496a7"
+    },
+    {
+      "index": 217,
+      "identity": "Hal_Gehman",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Hal_Gehman_0004.jpg",
+      "original_pixel_sha256": "966601edf8cd1d45a942fc868f73cb88588df36dabb2d6f8ebc5c95d194f5a1f"
+    },
+    {
+      "index": 218,
+      "identity": "Halle_Berry",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Halle_Berry_0003.jpg",
+      "original_pixel_sha256": "7c4dbbe9bdc0a212eb987f58657e8e41147fa0c48c66c1201d14a997410e4c44"
+    },
+    {
+      "index": 219,
+      "identity": "Halle_Berry",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Halle_Berry_0004.jpg",
+      "original_pixel_sha256": "0d3daf34d80b9580514f9b8c8819f3478a8df7fb8bdf77e693b83a45ef256006"
+    },
+    {
+      "index": 220,
+      "identity": "Hans_Blix",
+      "role": "known",
+      "frame": 0,
+      "source": "Hans_Blix_0003.jpg",
+      "original_pixel_sha256": "0187eb89fe47ff462b306af0d7ba45ecbcd9cc8449762d5bd0e08bfea48b6ca1"
+    },
+    {
+      "index": 221,
+      "identity": "Hans_Blix",
+      "role": "known",
+      "frame": 1,
+      "source": "Hans_Blix_0004.jpg",
+      "original_pixel_sha256": "bea39e32a4216b715ea4262fdf14b015b4ae50fd9a14938382ac4e6be610fd9a"
+    },
+    {
+      "index": 222,
+      "identity": "Harry_Schmidt",
+      "role": "known",
+      "frame": 0,
+      "source": "Harry_Schmidt_0003.jpg",
+      "original_pixel_sha256": "cd76961a52d2003e537b25b85570b827fba5831f129c0accdd8f4bfa73c4ed97"
+    },
+    {
+      "index": 223,
+      "identity": "Harry_Schmidt",
+      "role": "known",
+      "frame": 1,
+      "source": "Harry_Schmidt_0004.jpg",
+      "original_pixel_sha256": "33bb17c1ac04c129ea5f76414333ddf091d6b5258e69ed0a443f4462f1a86a14"
+    },
+    {
+      "index": 224,
+      "identity": "Heath_Ledger",
+      "role": "known",
+      "frame": 0,
+      "source": "Heath_Ledger_0003.jpg",
+      "original_pixel_sha256": "92263784d70e3a1bbf7f1a0e06590a71e9e5bd918b88e503dd263308bc414218"
+    },
+    {
+      "index": 225,
+      "identity": "Heath_Ledger",
+      "role": "known",
+      "frame": 1,
+      "source": "Heath_Ledger_0004.jpg",
+      "original_pixel_sha256": "4b3ec8d422c8952c913d2e279b518cc344ff640da008772098ae7c4ccfdcad2f"
+    },
+    {
+      "index": 226,
+      "identity": "Heather_Mills",
+      "role": "known",
+      "frame": 0,
+      "source": "Heather_Mills_0003.jpg",
+      "original_pixel_sha256": "1155d7868fe8ab0df01052b45baba6be4a9f025edc5143f245bb9d49f94ef287"
+    },
+    {
+      "index": 227,
+      "identity": "Heather_Mills",
+      "role": "known",
+      "frame": 1,
+      "source": "Heather_Mills_0004.jpg",
+      "original_pixel_sha256": "030e24f0272a62eef0e7b57933faae07da0d22c34782a68f58c22e2d1847a5f4"
+    },
+    {
+      "index": 228,
+      "identity": "Heidi_Fleiss",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Heidi_Fleiss_0003.jpg",
+      "original_pixel_sha256": "80ef19aac9ba277dbdc7bc1ea26fb7e5733571ecd4ced31406472f273265398d"
+    },
+    {
+      "index": 229,
+      "identity": "Heidi_Fleiss",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Heidi_Fleiss_0004.jpg",
+      "original_pixel_sha256": "3e80625dc98247be59963a05822b005a4830c1a56fdf124a66b5a9e955f46eed"
+    },
+    {
+      "index": 230,
+      "identity": "Heizo_Takenaka",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Heizo_Takenaka_0003.jpg",
+      "original_pixel_sha256": "d40d3e63599b5ab440f99e3281184d612bf6e3364050ee3d00e5928abb896499"
+    },
+    {
+      "index": 231,
+      "identity": "Heizo_Takenaka",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Heizo_Takenaka_0004.jpg",
+      "original_pixel_sha256": "90979001eaf93eb0f1c236f0f8a33d095061ad9d835ae3ac70e2a6898581f434"
+    },
+    {
+      "index": 232,
+      "identity": "Helen_Clark",
+      "role": "known",
+      "frame": 0,
+      "source": "Helen_Clark_0003.jpg",
+      "original_pixel_sha256": "d95973547628ccb9b3c01867797f141554d2e8824a67ae90a8930ec6e3438080"
+    },
+    {
+      "index": 233,
+      "identity": "Helen_Clark",
+      "role": "known",
+      "frame": 1,
+      "source": "Helen_Clark_0004.jpg",
+      "original_pixel_sha256": "7d7c02db4775cd7821e9b367945db359d9db446edfacd7f919b6df935178de1b"
+    },
+    {
+      "index": 234,
+      "identity": "Herb_Sendek",
+      "role": "known",
+      "frame": 0,
+      "source": "Herb_Sendek_0003.jpg",
+      "original_pixel_sha256": "610e553a2a8bfad1dae6c60e8f2db6876214f9d7e73e353da4707b4ee7ffecff"
+    },
+    {
+      "index": 235,
+      "identity": "Herb_Sendek",
+      "role": "known",
+      "frame": 1,
+      "source": "Herb_Sendek_0004.jpg",
+      "original_pixel_sha256": "736fed1d0cdb9d1d8f029dab0de82858d6441fb3aec2384e7b5e48e9907f18dc"
+    },
+    {
+      "index": 236,
+      "identity": "Hillary_Clinton",
+      "role": "known",
+      "frame": 0,
+      "source": "Hillary_Clinton_0003.jpg",
+      "original_pixel_sha256": "a25fe17a313e273ecf1d8d6b1918bbd3e7a84fbe57a2c027604f0ca1f9ab0f4f"
+    },
+    {
+      "index": 237,
+      "identity": "Hillary_Clinton",
+      "role": "known",
+      "frame": 1,
+      "source": "Hillary_Clinton_0004.jpg",
+      "original_pixel_sha256": "88c6683f817e67e6cf60e373176fabf6083b637fe14966ca473bfc93fade1ffa"
+    },
+    {
+      "index": 238,
+      "identity": "Hipolito_Mejia",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Hipolito_Mejia_0003.jpg",
+      "original_pixel_sha256": "cc904d4b1abe2c20a51fb71f409da79990c7ce8ca88269536550b22e6181cea1"
+    },
+    {
+      "index": 239,
+      "identity": "Hipolito_Mejia",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Hipolito_Mejia_0004.jpg",
+      "original_pixel_sha256": "6fa095b5cdb7aab3ac6115dea637fa0cc3f5054e425a10498b729c921892e35d"
+    },
+    {
+      "index": 240,
+      "identity": "Hitomi_Soga",
+      "role": "known",
+      "frame": 0,
+      "source": "Hitomi_Soga_0003.jpg",
+      "original_pixel_sha256": "bff814be51a04e0d1f672eadc57ef123b07469dd3c8b1ebd1e453266a0b57aa4"
+    },
+    {
+      "index": 241,
+      "identity": "Hitomi_Soga",
+      "role": "known",
+      "frame": 1,
+      "source": "Hitomi_Soga_0004.jpg",
+      "original_pixel_sha256": "bd4bdbaf0cca7d8d1dc04226deaa64ca139c73f0fbdcb1c9950c506ffd2a546b"
+    },
+    {
+      "index": 242,
+      "identity": "Hu_Jintao",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Hu_Jintao_0003.jpg",
+      "original_pixel_sha256": "4c3b95ae4f781e7cd70390710c594ce9a4a63ce08f473e306cb04a4c64782d0e"
+    },
+    {
+      "index": 243,
+      "identity": "Hu_Jintao",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Hu_Jintao_0004.jpg",
+      "original_pixel_sha256": "e9cf6715eb7924df351f925a5546d882575bd15e5559953ab87ea6c2a796b16c"
+    },
+    {
+      "index": 244,
+      "identity": "Hugo_Chavez",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Hugo_Chavez_0003.jpg",
+      "original_pixel_sha256": "1e01fb3231fc0cc8386f13f9c2aedd00bf18e10580f25ef9e7b8493c9d3499fd"
+    },
+    {
+      "index": 245,
+      "identity": "Hugo_Chavez",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Hugo_Chavez_0004.jpg",
+      "original_pixel_sha256": "e5447de61eba6e9fb312825c8ae70089d0bda7b9f1cdce9ecb8b5bd9b7f56dcc"
+    },
+    {
+      "index": 246,
+      "identity": "Hun_Sen",
+      "role": "known",
+      "frame": 0,
+      "source": "Hun_Sen_0003.jpg",
+      "original_pixel_sha256": "3f0006ef05681e371c742049feb48e2c60848ad62d7a503bf4571b3da6d97d30"
+    },
+    {
+      "index": 247,
+      "identity": "Hun_Sen",
+      "role": "known",
+      "frame": 1,
+      "source": "Hun_Sen_0004.jpg",
+      "original_pixel_sha256": "dee43224c888c5cbb419b2f60dc5aedc8c9babf933c5b95c2e28ab711954246c"
+    },
+    {
+      "index": 248,
+      "identity": "Iain_Duncan_Smith",
+      "role": "known",
+      "frame": 0,
+      "source": "Iain_Duncan_Smith_0003.jpg",
+      "original_pixel_sha256": "27b0889217ca6cb87c1c5718652261d92421845b46defbe0b7a4bfbf1c09e98d"
+    },
+    {
+      "index": 249,
+      "identity": "Iain_Duncan_Smith",
+      "role": "known",
+      "frame": 1,
+      "source": "Iain_Duncan_Smith_0004.jpg",
+      "original_pixel_sha256": "80c13e1a3af76ec86f9d6a31ba7a72b7be000b2534c7f22b91e1cbed0cc8cc74"
+    },
+    {
+      "index": 250,
+      "identity": "Igor_Ivanov",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Igor_Ivanov_0003.jpg",
+      "original_pixel_sha256": "38f2fd68e4b94ff4bbb6ee825a4d865bc78f042a504ab3bea4b79d2c41ab2958"
+    },
+    {
+      "index": 251,
+      "identity": "Igor_Ivanov",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Igor_Ivanov_0004.jpg",
+      "original_pixel_sha256": "b9142b48377a27542a3b92a4eb49fd2df3b2e01c71043bf35605b394dd8ceb2e"
+    },
+    {
+      "index": 252,
+      "identity": "JK_Rowling",
+      "role": "unknown",
+      "frame": 0,
+      "source": "JK_Rowling_0003.jpg",
+      "original_pixel_sha256": "af6fe8e9fb5379cf5ec48244ec1c7d378be36188dac2981f0aceaf80b2997b08"
+    },
+    {
+      "index": 253,
+      "identity": "JK_Rowling",
+      "role": "unknown",
+      "frame": 1,
+      "source": "JK_Rowling_0004.jpg",
+      "original_pixel_sha256": "fb5d9fa9d24354f2c68b0b4313130ba6d0b8e193bd134eb52f22ae9143bf78a7"
+    },
+    {
+      "index": 254,
+      "identity": "Jack_Straw",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jack_Straw_0003.jpg",
+      "original_pixel_sha256": "979812845c77d24d9b540adcf4c85f3213d34e74f0ae6c172c6d3753da30814c"
+    },
+    {
+      "index": 255,
+      "identity": "Jack_Straw",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jack_Straw_0004.jpg",
+      "original_pixel_sha256": "ad858b47aec3258044ba06a99ca6ecac105996d80f90534ed2a267935783dabb"
+    },
+    {
+      "index": 256,
+      "identity": "Jackie_Chan",
+      "role": "known",
+      "frame": 0,
+      "source": "Jackie_Chan_0003.jpg",
+      "original_pixel_sha256": "f63ad9bc3f5ac8009e02fa22111777f422a232e56f59b5cbc7424419168745ae"
+    },
+    {
+      "index": 257,
+      "identity": "Jackie_Chan",
+      "role": "known",
+      "frame": 1,
+      "source": "Jackie_Chan_0004.jpg",
+      "original_pixel_sha256": "09f98f81ccfcf0adb237840e1517279ab6ed410ad88ed4fb954101c59186fde1"
+    },
+    {
+      "index": 258,
+      "identity": "James_Blake",
+      "role": "unknown",
+      "frame": 0,
+      "source": "James_Blake_0003.jpg",
+      "original_pixel_sha256": "a4023f3ce5f9db45a9198dfea3ab2943c2d08c5b6c5c060dcf24be18e9b8c8ed"
+    },
+    {
+      "index": 259,
+      "identity": "James_Blake",
+      "role": "unknown",
+      "frame": 1,
+      "source": "James_Blake_0004.jpg",
+      "original_pixel_sha256": "28def5f24419954365262021782a6199f7934f343fa098fd497a312cec5de93b"
+    },
+    {
+      "index": 260,
+      "identity": "James_Kelly",
+      "role": "unknown",
+      "frame": 0,
+      "source": "James_Kelly_0003.jpg",
+      "original_pixel_sha256": "a8ebf7ca8dcaad6dd1352fc3a109e0c6dce6d4121002caf449f9fe716dcb71db"
+    },
+    {
+      "index": 261,
+      "identity": "James_Kelly",
+      "role": "unknown",
+      "frame": 1,
+      "source": "James_Kelly_0004.jpg",
+      "original_pixel_sha256": "04add0891faccaee77f239e5437d28e5fa4ca8c14c3f29c30a240e70e559a442"
+    },
+    {
+      "index": 262,
+      "identity": "James_McGreevey",
+      "role": "unknown",
+      "frame": 0,
+      "source": "James_McGreevey_0003.jpg",
+      "original_pixel_sha256": "4fdca23a97f5e10992897f6122965202b2ba93b94071ebc81c9241b66b5671af"
+    },
+    {
+      "index": 263,
+      "identity": "James_McGreevey",
+      "role": "unknown",
+      "frame": 1,
+      "source": "James_McGreevey_0004.jpg",
+      "original_pixel_sha256": "ad72b2bd31c5688feb28f6a6ed866e7bcb9c3c7375be5f8638d75245dc94e4fd"
+    },
+    {
+      "index": 264,
+      "identity": "Jan_Ullrich",
+      "role": "known",
+      "frame": 0,
+      "source": "Jan_Ullrich_0003.jpg",
+      "original_pixel_sha256": "1afb39397de029771073d8a7fc49416f3082ec32d92e8175ea361733a0f1b412"
+    },
+    {
+      "index": 265,
+      "identity": "Jan_Ullrich",
+      "role": "known",
+      "frame": 1,
+      "source": "Jan_Ullrich_0004.jpg",
+      "original_pixel_sha256": "7f7df11310a3427fa2f67b9efd56abd7e3071f1b2cc07f6b5cedb4b47162162f"
+    },
+    {
+      "index": 266,
+      "identity": "Jason_Kidd",
+      "role": "known",
+      "frame": 0,
+      "source": "Jason_Kidd_0003.jpg",
+      "original_pixel_sha256": "582623684387ddd6a8057a92fc4e1fb2e3f9cc0eaae67ce3ebd833c0312877c9"
+    },
+    {
+      "index": 267,
+      "identity": "Jason_Kidd",
+      "role": "known",
+      "frame": 1,
+      "source": "Jason_Kidd_0004.jpg",
+      "original_pixel_sha256": "c32262dd95843afc4145e95e99f31e07095bc81204d045497f095348a7ca884f"
+    },
+    {
+      "index": 268,
+      "identity": "Jay_Garner",
+      "role": "known",
+      "frame": 0,
+      "source": "Jay_Garner_0003.jpg",
+      "original_pixel_sha256": "8887bbb76ed1b8b93c71c271d015d15f6a4f8dd9efda719760a67b4495fdff2a"
+    },
+    {
+      "index": 269,
+      "identity": "Jay_Garner",
+      "role": "known",
+      "frame": 1,
+      "source": "Jay_Garner_0004.jpg",
+      "original_pixel_sha256": "ee8d33e3c2e7ff1d58b41eadef34ef014d06569daefcb3b843d9dcb741c6741a"
+    },
+    {
+      "index": 270,
+      "identity": "Jean-Pierre_Raffarin",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jean-Pierre_Raffarin_0003.jpg",
+      "original_pixel_sha256": "a1692f2c391d9691135af47fffb6bec95d7a00d605b61acfc99e457b91902873"
+    },
+    {
+      "index": 271,
+      "identity": "Jean-Pierre_Raffarin",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jean-Pierre_Raffarin_0004.jpg",
+      "original_pixel_sha256": "b6f160a11c7d97a28bdbe2541332e4f86d2ae14daebd41751b8a9ce380ee2144"
+    },
+    {
+      "index": 272,
+      "identity": "Jean_Charest",
+      "role": "known",
+      "frame": 0,
+      "source": "Jean_Charest_0003.jpg",
+      "original_pixel_sha256": "961d31e937f02272be06795c48440d947653c7d1305c8a76abf8e77fa31fe087"
+    },
+    {
+      "index": 273,
+      "identity": "Jean_Charest",
+      "role": "known",
+      "frame": 1,
+      "source": "Jean_Charest_0004.jpg",
+      "original_pixel_sha256": "84c18ffbd2e280e8a94797666566a412182f55d42da2224ead5b9474291ad0ea"
+    },
+    {
+      "index": 274,
+      "identity": "Jeb_Bush",
+      "role": "known",
+      "frame": 0,
+      "source": "Jeb_Bush_0003.jpg",
+      "original_pixel_sha256": "9aa9d0058e3df99a27c702c95684bed0ffee8302e3574171a9ddcedbd2103e3e"
+    },
+    {
+      "index": 275,
+      "identity": "Jeb_Bush",
+      "role": "known",
+      "frame": 1,
+      "source": "Jeb_Bush_0004.jpg",
+      "original_pixel_sha256": "3f8e53c41cf3999f501ad02a2877a509f92c585ec36dc267019237f5e8d85bd1"
+    },
+    {
+      "index": 276,
+      "identity": "Jennifer_Connelly",
+      "role": "known",
+      "frame": 0,
+      "source": "Jennifer_Connelly_0003.jpg",
+      "original_pixel_sha256": "c2b574a406d2ca4a6ae7dab816700d49fd0f9a99ff727a199f5f41c77c87bb38"
+    },
+    {
+      "index": 277,
+      "identity": "Jennifer_Connelly",
+      "role": "known",
+      "frame": 1,
+      "source": "Jennifer_Connelly_0004.jpg",
+      "original_pixel_sha256": "98b242f3c9ae932922656f887951498600225764dbb162d460d6a9d8d55f6eb0"
+    },
+    {
+      "index": 278,
+      "identity": "Jeremy_Greenstock",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jeremy_Greenstock_0003.jpg",
+      "original_pixel_sha256": "3ca3068178725359ffbaec26b77e3a1749fce8e8a644598530a067c841106619"
+    },
+    {
+      "index": 279,
+      "identity": "Jeremy_Greenstock",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jeremy_Greenstock_0004.jpg",
+      "original_pixel_sha256": "3b7c1c13235ce18f5c085c004216b41c5e115daa0aa77eacec4bb9080206e0c0"
+    },
+    {
+      "index": 280,
+      "identity": "Jesse_Jackson",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jesse_Jackson_0003.jpg",
+      "original_pixel_sha256": "4e19631776aa9cd250adbd23e2fdc43a99d2d771f119a6bf068a60ca7b37ce57"
+    },
+    {
+      "index": 281,
+      "identity": "Jesse_Jackson",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jesse_Jackson_0004.jpg",
+      "original_pixel_sha256": "d6a667176bb6e100d3cb14fd9db613ce824a4dcd9bff1997b36dd14078831983"
+    },
+    {
+      "index": 282,
+      "identity": "Jimmy_Carter",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jimmy_Carter_0003.jpg",
+      "original_pixel_sha256": "709dca5851c2a38bb1bd07ca4ffe0b619db809f88b2dfce6ec72f5b98c94c282"
+    },
+    {
+      "index": 283,
+      "identity": "Jimmy_Carter",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jimmy_Carter_0004.jpg",
+      "original_pixel_sha256": "88b600d067374f9ac93a95b2f0bc92a02cf3c757f18f4b0c31adc52dde548f9d"
+    },
+    {
+      "index": 284,
+      "identity": "Joan_Laporta",
+      "role": "known",
+      "frame": 0,
+      "source": "Joan_Laporta_0003.jpg",
+      "original_pixel_sha256": "3c77c058685745e0e89cf87f5c15b58844c2ab45890f390086b4dab9ebdcfc29"
+    },
+    {
+      "index": 285,
+      "identity": "Joan_Laporta",
+      "role": "known",
+      "frame": 1,
+      "source": "Joan_Laporta_0004.jpg",
+      "original_pixel_sha256": "a99b12a7a9b35e7dfb3792fffc5d37b04a75d98fd8e3c742ae998edaa2edc63f"
+    },
+    {
+      "index": 286,
+      "identity": "Joe_Nichols",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Joe_Nichols_0003.jpg",
+      "original_pixel_sha256": "16ec3495ea8c8fadb3431f57d051fef3f3c64265bb5491712c0250b7f74a5ac1"
+    },
+    {
+      "index": 287,
+      "identity": "Joe_Nichols",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Joe_Nichols_0004.jpg",
+      "original_pixel_sha256": "13c72ea45426951cf9bd2428c1d2c486c6c2c9f0eafad8d850420ae79cfe1729"
+    },
+    {
+      "index": 288,
+      "identity": "John_Abizaid",
+      "role": "unknown",
+      "frame": 0,
+      "source": "John_Abizaid_0003.jpg",
+      "original_pixel_sha256": "94627bca2ffd5b507e5552c08c836da2ade72b93245962a9da08f182a8d7a23a"
+    },
+    {
+      "index": 289,
+      "identity": "John_Abizaid",
+      "role": "unknown",
+      "frame": 1,
+      "source": "John_Abizaid_0004.jpg",
+      "original_pixel_sha256": "7f041bc08b854be6f0805deb3786aec7877e0214412b6e0d31780650e9c7584e"
+    },
+    {
+      "index": 290,
+      "identity": "John_Allen_Muhammad",
+      "role": "unknown",
+      "frame": 0,
+      "source": "John_Allen_Muhammad_0003.jpg",
+      "original_pixel_sha256": "fce0aa2db11ae758919239ef61ee4f9ec3a2508108dfd2cc8b32bb66fb362df8"
+    },
+    {
+      "index": 291,
+      "identity": "John_Allen_Muhammad",
+      "role": "unknown",
+      "frame": 1,
+      "source": "John_Allen_Muhammad_0004.jpg",
+      "original_pixel_sha256": "9995d3e3ebc19f0a096eff59c41f56c26283e72beff7d34ca68a6f1eb4fb48e1"
+    },
+    {
+      "index": 292,
+      "identity": "John_Ashcroft",
+      "role": "unknown",
+      "frame": 0,
+      "source": "John_Ashcroft_0003.jpg",
+      "original_pixel_sha256": "c2e59c2b5572e72757d60afd43a7ff152006bba8d07dcd233dce114a45392ed8"
+    },
+    {
+      "index": 293,
+      "identity": "John_Ashcroft",
+      "role": "unknown",
+      "frame": 1,
+      "source": "John_Ashcroft_0004.jpg",
+      "original_pixel_sha256": "d7aaac6edeb9c18755ecc8d92f64482d141dc70ba6b143782b7b9b32f8a865f2"
+    },
+    {
+      "index": 294,
+      "identity": "John_Kerry",
+      "role": "known",
+      "frame": 0,
+      "source": "John_Kerry_0003.jpg",
+      "original_pixel_sha256": "41d6abeb9425d7078d35266077f44a7a38e3e2c63dd7d60e271c19146ea39f0b"
+    },
+    {
+      "index": 295,
+      "identity": "John_Kerry",
+      "role": "known",
+      "frame": 1,
+      "source": "John_Kerry_0004.jpg",
+      "original_pixel_sha256": "fb8e0f1e4e232d1f33e018591b41c27d35b3c52412c2f3b93e6e12daeb67cb1d"
+    },
+    {
+      "index": 296,
+      "identity": "John_Manley",
+      "role": "unknown",
+      "frame": 0,
+      "source": "John_Manley_0003.jpg",
+      "original_pixel_sha256": "265326ada682d22aef79ce9e14bc999072ef7187e533f9e3cb9ec51e5b9a4229"
+    },
+    {
+      "index": 297,
+      "identity": "John_Manley",
+      "role": "unknown",
+      "frame": 1,
+      "source": "John_Manley_0004.jpg",
+      "original_pixel_sha256": "10cf61c863db1866655a749f7e4e741fdb48d9786ddb1408def7953ee9c03fc3"
+    },
+    {
+      "index": 298,
+      "identity": "John_McCain",
+      "role": "known",
+      "frame": 0,
+      "source": "John_McCain_0003.jpg",
+      "original_pixel_sha256": "195eff76238da3b07b2ac8c53929dceed4bf9e6e66c81f2e36ff85ed5fab8149"
+    },
+    {
+      "index": 299,
+      "identity": "John_McCain",
+      "role": "known",
+      "frame": 1,
+      "source": "John_McCain_0004.jpg",
+      "original_pixel_sha256": "3f94ed563ab766dcbfa9d1533fd5c836bd1c8fd439f46ee38be676f50a7a2b3f"
+    },
+    {
+      "index": 300,
+      "identity": "John_Negroponte",
+      "role": "known",
+      "frame": 0,
+      "source": "John_Negroponte_0003.jpg",
+      "original_pixel_sha256": "48dfab679084723ef18d6c08abf3e680d34454ae8751fb2270139f5d4022821f"
+    },
+    {
+      "index": 301,
+      "identity": "John_Negroponte",
+      "role": "known",
+      "frame": 1,
+      "source": "John_Negroponte_0004.jpg",
+      "original_pixel_sha256": "baca6d5408378aab8a432b04b180d4c25c1e3a29d223e0956fe8f0f82bc9d8b0"
+    },
+    {
+      "index": 302,
+      "identity": "John_Snow",
+      "role": "known",
+      "frame": 0,
+      "source": "John_Snow_0003.jpg",
+      "original_pixel_sha256": "a10ba1da2930e882d75d1e227fcfcc1ed2a69dcfa52a0822bb3a543f63cc3087"
+    },
+    {
+      "index": 303,
+      "identity": "John_Snow",
+      "role": "known",
+      "frame": 1,
+      "source": "John_Snow_0004.jpg",
+      "original_pixel_sha256": "d8b337537e5c961c83ee0911e7c53ba3a0bda8dcf6e32477e21fd4537bc87c3c"
+    },
+    {
+      "index": 304,
+      "identity": "John_Stockton",
+      "role": "known",
+      "frame": 0,
+      "source": "John_Stockton_0003.jpg",
+      "original_pixel_sha256": "13224ab73c2396c18ebe9d0bacbb2aeeaff599f2d7ef5fb3dc0d76a7ead41abf"
+    },
+    {
+      "index": 305,
+      "identity": "John_Stockton",
+      "role": "known",
+      "frame": 1,
+      "source": "John_Stockton_0004.jpg",
+      "original_pixel_sha256": "67bec522a5455729dce2a8570e3e7c7b4d6357f4607a5d151ae8ae531784df60"
+    },
+    {
+      "index": 306,
+      "identity": "Jonathan_Edwards",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jonathan_Edwards_0003.jpg",
+      "original_pixel_sha256": "adf2c042a7bf3d498cd0e8eca4be0c40387d465681bd472927de9e4f3c300c0c"
+    },
+    {
+      "index": 307,
+      "identity": "Jonathan_Edwards",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jonathan_Edwards_0004.jpg",
+      "original_pixel_sha256": "9603c47124939aabf556df286a8c765957403d4e06fe79878aba08eb04481a6b"
+    },
+    {
+      "index": 308,
+      "identity": "Jong_Wook_Lee",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jong_Wook_Lee_0003.jpg",
+      "original_pixel_sha256": "f1441fec4be2af7d1d162c56034e628c93e91c19777ccdb30920119e476c9348"
+    },
+    {
+      "index": 309,
+      "identity": "Jong_Wook_Lee",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jong_Wook_Lee_0004.jpg",
+      "original_pixel_sha256": "0a62ec7f5ef552fb59a3a650bb510fc5183ca7f14947412a68da8ac2e7492ae2"
+    },
+    {
+      "index": 310,
+      "identity": "Jose_Manuel_Durao_Barroso",
+      "role": "known",
+      "frame": 0,
+      "source": "Jose_Manuel_Durao_Barroso_0003.jpg",
+      "original_pixel_sha256": "cfe7e9e2052e2e8a38a6490bdac2d8ce017b5c3326c6421f2006be8a57b6d4ce"
+    },
+    {
+      "index": 311,
+      "identity": "Jose_Manuel_Durao_Barroso",
+      "role": "known",
+      "frame": 1,
+      "source": "Jose_Manuel_Durao_Barroso_0004.jpg",
+      "original_pixel_sha256": "f6338188965cf4049c12c795862fc1126a4e2998cd56380817f1f67159e70895"
+    },
+    {
+      "index": 312,
+      "identity": "Jose_Serra",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Jose_Serra_0003.jpg",
+      "original_pixel_sha256": "c52601f2bd0d85deb3cbdf3a7919326ac39600c4ba8f7db40a77b28821ae2d34"
+    },
+    {
+      "index": 313,
+      "identity": "Jose_Serra",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Jose_Serra_0004.jpg",
+      "original_pixel_sha256": "0ade4d5f6dff063df17a17d8be48ed463716f65ed76d0ab90cb4f96e8cc9bfa4"
+    },
+    {
+      "index": 314,
+      "identity": "Joseph_Biden",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Joseph_Biden_0003.jpg",
+      "original_pixel_sha256": "e65935f89ef30c20dd06d041003182dbb68270bdd5704b1d5c8ac911296d88ef"
+    },
+    {
+      "index": 315,
+      "identity": "Joseph_Biden",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Joseph_Biden_0004.jpg",
+      "original_pixel_sha256": "23e03a39e4f754196c5443e03d4086bb546a68f2c60f71a2805e206db5ead823"
+    },
+    {
+      "index": 316,
+      "identity": "Joseph_Estrada",
+      "role": "known",
+      "frame": 0,
+      "source": "Joseph_Estrada_0003.jpg",
+      "original_pixel_sha256": "d7cf91748b79a4d7a853fc410d5c76eb13c64aadda5f7e4e11bb6d29bb272b05"
+    },
+    {
+      "index": 317,
+      "identity": "Joseph_Estrada",
+      "role": "known",
+      "frame": 1,
+      "source": "Joseph_Estrada_0004.jpg",
+      "original_pixel_sha256": "eb509fb7cde4ab9b51f9dbb05d1c65430d8f4943dfdd700cc224343fa77e78a4"
+    },
+    {
+      "index": 318,
+      "identity": "Juan_Pablo_Montoya",
+      "role": "known",
+      "frame": 0,
+      "source": "Juan_Pablo_Montoya_0003.jpg",
+      "original_pixel_sha256": "6afd55f3f64dfe3ecacbb5799fef6b4cf2af62107b3c37acc63399a89c88e1f0"
+    },
+    {
+      "index": 319,
+      "identity": "Juan_Pablo_Montoya",
+      "role": "known",
+      "frame": 1,
+      "source": "Juan_Pablo_Montoya_0004.jpg",
+      "original_pixel_sha256": "7cc7932ee446977074e91dee487855e105475af34fca143c22a5ba7a72e3d17e"
+    },
+    {
+      "index": 320,
+      "identity": "Julianne_Moore",
+      "role": "known",
+      "frame": 0,
+      "source": "Julianne_Moore_0003.jpg",
+      "original_pixel_sha256": "a9295907bfc8c1273a118e5c194451d283eedb4fb5772d9a15be3fe2b3dc7b34"
+    },
+    {
+      "index": 321,
+      "identity": "Julianne_Moore",
+      "role": "known",
+      "frame": 1,
+      "source": "Julianne_Moore_0004.jpg",
+      "original_pixel_sha256": "a43949e4c7a12ce90a1b45681f48fc50cf7eaa031b6ca951267455675ffa2007"
+    },
+    {
+      "index": 322,
+      "identity": "Junichiro_Koizumi",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Junichiro_Koizumi_0003.jpg",
+      "original_pixel_sha256": "a251fd95f2d4f10cd6a102cb480f2aab0f94cdac01af28feeb1b3f49d9d0185d"
+    },
+    {
+      "index": 323,
+      "identity": "Junichiro_Koizumi",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Junichiro_Koizumi_0004.jpg",
+      "original_pixel_sha256": "e642a1dda9924a7951fd5d66c77e03cfd483f69064d70e2d1d20eaee83aadc24"
+    },
+    {
+      "index": 324,
+      "identity": "Justine_Pasek",
+      "role": "known",
+      "frame": 0,
+      "source": "Justine_Pasek_0003.jpg",
+      "original_pixel_sha256": "703d9a0122ace31961a8a2e8c19bdc2d35e8ba65f292a268350730add3b0e6ce"
+    },
+    {
+      "index": 325,
+      "identity": "Justine_Pasek",
+      "role": "known",
+      "frame": 1,
+      "source": "Justine_Pasek_0004.jpg",
+      "original_pixel_sha256": "5e6fdd9254240991bf7408fe24e1dec501db362ac01b7f909dcebd01f7cc0b57"
+    },
+    {
+      "index": 326,
+      "identity": "Kevin_Spacey",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Kevin_Spacey_0003.jpg",
+      "original_pixel_sha256": "04c7bbe3002aa8c27cac9794ec870e7974a98253ce774b3e8731e0b8b83132da"
+    },
+    {
+      "index": 327,
+      "identity": "Kevin_Spacey",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Kevin_Spacey_0004.jpg",
+      "original_pixel_sha256": "7b5ed0652564695b5ea8021e6b8d072bf6622c4e640ee53a4ac43245b8032bf2"
+    },
+    {
+      "index": 328,
+      "identity": "Kim_Clijsters",
+      "role": "known",
+      "frame": 0,
+      "source": "Kim_Clijsters_0003.jpg",
+      "original_pixel_sha256": "0261dc30a18d1d6346731ef5d059cfe06516845dc6e13a0d6f4a2d9ec6d50834"
+    },
+    {
+      "index": 329,
+      "identity": "Kim_Clijsters",
+      "role": "known",
+      "frame": 1,
+      "source": "Kim_Clijsters_0004.jpg",
+      "original_pixel_sha256": "6e4412b81f6a9f881a0fda0f810f61953416bc98078e3563e40bd940ab7de2d6"
+    },
+    {
+      "index": 330,
+      "identity": "King_Abdullah_II",
+      "role": "unknown",
+      "frame": 0,
+      "source": "King_Abdullah_II_0003.jpg",
+      "original_pixel_sha256": "ec8865c650b72f4cd487c6c6cba0b3511efc16df510213f9f6f1ea0e871e2894"
+    },
+    {
+      "index": 331,
+      "identity": "King_Abdullah_II",
+      "role": "unknown",
+      "frame": 1,
+      "source": "King_Abdullah_II_0004.jpg",
+      "original_pixel_sha256": "f3a7dd5d01af8bce90d9c671e62871e33144589a44a9235f71442d7c67c0c9fa"
+    },
+    {
+      "index": 332,
+      "identity": "Kurt_Warner",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Kurt_Warner_0003.jpg",
+      "original_pixel_sha256": "63ef8145131c44685ed9d47d1e016fb8f18c4f578420eeab2370fdf9dcf2d480"
+    },
+    {
+      "index": 333,
+      "identity": "Kurt_Warner",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Kurt_Warner_0004.jpg",
+      "original_pixel_sha256": "746c16e00a98825d42f359c2aae14803649d0820fb67da445603bb0d218a8987"
+    },
+    {
+      "index": 334,
+      "identity": "Lance_Armstrong",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Lance_Armstrong_0003.jpg",
+      "original_pixel_sha256": "57d1abe3516d8b4140fd87c066b8b79b071c7f191ed50bbd6bebdedc78f94d6b"
+    },
+    {
+      "index": 335,
+      "identity": "Lance_Armstrong",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Lance_Armstrong_0004.jpg",
+      "original_pixel_sha256": "08e2cd34b5ad397955b6a091d8089419aa1117d3f942e5e8494f00919efbe6cf"
+    },
+    {
+      "index": 336,
+      "identity": "Larry_Coker",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Larry_Coker_0003.jpg",
+      "original_pixel_sha256": "7120efe3bbaae7a6cb8ffbae968c8ca18e6bde6bbee8f4b4fc64e0452724c29d"
+    },
+    {
+      "index": 337,
+      "identity": "Larry_Coker",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Larry_Coker_0004.jpg",
+      "original_pixel_sha256": "8dd63a1533646046a8b9838268189624467d50279ae86ee8188932f47dcf319a"
+    },
+    {
+      "index": 338,
+      "identity": "Laura_Linney",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Laura_Linney_0003.jpg",
+      "original_pixel_sha256": "538bcce744fe1b5b3c0e235f77e19d2105ae3d1f92d82292e113083059d59ad8"
+    },
+    {
+      "index": 339,
+      "identity": "Laura_Linney",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Laura_Linney_0004.jpg",
+      "original_pixel_sha256": "4cbc794aac398f9e899f4966bfabdf4cc390fe9af3256c28e3767167ef393a1f"
+    },
+    {
+      "index": 340,
+      "identity": "LeBron_James",
+      "role": "known",
+      "frame": 0,
+      "source": "LeBron_James_0003.jpg",
+      "original_pixel_sha256": "4c12243736d1b4ce97c27fb508e3079c1f1e59ca78a74af8fa06c2a28d4285fc"
+    },
+    {
+      "index": 341,
+      "identity": "LeBron_James",
+      "role": "known",
+      "frame": 1,
+      "source": "LeBron_James_0004.jpg",
+      "original_pixel_sha256": "09642e0fff16c4be1ecbe7be4ac4075ff52ceaa8f9cfe9c0f5c7c1760d830c88"
+    },
+    {
+      "index": 342,
+      "identity": "Lee_Hoi-chang",
+      "role": "known",
+      "frame": 0,
+      "source": "Lee_Hoi-chang_0003.jpg",
+      "original_pixel_sha256": "f3a1b0832bbdbb4cf38285f356bd16ee2d1dccfa62126b5c061536c2c3e7db1c"
+    },
+    {
+      "index": 343,
+      "identity": "Lee_Hoi-chang",
+      "role": "known",
+      "frame": 1,
+      "source": "Lee_Hoi-chang_0004.jpg",
+      "original_pixel_sha256": "528f72bea87f2ccb1a0f715585d438fc7bb11a9fa0bbfe7bddf9355dfc2436bc"
+    },
+    {
+      "index": 344,
+      "identity": "Leonid_Kuchma",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Leonid_Kuchma_0003.jpg",
+      "original_pixel_sha256": "faad0b2dafa6fbaaf494cfeee30a10151eeb9dcfd5b792439c205996cadbb7c7"
+    },
+    {
+      "index": 345,
+      "identity": "Leonid_Kuchma",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Leonid_Kuchma_0004.jpg",
+      "original_pixel_sha256": "e6ab977c3fb9858c0d997ca6f3dccdb19c9d7dc2a49662e4933c553436a777bf"
+    },
+    {
+      "index": 346,
+      "identity": "Liza_Minnelli",
+      "role": "known",
+      "frame": 0,
+      "source": "Liza_Minnelli_0003.jpg",
+      "original_pixel_sha256": "bd46f288bad9f3f3a69ce80eb90efb9d728aae4f906d1f5610788c538b5f6489"
+    },
+    {
+      "index": 347,
+      "identity": "Liza_Minnelli",
+      "role": "known",
+      "frame": 1,
+      "source": "Liza_Minnelli_0004.jpg",
+      "original_pixel_sha256": "64c5bc64a648908a0cb06bf89acc1681502650f89a8e0dd35889eeac7d8593d9"
+    },
+    {
+      "index": 348,
+      "identity": "Lucio_Gutierrez",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Lucio_Gutierrez_0003.jpg",
+      "original_pixel_sha256": "87a5fcfaaf68c1234174a5066439666113189301bc09a3af3dc78989b0465000"
+    },
+    {
+      "index": 349,
+      "identity": "Lucio_Gutierrez",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Lucio_Gutierrez_0004.jpg",
+      "original_pixel_sha256": "0a26db4f2484e815075f00577f93384fdb493f05435d7ef3e21f59e1d0c85edf"
+    },
+    {
+      "index": 350,
+      "identity": "Luis_Gonzalez_Macchi",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Luis_Gonzalez_Macchi_0003.jpg",
+      "original_pixel_sha256": "f41064cfe7ed65c6af92e03854e828576b3608fc6fffce36bb38070c5e66948d"
+    },
+    {
+      "index": 351,
+      "identity": "Luis_Gonzalez_Macchi",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Luis_Gonzalez_Macchi_0004.jpg",
+      "original_pixel_sha256": "70b235794218100aca70d71cb29afe0846a19ece6024ea5d9141c0ebf3d2b589"
+    },
+    {
+      "index": 352,
+      "identity": "Luis_Horna",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Luis_Horna_0003.jpg",
+      "original_pixel_sha256": "d981e6d00ba9a136e927f56c348f5db55cb6723ec75f8c996bb2d4c8de0856c5"
+    },
+    {
+      "index": 353,
+      "identity": "Luis_Horna",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Luis_Horna_0004.jpg",
+      "original_pixel_sha256": "347d6388cfbf9b4ec97592b293c41e9a9eef8b85bfa2de9bbfd8caa800fc6a90"
+    },
+    {
+      "index": 354,
+      "identity": "Mahathir_Mohamad",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Mahathir_Mohamad_0003.jpg",
+      "original_pixel_sha256": "3a055ceb30b1e98df2eca32f20839e827a8efc6dcd90c8dfd126eb1eacc230a4"
+    },
+    {
+      "index": 355,
+      "identity": "Mahathir_Mohamad",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Mahathir_Mohamad_0004.jpg",
+      "original_pixel_sha256": "d70329fbb25e6e3592721f100eb4f22ce7535e37ffb0272114ada21c566db9e1"
+    },
+    {
+      "index": 356,
+      "identity": "Mahmoud_Abbas",
+      "role": "known",
+      "frame": 0,
+      "source": "Mahmoud_Abbas_0003.jpg",
+      "original_pixel_sha256": "7823ff3a6a302fa8741c19a52f2f8e7e37471bbab453b08e5f2b0a2c4a7d86a3"
+    },
+    {
+      "index": 357,
+      "identity": "Mahmoud_Abbas",
+      "role": "known",
+      "frame": 1,
+      "source": "Mahmoud_Abbas_0004.jpg",
+      "original_pixel_sha256": "bfccd220a75e4c120c30d95bc0d8def54cff50e3da7b604d60e39fab413723af"
+    },
+    {
+      "index": 358,
+      "identity": "Marc_Grossman",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Marc_Grossman_0003.jpg",
+      "original_pixel_sha256": "5437104086c5441ff3ff4314de26019ee940e9a75f13399070f5ef9b74234621"
+    },
+    {
+      "index": 359,
+      "identity": "Marc_Grossman",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Marc_Grossman_0004.jpg",
+      "original_pixel_sha256": "31e9ffbbd847ac979f8a72c663e767dd2f4d162c63beed06f8b01cb4e918f0b3"
+    },
+    {
+      "index": 360,
+      "identity": "Marco_Antonio_Barrera",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Marco_Antonio_Barrera_0003.jpg",
+      "original_pixel_sha256": "291f2513dadbd9423aff1bf3dc9a79b9c3b53f4e19a39a25b48c279c2e7b127a"
+    },
+    {
+      "index": 361,
+      "identity": "Marco_Antonio_Barrera",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Marco_Antonio_Barrera_0004.jpg",
+      "original_pixel_sha256": "5798f9f4ae0cc44095e431ae6b9e484e5c8ef9710673cc49b4d355ebbc6aeda5"
+    },
+    {
+      "index": 362,
+      "identity": "Maria_Soledad_Alvear_Valenzuela",
+      "role": "known",
+      "frame": 0,
+      "source": "Maria_Soledad_Alvear_Valenzuela_0003.jpg",
+      "original_pixel_sha256": "3a2f88803beb6f3036aa581266f733906426ebde2bc6c7a649b3d4cdb9694796"
+    },
+    {
+      "index": 363,
+      "identity": "Maria_Soledad_Alvear_Valenzuela",
+      "role": "known",
+      "frame": 1,
+      "source": "Maria_Soledad_Alvear_Valenzuela_0004.jpg",
+      "original_pixel_sha256": "72535f1e72533973c4f511ba5097167195c7712df306784fc0ffe116d373e98f"
+    },
+    {
+      "index": 364,
+      "identity": "Mariah_Carey",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Mariah_Carey_0003.jpg",
+      "original_pixel_sha256": "f40e6953c162488c304297b1d4a5a4dee9c3c4e1e962bb0bbd4837c8837211d8"
+    },
+    {
+      "index": 365,
+      "identity": "Mariah_Carey",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Mariah_Carey_0004.jpg",
+      "original_pixel_sha256": "7377be2fcc0f2bf4f7e086829f96818a9cdcbfa5c676abc84eba11de60ca0120"
+    },
+    {
+      "index": 366,
+      "identity": "Mark_Hurlbert",
+      "role": "known",
+      "frame": 0,
+      "source": "Mark_Hurlbert_0003.jpg",
+      "original_pixel_sha256": "28c3176a6b00a58e86b0481ed0c60b927855b42be3d038dc9d35848ec691efe5"
+    },
+    {
+      "index": 367,
+      "identity": "Mark_Hurlbert",
+      "role": "known",
+      "frame": 1,
+      "source": "Mark_Hurlbert_0004.jpg",
+      "original_pixel_sha256": "c323f1dce228c2321bcf0f364a6112f02bc2d3b2d0736b06a556c71a2c567092"
+    },
+    {
+      "index": 368,
+      "identity": "Mark_Philippoussis",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Mark_Philippoussis_0003.jpg",
+      "original_pixel_sha256": "dfb916ed13116af79b4e1cbf098bacd02031fe4262b7fed59dd57e33e6942fa7"
+    },
+    {
+      "index": 369,
+      "identity": "Mark_Philippoussis",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Mark_Philippoussis_0004.jpg",
+      "original_pixel_sha256": "8a8675b3dafd2b9e2e6d27c67eb2c2952d6d2866012cb9845e3228e48b73c153"
+    },
+    {
+      "index": 370,
+      "identity": "Martha_Burk",
+      "role": "known",
+      "frame": 0,
+      "source": "Martha_Burk_0003.jpg",
+      "original_pixel_sha256": "a40534f0fbe87580003117c636d095f5bcc78dfa8d878c3e2f7e4e6c6ae17d0a"
+    },
+    {
+      "index": 371,
+      "identity": "Martha_Burk",
+      "role": "known",
+      "frame": 1,
+      "source": "Martha_Burk_0004.jpg",
+      "original_pixel_sha256": "5bbf6fff5316035838163bf1bae85b0a0121567a25e55067578ea18365fa1508"
+    },
+    {
+      "index": 372,
+      "identity": "Martha_Lucia_Ramirez",
+      "role": "known",
+      "frame": 0,
+      "source": "Martha_Lucia_Ramirez_0003.jpg",
+      "original_pixel_sha256": "cd535cc928fd2605b7d21e14554ffc467709dd0de90ff22a22777d4f102a8cc8"
+    },
+    {
+      "index": 373,
+      "identity": "Martha_Lucia_Ramirez",
+      "role": "known",
+      "frame": 1,
+      "source": "Martha_Lucia_Ramirez_0004.jpg",
+      "original_pixel_sha256": "e6afb814beda8e2136efa6c6cbdf05ecadf021210172ffb113114ba9ba442468"
+    },
+    {
+      "index": 374,
+      "identity": "Martin_Scorsese",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Martin_Scorsese_0003.jpg",
+      "original_pixel_sha256": "6b088b085206c1d7d1e0fcacff1c39475f59e2fc644390d97e7f9875bc2fcdc2"
+    },
+    {
+      "index": 375,
+      "identity": "Martin_Scorsese",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Martin_Scorsese_0004.jpg",
+      "original_pixel_sha256": "3399ac0fe2f733ada1aea1a07caf74abd4a37a5d961bea02aeb40c400a03e01d"
+    },
+    {
+      "index": 376,
+      "identity": "Mary_Carey",
+      "role": "known",
+      "frame": 0,
+      "source": "Mary_Carey_0003.jpg",
+      "original_pixel_sha256": "2635fcd5e9f5d41d77f7738b0ef94053259474ebbdd6366654cc598c0bc729d6"
+    },
+    {
+      "index": 377,
+      "identity": "Mary_Carey",
+      "role": "known",
+      "frame": 1,
+      "source": "Mary_Carey_0004.jpg",
+      "original_pixel_sha256": "18b06fadfb09c16060741495bb1a608048e33789ae30248f929578262a2c0b85"
+    },
+    {
+      "index": 378,
+      "identity": "Matt_Damon",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Matt_Damon_0003.jpg",
+      "original_pixel_sha256": "91d48bd4e9b14710701fbdc70833fffaca5da6b47dd98a9567d39e0e5cf64510"
+    },
+    {
+      "index": 379,
+      "identity": "Matt_Damon",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Matt_Damon_0004.jpg",
+      "original_pixel_sha256": "5290e5ea786cb4768585002a7b350ed11e2dcbd684e3a55cdf968abeab70b90d"
+    },
+    {
+      "index": 380,
+      "identity": "Matthew_Broderick",
+      "role": "known",
+      "frame": 0,
+      "source": "Matthew_Broderick_0003.jpg",
+      "original_pixel_sha256": "3819fbc21b1df85c471f1099fe0500e4ef8427964e68dfcf4da844a01b0f3045"
+    },
+    {
+      "index": 381,
+      "identity": "Matthew_Broderick",
+      "role": "known",
+      "frame": 1,
+      "source": "Matthew_Broderick_0004.jpg",
+      "original_pixel_sha256": "1f022e9a477820ecdf973dab8c9c52011b1c19caac9524238ce0030160b1cb1d"
+    },
+    {
+      "index": 382,
+      "identity": "Meryl_Streep",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Meryl_Streep_0003.jpg",
+      "original_pixel_sha256": "ec4e43be9acd1e04152df981ec35a08053f4691842c9c2ea4cc827c0740c4c60"
+    },
+    {
+      "index": 383,
+      "identity": "Meryl_Streep",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Meryl_Streep_0004.jpg",
+      "original_pixel_sha256": "78d4450945b4b7cfe337ae499d5a4a39a0b0e90badcf53c0304347ccdbf54d9f"
+    },
+    {
+      "index": 384,
+      "identity": "Michael_Caine",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Michael_Caine_0003.jpg",
+      "original_pixel_sha256": "d04466ee08d66d36a90e3205d35b84c86fa73707867769a3249d236730bdd77f"
+    },
+    {
+      "index": 385,
+      "identity": "Michael_Caine",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Michael_Caine_0004.jpg",
+      "original_pixel_sha256": "e22450180130f68464e8a7b7fd0371e26e101b8f6b86b9b9ce487b32bac574da"
+    },
+    {
+      "index": 386,
+      "identity": "Michael_Chang",
+      "role": "known",
+      "frame": 0,
+      "source": "Michael_Chang_0003.jpg",
+      "original_pixel_sha256": "1e2b69d4c3c481b8378bf7f3d77b62ad8996208592f8b922c103e17a020cad6f"
+    },
+    {
+      "index": 387,
+      "identity": "Michael_Chang",
+      "role": "known",
+      "frame": 1,
+      "source": "Michael_Chang_0004.jpg",
+      "original_pixel_sha256": "351eaee867112bf065dd1b4a102d92e293413448f4f5644fa7d78c69bf6c808f"
+    },
+    {
+      "index": 388,
+      "identity": "Michael_Jackson",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Michael_Jackson_0003.jpg",
+      "original_pixel_sha256": "3c9e9e54c56be39ca01972603aea3df6230f29072fd12ff33c1ccb9bca3fea03"
+    },
+    {
+      "index": 389,
+      "identity": "Michael_Jackson",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Michael_Jackson_0004.jpg",
+      "original_pixel_sha256": "b2b4f7aa72392c88e2edb2d6fa5584b597ef05b10071e6e9d70128d35997d416"
+    },
+    {
+      "index": 390,
+      "identity": "Michael_Jordan",
+      "role": "known",
+      "frame": 0,
+      "source": "Michael_Jordan_0003.jpg",
+      "original_pixel_sha256": "49602c9d8320c95462567a19ca228fef30bc8de482a0fdf6bd8adbd51254f554"
+    },
+    {
+      "index": 391,
+      "identity": "Michael_Jordan",
+      "role": "known",
+      "frame": 1,
+      "source": "Michael_Jordan_0004.jpg",
+      "original_pixel_sha256": "b68d09fef9689769628a6b00172e914dd39610154a8c8ed11a3bc237fe5d66b0"
+    },
+    {
+      "index": 392,
+      "identity": "Michael_Phelps",
+      "role": "known",
+      "frame": 0,
+      "source": "Michael_Phelps_0003.jpg",
+      "original_pixel_sha256": "d370f63f53b0bfb5dfb8f8057c4737d1d01f6c3ebdbecc7472d82ca8f1875cbf"
+    },
+    {
+      "index": 393,
+      "identity": "Michael_Phelps",
+      "role": "known",
+      "frame": 1,
+      "source": "Michael_Phelps_0004.jpg",
+      "original_pixel_sha256": "536bcdaba7bcfe62c157345e9bc7d5cf862599ce53e51b99181699e5ed6debb1"
+    },
+    {
+      "index": 394,
+      "identity": "Michael_Powell",
+      "role": "known",
+      "frame": 0,
+      "source": "Michael_Powell_0003.jpg",
+      "original_pixel_sha256": "1784f1afe8ddae18a91fd2ce647cb150c2320410f814e7f0f87647313eb69c5c"
+    },
+    {
+      "index": 395,
+      "identity": "Michael_Powell",
+      "role": "known",
+      "frame": 1,
+      "source": "Michael_Powell_0004.jpg",
+      "original_pixel_sha256": "e6a34c0a0b40991a0d62eff6ff3602dc146cce6d486d988fdd35de7d468a2dbe"
+    },
+    {
+      "index": 396,
+      "identity": "Michael_Schumacher",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Michael_Schumacher_0003.jpg",
+      "original_pixel_sha256": "35d416e6056e4865b9a9d8e483207ccb3c2f7221cbf45c1a2b0fbc7c5938ce53"
+    },
+    {
+      "index": 397,
+      "identity": "Michael_Schumacher",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Michael_Schumacher_0004.jpg",
+      "original_pixel_sha256": "b85c65d6e440141dee89e8f1a2c9e9fe072c76aace1dbfbbb4e05b1c79ce19e4"
+    },
+    {
+      "index": 398,
+      "identity": "Mick_Jagger",
+      "role": "known",
+      "frame": 0,
+      "source": "Mick_Jagger_0003.jpg",
+      "original_pixel_sha256": "3dabed94c282f2b6e57417c3b37ad7a4f622956b4a1e650e14bc91a8c6cbbfd2"
+    },
+    {
+      "index": 399,
+      "identity": "Mick_Jagger",
+      "role": "known",
+      "frame": 1,
+      "source": "Mick_Jagger_0004.jpg",
+      "original_pixel_sha256": "625db57bb789f6d3096a526d767d718f3b10a159b8204af35e3674f168d8d64c"
+    },
+    {
+      "index": 400,
+      "identity": "Mike_Martz",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Mike_Martz_0003.jpg",
+      "original_pixel_sha256": "7c8b0de663af91753e82da77109efe75d93d2a5c13eb2e6ac30d7aa0792f7ac6"
+    },
+    {
+      "index": 401,
+      "identity": "Mike_Martz",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Mike_Martz_0004.jpg",
+      "original_pixel_sha256": "f70ec292d14aa178ab11df5b765eeebccc1b41b5d0abcb417164eb236ea592d6"
+    },
+    {
+      "index": 402,
+      "identity": "Mike_Myers",
+      "role": "known",
+      "frame": 0,
+      "source": "Mike_Myers_0003.jpg",
+      "original_pixel_sha256": "a1f6880768d086d9edf7f007e29395f7578349fe76ad17e8ef7f3e0519e559f3"
+    },
+    {
+      "index": 403,
+      "identity": "Mike_Myers",
+      "role": "known",
+      "frame": 1,
+      "source": "Mike_Myers_0004.jpg",
+      "original_pixel_sha256": "108aa7f0f5f3d782a87ef7cdf481baf89520a12a8a57ca57ab0735b1ac7585c1"
+    },
+    {
+      "index": 404,
+      "identity": "Mike_Tyson",
+      "role": "known",
+      "frame": 0,
+      "source": "Mike_Tyson_0003.jpg",
+      "original_pixel_sha256": "bd1edb6f3a9cab59566bab2f98c542194e375c33e900046d06ee4b2aa09c88e4"
+    },
+    {
+      "index": 405,
+      "identity": "Mike_Tyson",
+      "role": "known",
+      "frame": 1,
+      "source": "Mike_Tyson_0004.jpg",
+      "original_pixel_sha256": "5e1353f9759f4f0341508d8218cd2fa52cbce261f248838d538b0a7659d78ae1"
+    },
+    {
+      "index": 406,
+      "identity": "Mike_Weir",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Mike_Weir_0003.jpg",
+      "original_pixel_sha256": "d8ab807e0ea4e1e2b6e39bf00744329a45acc4a334594dafa735f6f092a45be9"
+    },
+    {
+      "index": 407,
+      "identity": "Mike_Weir",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Mike_Weir_0004.jpg",
+      "original_pixel_sha256": "2d6c4a7c345f326b0a2bc6713618ee7e3772c05b3617de0ae30f8fd4dd10a881"
+    },
+    {
+      "index": 408,
+      "identity": "Mikhail_Kasyanov",
+      "role": "known",
+      "frame": 0,
+      "source": "Mikhail_Kasyanov_0003.jpg",
+      "original_pixel_sha256": "9961395c0d881553b54bf8625dddd858ba0017f74e8ec05db1492686cb6e69b2"
+    },
+    {
+      "index": 409,
+      "identity": "Mikhail_Kasyanov",
+      "role": "known",
+      "frame": 1,
+      "source": "Mikhail_Kasyanov_0004.jpg",
+      "original_pixel_sha256": "7864682a67fa0023ccd1a7c523949c06fa787975d42d66cf98358e0cc31eefe2"
+    },
+    {
+      "index": 410,
+      "identity": "Mitchell_Daniels",
+      "role": "known",
+      "frame": 0,
+      "source": "Mitchell_Daniels_0003.jpg",
+      "original_pixel_sha256": "d1f2632f538882a7963710c3801cf8c049bd749b75585ffa39278903781d8ebb"
+    },
+    {
+      "index": 411,
+      "identity": "Mitchell_Daniels",
+      "role": "known",
+      "frame": 1,
+      "source": "Mitchell_Daniels_0004.jpg",
+      "original_pixel_sha256": "e1a6404dc08ac7539103ae71ae831cf78a390cc13ec50d4e8564348a84398ffc"
+    },
+    {
+      "index": 412,
+      "identity": "Mohammad_Khatami",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Mohammad_Khatami_0003.jpg",
+      "original_pixel_sha256": "6d5f52ccde75c9570b6d7e503eb6407e093e4812e3f839b152d8d1e6d22bd688"
+    },
+    {
+      "index": 413,
+      "identity": "Mohammad_Khatami",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Mohammad_Khatami_0004.jpg",
+      "original_pixel_sha256": "25a320d13996a8a14a0d4b5ec926e7e0f2b564d91a4deabe63009b00ec754151"
+    },
+    {
+      "index": 414,
+      "identity": "Muhammad_Ali",
+      "role": "known",
+      "frame": 0,
+      "source": "Muhammad_Ali_0003.jpg",
+      "original_pixel_sha256": "717e17ce4d1f12aafd7d87d879bfbb179c4aa9789b16165625e639de17786ff5"
+    },
+    {
+      "index": 415,
+      "identity": "Muhammad_Ali",
+      "role": "known",
+      "frame": 1,
+      "source": "Muhammad_Ali_0004.jpg",
+      "original_pixel_sha256": "8f087f247d7671b484e32944df0d42f5b84c349d5d52681164958317c3279031"
+    },
+    {
+      "index": 416,
+      "identity": "Nadia_Petrova",
+      "role": "known",
+      "frame": 0,
+      "source": "Nadia_Petrova_0003.jpg",
+      "original_pixel_sha256": "194cfc0bc2151d4e4751705fb12986254976643170fce7d843889c8b8545c024"
+    },
+    {
+      "index": 417,
+      "identity": "Nadia_Petrova",
+      "role": "known",
+      "frame": 1,
+      "source": "Nadia_Petrova_0004.jpg",
+      "original_pixel_sha256": "5f7fa39089559f1d0464052145cff0eab342419ae053cd3895d305f7f64524bb"
+    },
+    {
+      "index": 418,
+      "identity": "Naji_Sabri",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Naji_Sabri_0003.jpg",
+      "original_pixel_sha256": "f9ba51fb5e42e78604bdcf44b2240636ff72ac09573c4be4ad05827b377f6c1d"
+    },
+    {
+      "index": 419,
+      "identity": "Naji_Sabri",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Naji_Sabri_0004.jpg",
+      "original_pixel_sha256": "052b7d5c129b5c313f8a241cc13c2f54018c61889cac95fff3dbb3b15b0ec958"
+    },
+    {
+      "index": 420,
+      "identity": "Nancy_Pelosi",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Nancy_Pelosi_0003.jpg",
+      "original_pixel_sha256": "ea871a8d76dae248d8ef151ccc942bcc3f7c65e0790d98843b90a6e5542f3a9b"
+    },
+    {
+      "index": 421,
+      "identity": "Nancy_Pelosi",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Nancy_Pelosi_0004.jpg",
+      "original_pixel_sha256": "36e3b2be67c8d23fc780a60381abcdd9be73b3a58f84b8915da332d4b8071612"
+    },
+    {
+      "index": 422,
+      "identity": "Naoto_Kan",
+      "role": "known",
+      "frame": 0,
+      "source": "Naoto_Kan_0003.jpg",
+      "original_pixel_sha256": "c8f1810dba1bdddd30842e4eaa5496e090e278073bb2959202037113e1ad7c11"
+    },
+    {
+      "index": 423,
+      "identity": "Naoto_Kan",
+      "role": "known",
+      "frame": 1,
+      "source": "Naoto_Kan_0004.jpg",
+      "original_pixel_sha256": "312de77b01b1bbbd9005eba08af9aab19724a90ce02435ac00d31feba4a213c8"
+    },
+    {
+      "index": 424,
+      "identity": "Natalie_Coughlin",
+      "role": "known",
+      "frame": 0,
+      "source": "Natalie_Coughlin_0003.jpg",
+      "original_pixel_sha256": "e1f34bd12f884c54c7c831cac9e593674103ff72dc3addddb92aa860a29a98d0"
+    },
+    {
+      "index": 425,
+      "identity": "Natalie_Coughlin",
+      "role": "known",
+      "frame": 1,
+      "source": "Natalie_Coughlin_0004.jpg",
+      "original_pixel_sha256": "d5e92ed4c0ad5c022a7debda06d9e40de111cef6e3f76d8ecd7a391547ec9ef2"
+    },
+    {
+      "index": 426,
+      "identity": "Nelson_Mandela",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Nelson_Mandela_0003.jpg",
+      "original_pixel_sha256": "fd3c5f0f2f914c014fdfa8ffb59bd3f0f3575f4fa9c0ebcc23863ee0b79e82b0"
+    },
+    {
+      "index": 427,
+      "identity": "Nelson_Mandela",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Nelson_Mandela_0004.jpg",
+      "original_pixel_sha256": "5a4dd75c1d2691348464d2d843f56938a9598a2af8446c1ee284dd538fb52be2"
+    },
+    {
+      "index": 428,
+      "identity": "Nia_Vardalos",
+      "role": "known",
+      "frame": 0,
+      "source": "Nia_Vardalos_0003.jpg",
+      "original_pixel_sha256": "f2c067027fb7934d97a1a6adacf139b5afc65e74dcc6764f9e616946b53ec134"
+    },
+    {
+      "index": 429,
+      "identity": "Nia_Vardalos",
+      "role": "known",
+      "frame": 1,
+      "source": "Nia_Vardalos_0004.jpg",
+      "original_pixel_sha256": "2421be923f686e90ef24d4223dde1800b0d5367a33fa4555fbfe6c4fea5be52d"
+    },
+    {
+      "index": 430,
+      "identity": "Nick_Nolte",
+      "role": "known",
+      "frame": 0,
+      "source": "Nick_Nolte_0003.jpg",
+      "original_pixel_sha256": "9515b66acbdda3542de8df02033d2ce677f7c671351ea904a68608498103ee65"
+    },
+    {
+      "index": 431,
+      "identity": "Nick_Nolte",
+      "role": "known",
+      "frame": 1,
+      "source": "Nick_Nolte_0004.jpg",
+      "original_pixel_sha256": "199c3df716f838830d28c89bc34e6243526c34f39dce9e75991340fc3fbaebe9"
+    },
+    {
+      "index": 432,
+      "identity": "Noelle_Bush",
+      "role": "known",
+      "frame": 0,
+      "source": "Noelle_Bush_0003.jpg",
+      "original_pixel_sha256": "8b14dc70008ba9ef859c5d54958615e05dfb07065aa116e5d50756072499f207"
+    },
+    {
+      "index": 433,
+      "identity": "Noelle_Bush",
+      "role": "known",
+      "frame": 1,
+      "source": "Noelle_Bush_0004.jpg",
+      "original_pixel_sha256": "279015e56e3e628f68cf07eff88501605185d3d35376ff55fab3b401ab81cc0f"
+    },
+    {
+      "index": 434,
+      "identity": "Norah_Jones",
+      "role": "known",
+      "frame": 0,
+      "source": "Norah_Jones_0003.jpg",
+      "original_pixel_sha256": "70cb1a0a06fa6b727fe614f5e80d82058ee81103b709e6aa98ced19a0794a120"
+    },
+    {
+      "index": 435,
+      "identity": "Norah_Jones",
+      "role": "known",
+      "frame": 1,
+      "source": "Norah_Jones_0004.jpg",
+      "original_pixel_sha256": "bd2a01e5afdd146fa4284ba9558e7bdff3ec85e625fe7299f40ddc9c7f555ddf"
+    },
+    {
+      "index": 436,
+      "identity": "Norm_Coleman",
+      "role": "known",
+      "frame": 0,
+      "source": "Norm_Coleman_0003.jpg",
+      "original_pixel_sha256": "16358e53a82939ea8710326ba86885eac546476d27f69ddeafee3061341e17e1"
+    },
+    {
+      "index": 437,
+      "identity": "Norm_Coleman",
+      "role": "known",
+      "frame": 1,
+      "source": "Norm_Coleman_0004.jpg",
+      "original_pixel_sha256": "32312fba7db7214c099106dc1300f797f1e87a00321985aa4cf016fa53fd46a4"
+    },
+    {
+      "index": 438,
+      "identity": "Oprah_Winfrey",
+      "role": "known",
+      "frame": 0,
+      "source": "Oprah_Winfrey_0003.jpg",
+      "original_pixel_sha256": "deca7fcf8deda7445a194ae0d2fdf4c8500dbe07558205aca1df8cace0613ae6"
+    },
+    {
+      "index": 439,
+      "identity": "Oprah_Winfrey",
+      "role": "known",
+      "frame": 1,
+      "source": "Oprah_Winfrey_0004.jpg",
+      "original_pixel_sha256": "21bad85a873bfbc3a84aaf3d73d7215763ae8d772ef3c5dd2887c1f28bda04b0"
+    },
+    {
+      "index": 440,
+      "identity": "Oscar_De_La_Hoya",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Oscar_De_La_Hoya_0003.jpg",
+      "original_pixel_sha256": "fb809ccf59ad2f80e498cdbecbf0b2155437a59d7ba0ea6953f4a14381161659"
+    },
+    {
+      "index": 441,
+      "identity": "Oscar_De_La_Hoya",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Oscar_De_La_Hoya_0004.jpg",
+      "original_pixel_sha256": "108ba8fbfbc2451d1a2bafb449ef68b35d5f1af6c6eca89c223e1f752b92b8d7"
+    },
+    {
+      "index": 442,
+      "identity": "Oswaldo_Paya",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Oswaldo_Paya_0003.jpg",
+      "original_pixel_sha256": "3e27a4bd1efbca51a1700eaf90fcca8221cd332c9acaa6c060b312b30ad95d94"
+    },
+    {
+      "index": 443,
+      "identity": "Oswaldo_Paya",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Oswaldo_Paya_0004.jpg",
+      "original_pixel_sha256": "5b7d5cfd2f2d3fbf3f7fc6836c2e91089e2a61e4e4bd108d28e5470322d502f7"
+    },
+    {
+      "index": 444,
+      "identity": "Pamela_Anderson",
+      "role": "known",
+      "frame": 0,
+      "source": "Pamela_Anderson_0003.jpg",
+      "original_pixel_sha256": "2d25b097bd4ba2b0016b99077c0c13023a4a3efd042c5f886c2f1bd8e0440171"
+    },
+    {
+      "index": 445,
+      "identity": "Pamela_Anderson",
+      "role": "known",
+      "frame": 1,
+      "source": "Pamela_Anderson_0004.jpg",
+      "original_pixel_sha256": "3052ee5b7b25dd0997ce560843e28ea5dd11f6e7c5fbf2cb1171f7fc1618cb27"
+    },
+    {
+      "index": 446,
+      "identity": "Paradorn_Srichaphan",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Paradorn_Srichaphan_0003.jpg",
+      "original_pixel_sha256": "a95c58952370be1a71e5587eb87b543261fcd7620230b3b366d45959c60fdfa7"
+    },
+    {
+      "index": 447,
+      "identity": "Paradorn_Srichaphan",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Paradorn_Srichaphan_0004.jpg",
+      "original_pixel_sha256": "8e154e5a3deebb34e594e312ec0f16307b0fedd72572fcad0929b7cf7f120b00"
+    },
+    {
+      "index": 448,
+      "identity": "Paul_Burrell",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Paul_Burrell_0003.jpg",
+      "original_pixel_sha256": "061aca0c8a7c7e35118f69cbdb9da0bd375270de8b5daf505c1874dea3b645e9"
+    },
+    {
+      "index": 449,
+      "identity": "Paul_Burrell",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Paul_Burrell_0004.jpg",
+      "original_pixel_sha256": "c566245fd3b4117b8793c5169e48c3753a370259a70d39a8dd1ae311f4b53922"
+    },
+    {
+      "index": 450,
+      "identity": "Paul_Tagliabue",
+      "role": "known",
+      "frame": 0,
+      "source": "Paul_Tagliabue_0003.jpg",
+      "original_pixel_sha256": "4308ccc19a6c6ea76e8e63317ad997b7dde89ace20643d2749745c31812b30a1"
+    },
+    {
+      "index": 451,
+      "identity": "Paul_Tagliabue",
+      "role": "known",
+      "frame": 1,
+      "source": "Paul_Tagliabue_0004.jpg",
+      "original_pixel_sha256": "3ca3479a666131af58c87b22c5e08f5f92f522d739ab76ee98920621f35ef21c"
+    },
+    {
+      "index": 452,
+      "identity": "Paula_Radcliffe",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Paula_Radcliffe_0003.jpg",
+      "original_pixel_sha256": "e24e2c95485154b1a00f0f190af39a5fcbafc5cb5f4c90c7ec93d727b0ccd349"
+    },
+    {
+      "index": 453,
+      "identity": "Paula_Radcliffe",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Paula_Radcliffe_0004.jpg",
+      "original_pixel_sha256": "20fb6e2164b68ba6e1ecc48eb75480405f186883895b922965ccc9da1982cfd1"
+    },
+    {
+      "index": 454,
+      "identity": "Pete_Sampras",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Pete_Sampras_0003.jpg",
+      "original_pixel_sha256": "1c4b23744f9ebeedf2bee16a0b3e07186a332579f18bd325435fb7108c434dc2"
+    },
+    {
+      "index": 455,
+      "identity": "Pete_Sampras",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Pete_Sampras_0004.jpg",
+      "original_pixel_sha256": "ee706710e471dec70e3db6cfb088dd7c71c4fec7b3a4f3dc9f4758f7e1a2b4ce"
+    },
+    {
+      "index": 456,
+      "identity": "Peter_Struck",
+      "role": "known",
+      "frame": 0,
+      "source": "Peter_Struck_0003.jpg",
+      "original_pixel_sha256": "ee60703c84480fe711ff74b9bb350377b0641a7ac43c432ec70cf03cdcb4bb59"
+    },
+    {
+      "index": 457,
+      "identity": "Peter_Struck",
+      "role": "known",
+      "frame": 1,
+      "source": "Peter_Struck_0004.jpg",
+      "original_pixel_sha256": "6760bc2701419f98ef4a9e22cfb8bb29fa3ae2622ae77885727a022e4ccaf338"
+    },
+    {
+      "index": 458,
+      "identity": "Pierce_Brosnan",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Pierce_Brosnan_0003.jpg",
+      "original_pixel_sha256": "19c748400c3f3b35a603d635b698ad4eddaf6f8e8f462b51f312116efc681fcf"
+    },
+    {
+      "index": 459,
+      "identity": "Pierce_Brosnan",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Pierce_Brosnan_0004.jpg",
+      "original_pixel_sha256": "3ad541d48a0f71609bf96ab16bfafc3593b48096a28c240dc3a8ba517256b7e1"
+    },
+    {
+      "index": 460,
+      "identity": "Queen_Beatrix",
+      "role": "known",
+      "frame": 0,
+      "source": "Queen_Beatrix_0003.jpg",
+      "original_pixel_sha256": "b5e5f6ac86c68d896ba3ee6f3b3c65b8c28051d579a592a3a9f4b1d787894761"
+    },
+    {
+      "index": 461,
+      "identity": "Queen_Beatrix",
+      "role": "known",
+      "frame": 1,
+      "source": "Queen_Beatrix_0004.jpg",
+      "original_pixel_sha256": "ba51f438e7a35a68704b27291b8e717da688565b602c437b2803f3cb191e3b07"
+    },
+    {
+      "index": 462,
+      "identity": "Rachel_Hunter",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Rachel_Hunter_0003.jpg",
+      "original_pixel_sha256": "82b500dbe7bca2df711cc2869382540bc5698deec5628397913ce3d980b0cf03"
+    },
+    {
+      "index": 463,
+      "identity": "Rachel_Hunter",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Rachel_Hunter_0004.jpg",
+      "original_pixel_sha256": "94a168473b06e0fdc2e87b46b398610693037111c42f90dfc8b292a71d848d95"
+    },
+    {
+      "index": 464,
+      "identity": "Raoul_Ruiz",
+      "role": "known",
+      "frame": 0,
+      "source": "Raoul_Ruiz_0003.jpg",
+      "original_pixel_sha256": "c431aff0c24bbc41a2bba0fb58172bd902429075b7869bb7187a1701f6d49c7c"
+    },
+    {
+      "index": 465,
+      "identity": "Raoul_Ruiz",
+      "role": "known",
+      "frame": 1,
+      "source": "Raoul_Ruiz_0004.jpg",
+      "original_pixel_sha256": "a1daa0eca22e8deee89252fa4b7320e53df3d2f4776cdff6dfd01f9b64b671ad"
+    },
+    {
+      "index": 466,
+      "identity": "Rebekah_Chantay_Revels",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Rebekah_Chantay_Revels_0003.jpg",
+      "original_pixel_sha256": "1d38466c3fffe5e29c53038f01bcbcc5ea49f09f0e5a95afaa6bf13fcbed11ce"
+    },
+    {
+      "index": 467,
+      "identity": "Rebekah_Chantay_Revels",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Rebekah_Chantay_Revels_0004.jpg",
+      "original_pixel_sha256": "dcb2324f1638c97eba9db354597a4d77e10b9a976484e2e4e729b7f5b0ca14fa"
+    },
+    {
+      "index": 468,
+      "identity": "Ricardo_Lagos",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ricardo_Lagos_0003.jpg",
+      "original_pixel_sha256": "f8ac528724a61b67d1f935d69db5a24518167cb4ac6ba73a08a5b21146c63b19"
+    },
+    {
+      "index": 469,
+      "identity": "Ricardo_Lagos",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ricardo_Lagos_0004.jpg",
+      "original_pixel_sha256": "06098d1d1317ab8c6eee84fd9785c202dcef3a92348c3005eab5b5db5aa5b35d"
+    },
+    {
+      "index": 470,
+      "identity": "Richard_Gere",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Richard_Gere_0003.jpg",
+      "original_pixel_sha256": "e2eddea154141568f14be5ddb7daffb6d531ee4a2b5e3625e008e3387d0c22dd"
+    },
+    {
+      "index": 471,
+      "identity": "Richard_Gere",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Richard_Gere_0004.jpg",
+      "original_pixel_sha256": "86413dad851c0955b16324bc21f5ceb86d30d53b7c5e07686091c450a976eeb9"
+    },
+    {
+      "index": 472,
+      "identity": "Richard_Virenque",
+      "role": "known",
+      "frame": 0,
+      "source": "Richard_Virenque_0003.jpg",
+      "original_pixel_sha256": "51e79390e62f691d2b67db6e80ed4f509f019172160a3d65b9803a1f8c9c309e"
+    },
+    {
+      "index": 473,
+      "identity": "Richard_Virenque",
+      "role": "known",
+      "frame": 1,
+      "source": "Richard_Virenque_0004.jpg",
+      "original_pixel_sha256": "9d6ff5509dc9bcb62774aeb4269722c70eb9967a45e80fe33181a146425d3f8d"
+    },
+    {
+      "index": 474,
+      "identity": "Rick_Carlisle",
+      "role": "known",
+      "frame": 0,
+      "source": "Rick_Carlisle_0003.jpg",
+      "original_pixel_sha256": "541e78d861a162e562bf8c9953aa001823dcc503c350e2f7751d4df5bc25f0af"
+    },
+    {
+      "index": 475,
+      "identity": "Rick_Carlisle",
+      "role": "known",
+      "frame": 1,
+      "source": "Rick_Carlisle_0004.jpg",
+      "original_pixel_sha256": "174e4658cf162979a7f6ed1b2af4438b1f206656805e6f1e9d8352c8588f706a"
+    },
+    {
+      "index": 476,
+      "identity": "Rita_Wilson",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Rita_Wilson_0003.jpg",
+      "original_pixel_sha256": "e00c701796798380b8087a35f9dc4403be2fb54295eab63cb87b69537a3936fd"
+    },
+    {
+      "index": 477,
+      "identity": "Rita_Wilson",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Rita_Wilson_0004.jpg",
+      "original_pixel_sha256": "27ee58d35f5d359b5c5b1fd53cb1dbe0bf1e202f58116eb3033e056f27788ebd"
+    },
+    {
+      "index": 478,
+      "identity": "Rob_Marshall",
+      "role": "known",
+      "frame": 0,
+      "source": "Rob_Marshall_0003.jpg",
+      "original_pixel_sha256": "6eb39567cfb7e2cd5d3468814e3f55520e5cbcff6f6ec436a5c70ffa4ddb87e5"
+    },
+    {
+      "index": 479,
+      "identity": "Rob_Marshall",
+      "role": "known",
+      "frame": 1,
+      "source": "Rob_Marshall_0004.jpg",
+      "original_pixel_sha256": "bcbe678d83138ebedd33e696a9d2e608514bdfc1bdbe1067d8642239ac1f47cd"
+    },
+    {
+      "index": 480,
+      "identity": "Robert_Duvall",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Robert_Duvall_0003.jpg",
+      "original_pixel_sha256": "ecb0278bb4c53844694315dddb8c37952bff604129d80e186597c7b0f8f7d835"
+    },
+    {
+      "index": 481,
+      "identity": "Robert_Duvall",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Robert_Duvall_0004.jpg",
+      "original_pixel_sha256": "3a46ccbc7e46af3588a4786c9bcf711f436e157e5d3e885c925775f85999689e"
+    },
+    {
+      "index": 482,
+      "identity": "Robert_Zoellick",
+      "role": "known",
+      "frame": 0,
+      "source": "Robert_Zoellick_0003.jpg",
+      "original_pixel_sha256": "494686ee4ea112392098b6c94dd5c7dbda00a8f7b5f7a6c532a0a9e43a0e8298"
+    },
+    {
+      "index": 483,
+      "identity": "Robert_Zoellick",
+      "role": "known",
+      "frame": 1,
+      "source": "Robert_Zoellick_0004.jpg",
+      "original_pixel_sha256": "3eb8dc48803a9d32bc2562f14bc8d947ca88cd938d683ea4754b08d7b4e74e53"
+    },
+    {
+      "index": 484,
+      "identity": "Roberto_Carlos",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Roberto_Carlos_0003.jpg",
+      "original_pixel_sha256": "8eecf3992f8a29da75b4cdf0ab83324efef85445089e9b9e7a22628057cb09b1"
+    },
+    {
+      "index": 485,
+      "identity": "Roberto_Carlos",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Roberto_Carlos_0004.jpg",
+      "original_pixel_sha256": "215c5414b8355b4f0f74b0131812d5e12003cbb8539390ace8e1967ada85ea86"
+    },
+    {
+      "index": 486,
+      "identity": "Roger_Federer",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Roger_Federer_0003.jpg",
+      "original_pixel_sha256": "50ffcbfa02a6652f292a5da33729bdd733745681cd86231a3b69c26b0bc1d923"
+    },
+    {
+      "index": 487,
+      "identity": "Roger_Federer",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Roger_Federer_0004.jpg",
+      "original_pixel_sha256": "3c520dbcce6e8f4077e696cfc21c0ace0e5314c6dc2d70f4802cbea80816658c"
+    },
+    {
+      "index": 488,
+      "identity": "Roger_Moore",
+      "role": "known",
+      "frame": 0,
+      "source": "Roger_Moore_0003.jpg",
+      "original_pixel_sha256": "1613d7d94911f47b7898ab7cce92d8651f4d4dd4297c6c8744e845a637904426"
+    },
+    {
+      "index": 489,
+      "identity": "Roger_Moore",
+      "role": "known",
+      "frame": 1,
+      "source": "Roger_Moore_0004.jpg",
+      "original_pixel_sha256": "e4b73d87a283bba9a9cb75e452a89f8b5bff2389e859f0eff63e59ee6a8e94f4"
+    },
+    {
+      "index": 490,
+      "identity": "Roh_Moo-hyun",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Roh_Moo-hyun_0003.jpg",
+      "original_pixel_sha256": "75dd354adf565cf79204a8d54ce16f1e673fd0d7bd8ec6bc0418baac9fbdccce"
+    },
+    {
+      "index": 491,
+      "identity": "Roh_Moo-hyun",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Roh_Moo-hyun_0004.jpg",
+      "original_pixel_sha256": "ac4a82eb2af114da762585d65dfc96d34af911a689be4d85d1a5c0515aef1e9a"
+    },
+    {
+      "index": 492,
+      "identity": "Roman_Polanski",
+      "role": "known",
+      "frame": 0,
+      "source": "Roman_Polanski_0003.jpg",
+      "original_pixel_sha256": "6a93f9afff7c1cec408d5eae7674f70ca034bb24e1617fa01d7de558a7dc7e57"
+    },
+    {
+      "index": 493,
+      "identity": "Roman_Polanski",
+      "role": "known",
+      "frame": 1,
+      "source": "Roman_Polanski_0004.jpg",
+      "original_pixel_sha256": "2794ee45f0b9546b89d547da1f25f5ebe459a5222d92e5d3c51379e7a54109d8"
+    },
+    {
+      "index": 494,
+      "identity": "Romano_Prodi",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Romano_Prodi_0003.jpg",
+      "original_pixel_sha256": "eca717b0881ac41507c397743a6b8991badfe4f8be949762f1f1c47b93f4a2a9"
+    },
+    {
+      "index": 495,
+      "identity": "Romano_Prodi",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Romano_Prodi_0004.jpg",
+      "original_pixel_sha256": "5f92994a08b3dcb5d23dcc11e492d68ca040645188c3b64299540c39a7ea5cd0"
+    },
+    {
+      "index": 496,
+      "identity": "Ron_Dittemore",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Ron_Dittemore_0003.jpg",
+      "original_pixel_sha256": "51cd829fced4b434b2291b000d7769ce3212e32eefa053d08427ca68861de77c"
+    },
+    {
+      "index": 497,
+      "identity": "Ron_Dittemore",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Ron_Dittemore_0004.jpg",
+      "original_pixel_sha256": "4385c6d29de808bec9324ccfb9d0223600d01d2b6a38373ba5fa0aca3f4c1064"
+    },
+    {
+      "index": 498,
+      "identity": "Ronaldo_Luis_Nazario_de_Lima",
+      "role": "known",
+      "frame": 0,
+      "source": "Ronaldo_Luis_Nazario_de_Lima_0003.jpg",
+      "original_pixel_sha256": "326f980cf8ae1015d212ea4aa50e0f7e62e186d6902113ca15eb6254eea3e984"
+    },
+    {
+      "index": 499,
+      "identity": "Ronaldo_Luis_Nazario_de_Lima",
+      "role": "known",
+      "frame": 1,
+      "source": "Ronaldo_Luis_Nazario_de_Lima_0004.jpg",
+      "original_pixel_sha256": "d03243bbacb63163d599251e3c2257844880722044dff09963e81c4ca9b74187"
+    },
+    {
+      "index": 500,
+      "identity": "Roy_Moore",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Roy_Moore_0003.jpg",
+      "original_pixel_sha256": "bcd3c942217552b87266d953fb027a555583585e7a2adcec6e200a87939882dd"
+    },
+    {
+      "index": 501,
+      "identity": "Roy_Moore",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Roy_Moore_0004.jpg",
+      "original_pixel_sha256": "c45b806264da5f3f9a262835c7c1c5b53aa82196b67f68ca211912bfd0740907"
+    },
+    {
+      "index": 502,
+      "identity": "Roy_Williams",
+      "role": "known",
+      "frame": 0,
+      "source": "Roy_Williams_0003.jpg",
+      "original_pixel_sha256": "420a5df4c22594e7990b1ab73507fbea83e7cf4a60d0b6359e502fa0b1f194fe"
+    },
+    {
+      "index": 503,
+      "identity": "Roy_Williams",
+      "role": "known",
+      "frame": 1,
+      "source": "Roy_Williams_0004.jpg",
+      "original_pixel_sha256": "ec7d587f94a747664221df9ea5f62ac9277168ecbb64b8dc852bc4578f31d907"
+    },
+    {
+      "index": 504,
+      "identity": "Russell_Simmons",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Russell_Simmons_0003.jpg",
+      "original_pixel_sha256": "59c2920ee9559fc62cb02d5bd2c3e9f593485bd84a435aa36d7a0f755c3ed881"
+    },
+    {
+      "index": 505,
+      "identity": "Russell_Simmons",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Russell_Simmons_0004.jpg",
+      "original_pixel_sha256": "48417cb46e0bcd98a85b7bf5ee5f09572ba7f4febd9069130ed54fbbb36e5c60"
+    },
+    {
+      "index": 506,
+      "identity": "Sally_Field",
+      "role": "known",
+      "frame": 0,
+      "source": "Sally_Field_0003.jpg",
+      "original_pixel_sha256": "72f79ff79799f3e593e7baceb937998c895f70a8fc9c20f0a03f8ac50730b459"
+    },
+    {
+      "index": 507,
+      "identity": "Sally_Field",
+      "role": "known",
+      "frame": 1,
+      "source": "Sally_Field_0004.jpg",
+      "original_pixel_sha256": "cf2565488c71d90b189f929c5b1d32cc22b99a8ae4f493185604b8c41e5c3d73"
+    },
+    {
+      "index": 508,
+      "identity": "Samuel_Waksal",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Samuel_Waksal_0003.jpg",
+      "original_pixel_sha256": "2566645c8a081beb5a65bd1b909634ac1a3429e18ca2b4e30bbe1570c6c2ec2a"
+    },
+    {
+      "index": 509,
+      "identity": "Samuel_Waksal",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Samuel_Waksal_0004.jpg",
+      "original_pixel_sha256": "169c6920261562ac926d80319151f80a7814a6cc89c3f8d0eef2674f5db9fb3f"
+    },
+    {
+      "index": 510,
+      "identity": "Sandra_Bullock",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sandra_Bullock_0003.jpg",
+      "original_pixel_sha256": "0c7736c66e285b09420a0f880fc7d8cd805750d9478039967eccdfd9f331a80d"
+    },
+    {
+      "index": 511,
+      "identity": "Sandra_Bullock",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sandra_Bullock_0004.jpg",
+      "original_pixel_sha256": "7849acf94bb1ac813b376e2223e087941f194e9ec64b635b3ba635d0ee7dbe01"
+    },
+    {
+      "index": 512,
+      "identity": "Sarah_Jessica_Parker",
+      "role": "known",
+      "frame": 0,
+      "source": "Sarah_Jessica_Parker_0003.jpg",
+      "original_pixel_sha256": "572ae899f95b40e19700bd00b0f9ede83315b1b1a9dead1293b3c52fbd63db96"
+    },
+    {
+      "index": 513,
+      "identity": "Sarah_Jessica_Parker",
+      "role": "known",
+      "frame": 1,
+      "source": "Sarah_Jessica_Parker_0004.jpg",
+      "original_pixel_sha256": "334f8318e286003e94d2e827b54f3ae633af3b26b810d433a77818a4059052fb"
+    },
+    {
+      "index": 514,
+      "identity": "Scott_Peterson",
+      "role": "known",
+      "frame": 0,
+      "source": "Scott_Peterson_0003.jpg",
+      "original_pixel_sha256": "ab6214735f42fd65d5544079b788789a86be3c3392f4b9b24ec00f697337eee6"
+    },
+    {
+      "index": 515,
+      "identity": "Scott_Peterson",
+      "role": "known",
+      "frame": 1,
+      "source": "Scott_Peterson_0004.jpg",
+      "original_pixel_sha256": "a778da2a72f5ba16b5d9d3d9d8418bc85c9764379e5fe2be1e91552c28923a1e"
+    },
+    {
+      "index": 516,
+      "identity": "Sebastien_Grosjean",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sebastien_Grosjean_0003.jpg",
+      "original_pixel_sha256": "718db762691d4aa593c7bd20000bd1ff7cbeb9293694ed74eb59e2ee0e6d7ba7"
+    },
+    {
+      "index": 517,
+      "identity": "Sebastien_Grosjean",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sebastien_Grosjean_0004.jpg",
+      "original_pixel_sha256": "0bf84fe1003085f55d0bd7f7fc8955bed2c95a937d245f70cbf72547d93cb1fe"
+    },
+    {
+      "index": 518,
+      "identity": "Sepp_Blatter",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sepp_Blatter_0003.jpg",
+      "original_pixel_sha256": "da287ad69f1e7d4eb322e6445a61220db8ea13786c2192ccba6347fd010817e6"
+    },
+    {
+      "index": 519,
+      "identity": "Sepp_Blatter",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sepp_Blatter_0004.jpg",
+      "original_pixel_sha256": "ee751e78e2693d59075bd9b9c824707ca878f17f382bf427f02d6dec7caf796b"
+    },
+    {
+      "index": 520,
+      "identity": "Sergey_Lavrov",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sergey_Lavrov_0003.jpg",
+      "original_pixel_sha256": "8f521cddd499a583b39bb26d04b13389b422562bc7928a7cdcf6b8381e4aa711"
+    },
+    {
+      "index": 521,
+      "identity": "Sergey_Lavrov",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sergey_Lavrov_0004.jpg",
+      "original_pixel_sha256": "fc432d23d8d7e304b2baf1f7e9b1b6834861a7d6074dc607251cae7e8a98ad39"
+    },
+    {
+      "index": 522,
+      "identity": "Sergio_Vieira_De_Mello",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sergio_Vieira_De_Mello_0003.jpg",
+      "original_pixel_sha256": "bb6ad5d5cbf093cc2f8cf3a3329f8256bbb18accb1791149db192fc9863456e4"
+    },
+    {
+      "index": 523,
+      "identity": "Sergio_Vieira_De_Mello",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sergio_Vieira_De_Mello_0004.jpg",
+      "original_pixel_sha256": "62b311cf905b6e3d1fef7ec59b85145c5022d77344983bf85cc02d3b6a71c21a"
+    },
+    {
+      "index": 524,
+      "identity": "Sheila_Copps",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sheila_Copps_0003.jpg",
+      "original_pixel_sha256": "2a716f123fbe273dffe6226513704c753f8ef1102dc0de1008b8a7741bd70b6f"
+    },
+    {
+      "index": 525,
+      "identity": "Sheila_Copps",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sheila_Copps_0004.jpg",
+      "original_pixel_sha256": "87dc344e86a7be350c77cd210c67c4e732ea10403e22d9a7e9932b20aee58956"
+    },
+    {
+      "index": 526,
+      "identity": "Sheryl_Crow",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sheryl_Crow_0003.jpg",
+      "original_pixel_sha256": "3c54bfb03a8ab1422dfa290b2c96bcbd827b2459f5b144caed3b0dea926ba2dc"
+    },
+    {
+      "index": 527,
+      "identity": "Sheryl_Crow",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sheryl_Crow_0004.jpg",
+      "original_pixel_sha256": "88cf27cf1cf49e6393d26f7315fcafa1af103a94ec0331c2615061310911c889"
+    },
+    {
+      "index": 528,
+      "identity": "Sila_Calderon",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Sila_Calderon_0003.jpg",
+      "original_pixel_sha256": "ad8b8428a39f88e345c20048d23e08460aa42634ed3c49ec79c099e69df77dea"
+    },
+    {
+      "index": 529,
+      "identity": "Sila_Calderon",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Sila_Calderon_0004.jpg",
+      "original_pixel_sha256": "89727e5b8ebebe74cd9591a999d77ea0bfdacef596b44c18393567d2fed5c507"
+    },
+    {
+      "index": 530,
+      "identity": "Silvan_Shalom",
+      "role": "known",
+      "frame": 0,
+      "source": "Silvan_Shalom_0003.jpg",
+      "original_pixel_sha256": "c4f71823a1a377d1d246ee5d62b5e6e5fdbdcdebb883094f8df790e6443d8141"
+    },
+    {
+      "index": 531,
+      "identity": "Silvan_Shalom",
+      "role": "known",
+      "frame": 1,
+      "source": "Silvan_Shalom_0004.jpg",
+      "original_pixel_sha256": "5f1318ff55ff2088af100eb269dc07dad99e3b975bcd806dd6c5db5149e69914"
+    },
+    {
+      "index": 532,
+      "identity": "Slobodan_Milosevic",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Slobodan_Milosevic_0003.jpg",
+      "original_pixel_sha256": "2afa943414928300c781ec8d135bdf74ba33d5cbb4aed2146a510e6f490349fb"
+    },
+    {
+      "index": 533,
+      "identity": "Slobodan_Milosevic",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Slobodan_Milosevic_0004.jpg",
+      "original_pixel_sha256": "ee3a3d6b6462588c2895151139950e1778e29f0e4412824a46d4172fc7c16c3a"
+    },
+    {
+      "index": 534,
+      "identity": "Sonia_Gandhi",
+      "role": "known",
+      "frame": 0,
+      "source": "Sonia_Gandhi_0003.jpg",
+      "original_pixel_sha256": "4348666115714743977548ccb7316731a9328e257f0ec1c03e4332a8ac2f532d"
+    },
+    {
+      "index": 535,
+      "identity": "Sonia_Gandhi",
+      "role": "known",
+      "frame": 1,
+      "source": "Sonia_Gandhi_0004.jpg",
+      "original_pixel_sha256": "35f033a5e7d51512c445baab32554e81a4ec6f850ff688d455baf5e920136f9a"
+    },
+    {
+      "index": 536,
+      "identity": "Spencer_Abraham",
+      "role": "known",
+      "frame": 0,
+      "source": "Spencer_Abraham_0003.jpg",
+      "original_pixel_sha256": "6e58ceee642a5a38e36cd1d2b61a6d7cfa98af93dfa6786dabdf9683a428a3f6"
+    },
+    {
+      "index": 537,
+      "identity": "Spencer_Abraham",
+      "role": "known",
+      "frame": 1,
+      "source": "Spencer_Abraham_0004.jpg",
+      "original_pixel_sha256": "5076ba2efbbcd0c2a6dbc922ade63fd6106a9f8d9071ab5ea21ee76174b39ea1"
+    },
+    {
+      "index": 538,
+      "identity": "Steve_Nash",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Steve_Nash_0003.jpg",
+      "original_pixel_sha256": "0ac785591ee982df2193a95dea0992e58bad5d826fab879d76d5d4ef971772aa"
+    },
+    {
+      "index": 539,
+      "identity": "Steve_Nash",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Steve_Nash_0004.jpg",
+      "original_pixel_sha256": "a042ecbc899aaac3e56e2aa47feb1c3f6e2062c6921067ba00efc08cc131718d"
+    },
+    {
+      "index": 540,
+      "identity": "Susan_Sarandon",
+      "role": "known",
+      "frame": 0,
+      "source": "Susan_Sarandon_0003.jpg",
+      "original_pixel_sha256": "139fcab1b292655e0673bb39c46e4903cf78b0e994327750607e4ed82d6324f9"
+    },
+    {
+      "index": 541,
+      "identity": "Susan_Sarandon",
+      "role": "known",
+      "frame": 1,
+      "source": "Susan_Sarandon_0004.jpg",
+      "original_pixel_sha256": "1c68d1034bdb96b3da97314d87969e23698779bd4059698981af99c6757c45b9"
+    },
+    {
+      "index": 542,
+      "identity": "Thabo_Mbeki",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Thabo_Mbeki_0003.jpg",
+      "original_pixel_sha256": "c78556be02942157126969539a1198a3a372789cc246cb469b619474f1f435b9"
+    },
+    {
+      "index": 543,
+      "identity": "Thabo_Mbeki",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Thabo_Mbeki_0004.jpg",
+      "original_pixel_sha256": "e383bffcebc3e28c41090d12a69c22a07d44d7ea9e0710faa8eb60b366f322c4"
+    },
+    {
+      "index": 544,
+      "identity": "Thomas_Fargo",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Thomas_Fargo_0003.jpg",
+      "original_pixel_sha256": "2b6b0aee38067837bb521f6d1dc902c89334327053e202735b7d7c0b9b34daab"
+    },
+    {
+      "index": 545,
+      "identity": "Thomas_Fargo",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Thomas_Fargo_0004.jpg",
+      "original_pixel_sha256": "02a02936bc4abb0aaeb13c4878c6ecebfd73c916e7d48e951d7e42988eb0dfdf"
+    },
+    {
+      "index": 546,
+      "identity": "Tim_Duncan",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tim_Duncan_0003.jpg",
+      "original_pixel_sha256": "f34815ffd246bb804b7fff4adb330b40f35fe1c726e41cc4eba7627d5b240c4f"
+    },
+    {
+      "index": 547,
+      "identity": "Tim_Duncan",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tim_Duncan_0004.jpg",
+      "original_pixel_sha256": "ca42528f1ee5884ac6cb921be16dbfc86888ce1e02a50340477fac3e3b403bb5"
+    },
+    {
+      "index": 548,
+      "identity": "Tim_Henman",
+      "role": "known",
+      "frame": 0,
+      "source": "Tim_Henman_0003.jpg",
+      "original_pixel_sha256": "87f4261148787206ff94be5ed9823609f06a7cb3b2bf50c82a541992a2f2b25f"
+    },
+    {
+      "index": 549,
+      "identity": "Tim_Henman",
+      "role": "known",
+      "frame": 1,
+      "source": "Tim_Henman_0004.jpg",
+      "original_pixel_sha256": "8770afa8c56c3c162b1ed7df3a17af9699707f14dc736d35646db4cf605f692d"
+    },
+    {
+      "index": 550,
+      "identity": "Tim_Robbins",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tim_Robbins_0003.jpg",
+      "original_pixel_sha256": "681ea719668d418df9860b5dc62198c8e001c9473ba732ba540d8f7768391c73"
+    },
+    {
+      "index": 551,
+      "identity": "Tim_Robbins",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tim_Robbins_0004.jpg",
+      "original_pixel_sha256": "623e62efa0acc0b729d4ec8a7697666b085b8b84d347deb725829fba23358c2f"
+    },
+    {
+      "index": 552,
+      "identity": "Todd_Haynes",
+      "role": "known",
+      "frame": 0,
+      "source": "Todd_Haynes_0003.jpg",
+      "original_pixel_sha256": "e71fc8f7208a9e412ed13682f2bca0b1464bdfebe86f3e3e6578fa5f12ca0b6e"
+    },
+    {
+      "index": 553,
+      "identity": "Todd_Haynes",
+      "role": "known",
+      "frame": 1,
+      "source": "Todd_Haynes_0004.jpg",
+      "original_pixel_sha256": "0f0af5eaa2ca6d6ef3bf3462ef020505ba7a0aadae31c3f96f15be83d09359f9"
+    },
+    {
+      "index": 554,
+      "identity": "Tom_Craddick",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tom_Craddick_0003.jpg",
+      "original_pixel_sha256": "5189c49719b720677b9f583d25667ec77086b8726c9672b650008291c0e7d53c"
+    },
+    {
+      "index": 555,
+      "identity": "Tom_Craddick",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tom_Craddick_0004.jpg",
+      "original_pixel_sha256": "62d186eb6a33663fde3da73200933204c277bc54538a2c6c868fbd25c5c45825"
+    },
+    {
+      "index": 556,
+      "identity": "Tom_Cruise",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tom_Cruise_0003.jpg",
+      "original_pixel_sha256": "c724e65a6bbd7f6ce315fbac6d13ef57ecf70c02feb60115757d1022286f4742"
+    },
+    {
+      "index": 557,
+      "identity": "Tom_Cruise",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tom_Cruise_0004.jpg",
+      "original_pixel_sha256": "c25c0a0face655457b408000a6a0511d9cbd400ef0c171dac971c429c234e766"
+    },
+    {
+      "index": 558,
+      "identity": "Tom_Daschle",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tom_Daschle_0003.jpg",
+      "original_pixel_sha256": "5c78eb3e1abb64a74c039f62fd7e1058d25bb15851e890a992b354729464f402"
+    },
+    {
+      "index": 559,
+      "identity": "Tom_Daschle",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tom_Daschle_0004.jpg",
+      "original_pixel_sha256": "9463dd3c3718a58159dd4db616da4d030aaac7d6ceb4ff0e509378a62ae599d2"
+    },
+    {
+      "index": 560,
+      "identity": "Tony_Blair",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tony_Blair_0003.jpg",
+      "original_pixel_sha256": "ce8ac1aac634a0e524c3fdd86013edff4e02be7180e77fe7f516bd1e3ad1970d"
+    },
+    {
+      "index": 561,
+      "identity": "Tony_Blair",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tony_Blair_0004.jpg",
+      "original_pixel_sha256": "790559a9ee984965b831c4875de9320a5d6dd017382e93167dc02c02d041d5bc"
+    },
+    {
+      "index": 562,
+      "identity": "Tony_Shalhoub",
+      "role": "known",
+      "frame": 0,
+      "source": "Tony_Shalhoub_0003.jpg",
+      "original_pixel_sha256": "4cfdc05c0b299ee922eae2d560b4e65b19fad5c8654a58d70ada5645a1964d98"
+    },
+    {
+      "index": 563,
+      "identity": "Tony_Shalhoub",
+      "role": "known",
+      "frame": 1,
+      "source": "Tony_Shalhoub_0004.jpg",
+      "original_pixel_sha256": "a48174be82bdf12815424abb98a4537d5f0321a3bd4b8a340326dba2b07f6045"
+    },
+    {
+      "index": 564,
+      "identity": "Tony_Stewart",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Tony_Stewart_0003.jpg",
+      "original_pixel_sha256": "96a44633a74395ea140d753a1065716c236cd14b6ffe0ebabbadb2a05cb61512"
+    },
+    {
+      "index": 565,
+      "identity": "Tony_Stewart",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Tony_Stewart_0004.jpg",
+      "original_pixel_sha256": "eb7999fab3e1904a9cab6215b60e33606487bf4db5bb8b27aa03561969a98422"
+    },
+    {
+      "index": 566,
+      "identity": "Trent_Lott",
+      "role": "known",
+      "frame": 0,
+      "source": "Trent_Lott_0003.jpg",
+      "original_pixel_sha256": "f3baa6cf00d363880950653a81e378d843ce4cf0b19a4a90b6352d83fafb9b1e"
+    },
+    {
+      "index": 567,
+      "identity": "Trent_Lott",
+      "role": "known",
+      "frame": 1,
+      "source": "Trent_Lott_0004.jpg",
+      "original_pixel_sha256": "53956367f09baef4f06d10d44869249a490e5742fd045c1bbaecfb5db0be0b2e"
+    },
+    {
+      "index": 568,
+      "identity": "Tung_Chee-hwa",
+      "role": "known",
+      "frame": 0,
+      "source": "Tung_Chee-hwa_0003.jpg",
+      "original_pixel_sha256": "d690ba9d251590a9fc7991cbdc2942a66f7261bfb73249e25ae72d10a200a184"
+    },
+    {
+      "index": 569,
+      "identity": "Tung_Chee-hwa",
+      "role": "known",
+      "frame": 1,
+      "source": "Tung_Chee-hwa_0004.jpg",
+      "original_pixel_sha256": "7f06d2d97ba999de9953e788f37d7c8679303958b5976e75075fa3033b2b1adc"
+    },
+    {
+      "index": 570,
+      "identity": "Valentino_Rossi",
+      "role": "known",
+      "frame": 0,
+      "source": "Valentino_Rossi_0003.jpg",
+      "original_pixel_sha256": "559d34247dbcab95203352c3076337ec0bf9429afa5da1e7c9f05f24dc9af8e5"
+    },
+    {
+      "index": 571,
+      "identity": "Valentino_Rossi",
+      "role": "known",
+      "frame": 1,
+      "source": "Valentino_Rossi_0004.jpg",
+      "original_pixel_sha256": "e74eacc57854b69412a6acad786c13bdb591c0b9326dedd02c2f33df660366f0"
+    },
+    {
+      "index": 572,
+      "identity": "Valery_Giscard_dEstaing",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Valery_Giscard_dEstaing_0003.jpg",
+      "original_pixel_sha256": "7f44632d919fe2df379c42e1e2637d5a4a36c3fcfe5d8712160c04b8ecfc7421"
+    },
+    {
+      "index": 573,
+      "identity": "Valery_Giscard_dEstaing",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Valery_Giscard_dEstaing_0004.jpg",
+      "original_pixel_sha256": "7aadb32f6b283968ff2e28f8a74fc768d21ab35bca087491bce4c3126aee0118"
+    },
+    {
+      "index": 574,
+      "identity": "Venus_Williams",
+      "role": "known",
+      "frame": 0,
+      "source": "Venus_Williams_0003.jpg",
+      "original_pixel_sha256": "b22461e7453bf3f032dce5ace724de8b0a00587a884a2bfa73ca7cff101b67a7"
+    },
+    {
+      "index": 575,
+      "identity": "Venus_Williams",
+      "role": "known",
+      "frame": 1,
+      "source": "Venus_Williams_0004.jpg",
+      "original_pixel_sha256": "bf7dd3b3e6a3fdcde091e20c7283061144e492518aa69085a341005eefeca2c9"
+    },
+    {
+      "index": 576,
+      "identity": "Vicente_Fox",
+      "role": "known",
+      "frame": 0,
+      "source": "Vicente_Fox_0003.jpg",
+      "original_pixel_sha256": "eda3ded709876d6f3a9e51a26d8c13701ca6b41d3357e3b57684fcf581a33ae6"
+    },
+    {
+      "index": 577,
+      "identity": "Vicente_Fox",
+      "role": "known",
+      "frame": 1,
+      "source": "Vicente_Fox_0004.jpg",
+      "original_pixel_sha256": "3b40acb8b1e554e437e205fb1b30c64e75d3d5af4d4d22c18556efa693d2f5a2"
+    },
+    {
+      "index": 578,
+      "identity": "Victoria_Clarke",
+      "role": "known",
+      "frame": 0,
+      "source": "Victoria_Clarke_0003.jpg",
+      "original_pixel_sha256": "b104886fd8b58349e847b79c3b388d8213d2ac60d061fc945ed78a875bca6ce0"
+    },
+    {
+      "index": 579,
+      "identity": "Victoria_Clarke",
+      "role": "known",
+      "frame": 1,
+      "source": "Victoria_Clarke_0004.jpg",
+      "original_pixel_sha256": "88dd07311c04a615c37ea05f0be597b85e6039a1a1522fe058f29ad014c3ac3d"
+    },
+    {
+      "index": 580,
+      "identity": "Vitali_Klitschko",
+      "role": "known",
+      "frame": 0,
+      "source": "Vitali_Klitschko_0003.jpg",
+      "original_pixel_sha256": "37fefa780c7f3104516f095b12eaf19cc41e4c7cc356d75e279cb6d9bcc8fcc9"
+    },
+    {
+      "index": 581,
+      "identity": "Vitali_Klitschko",
+      "role": "known",
+      "frame": 1,
+      "source": "Vitali_Klitschko_0004.jpg",
+      "original_pixel_sha256": "95c9336d89f4d1d5feac53437251202d8ec78c1a2927d6581095da57ffff689e"
+    },
+    {
+      "index": 582,
+      "identity": "Wayne_Ferreira",
+      "role": "known",
+      "frame": 0,
+      "source": "Wayne_Ferreira_0003.jpg",
+      "original_pixel_sha256": "81b9b5716bd9c62e914bb227076eb44789e079e692bb8f4132bc5b32ea825712"
+    },
+    {
+      "index": 583,
+      "identity": "Wayne_Ferreira",
+      "role": "known",
+      "frame": 1,
+      "source": "Wayne_Ferreira_0004.jpg",
+      "original_pixel_sha256": "dff8b40236258fb3d0c7487c900d668bab570c66f23ee6b21c0908c0d88bb503"
+    },
+    {
+      "index": 584,
+      "identity": "Wayne_Gretzky",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Wayne_Gretzky_0003.jpg",
+      "original_pixel_sha256": "04319ee2e98a4b394b19a7d331f06ffc0c790223a6b37921dfccd61f90d55795"
+    },
+    {
+      "index": 585,
+      "identity": "Wayne_Gretzky",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Wayne_Gretzky_0004.jpg",
+      "original_pixel_sha256": "7bc9a7a877c4d01742c2fc15c7318196880c75d49bdcf10174b70a7d78086739"
+    },
+    {
+      "index": 586,
+      "identity": "William_Ford_Jr",
+      "role": "unknown",
+      "frame": 0,
+      "source": "William_Ford_Jr_0003.jpg",
+      "original_pixel_sha256": "163dc8756b1673023f8b35bfb53de92d4957385e0ea0f88f7bf2fbda40c113f5"
+    },
+    {
+      "index": 587,
+      "identity": "William_Ford_Jr",
+      "role": "unknown",
+      "frame": 1,
+      "source": "William_Ford_Jr_0004.jpg",
+      "original_pixel_sha256": "15f7a7c642e76efa93c4913303ab6e75d25958a5fc702a9bf20f04761bcf53b7"
+    },
+    {
+      "index": 588,
+      "identity": "Winona_Ryder",
+      "role": "known",
+      "frame": 0,
+      "source": "Winona_Ryder_0003.jpg",
+      "original_pixel_sha256": "97b1de0f598658c3b01896b9ade54291d00963e88284ed1cbfed0cb89229bc5c"
+    },
+    {
+      "index": 589,
+      "identity": "Winona_Ryder",
+      "role": "known",
+      "frame": 1,
+      "source": "Winona_Ryder_0004.jpg",
+      "original_pixel_sha256": "605b52751dc21c2aef1e7093ed48fb7b13325c12771ce235872b80e7c8033769"
+    },
+    {
+      "index": 590,
+      "identity": "Woody_Allen",
+      "role": "known",
+      "frame": 0,
+      "source": "Woody_Allen_0003.jpg",
+      "original_pixel_sha256": "b2ef72d5021427658fa06f7a5537778062ee0ada2bd768005dbf28bfd09dd6a0"
+    },
+    {
+      "index": 591,
+      "identity": "Woody_Allen",
+      "role": "known",
+      "frame": 1,
+      "source": "Woody_Allen_0004.jpg",
+      "original_pixel_sha256": "b1c8befe74e14fe3b7012e249bc970cd6d3d6af086c9c704ed02d86057e8bc4f"
+    },
+    {
+      "index": 592,
+      "identity": "Xavier_Malisse",
+      "role": "known",
+      "frame": 0,
+      "source": "Xavier_Malisse_0003.jpg",
+      "original_pixel_sha256": "a22cab9cf30b883aa68663bd104833f4ddd5645df90e64cca55fe6930dc33947"
+    },
+    {
+      "index": 593,
+      "identity": "Xavier_Malisse",
+      "role": "known",
+      "frame": 1,
+      "source": "Xavier_Malisse_0004.jpg",
+      "original_pixel_sha256": "c5e93b26c5eed84bfe050c6288fbb33bd2c06c6461c6345613f5dc4a30b4755e"
+    },
+    {
+      "index": 594,
+      "identity": "Yashwant_Sinha",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Yashwant_Sinha_0003.jpg",
+      "original_pixel_sha256": "9a11dd0955c00e0e896b7c9d6a438e0a09dec738020420e7538668c30a84700a"
+    },
+    {
+      "index": 595,
+      "identity": "Yashwant_Sinha",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Yashwant_Sinha_0004.jpg",
+      "original_pixel_sha256": "5d83d8e47f1e939e08016b8e6925eb4a765bc956e70fe6ad7ba5275893ef4027"
+    },
+    {
+      "index": 596,
+      "identity": "Yasser_Arafat",
+      "role": "known",
+      "frame": 0,
+      "source": "Yasser_Arafat_0003.jpg",
+      "original_pixel_sha256": "2e1ce230746bba86cb97ff998120d4348fb114f48a384b97df5d1db6660218b7"
+    },
+    {
+      "index": 597,
+      "identity": "Yasser_Arafat",
+      "role": "known",
+      "frame": 1,
+      "source": "Yasser_Arafat_0004.jpg",
+      "original_pixel_sha256": "ac9d3dc0238b6136b621b54ffc54b93dbba361811079b281e184f9b0133ddc7f"
+    },
+    {
+      "index": 598,
+      "identity": "Yevgeny_Kafelnikov",
+      "role": "known",
+      "frame": 0,
+      "source": "Yevgeny_Kafelnikov_0003.jpg",
+      "original_pixel_sha256": "15a86035db4479145bb623a559fd58324805c1dc4a28dc08cd4022a2dd1b7a92"
+    },
+    {
+      "index": 599,
+      "identity": "Yevgeny_Kafelnikov",
+      "role": "known",
+      "frame": 1,
+      "source": "Yevgeny_Kafelnikov_0004.jpg",
+      "original_pixel_sha256": "b3e36820037a884fcc320920a1f33a4acb9785735950f66cf251e00662bdeece"
+    },
+    {
+      "index": 600,
+      "identity": "Yoko_Ono",
+      "role": "known",
+      "frame": 0,
+      "source": "Yoko_Ono_0003.jpg",
+      "original_pixel_sha256": "8b1d11ba9057085911e13b829461483f04f6a62d28b0f04598c91922305a7f74"
+    },
+    {
+      "index": 601,
+      "identity": "Yoko_Ono",
+      "role": "known",
+      "frame": 1,
+      "source": "Yoko_Ono_0004.jpg",
+      "original_pixel_sha256": "34c7e242a4a7980a8044666a723202522b0b3a0ab9587ce05225be4887314278"
+    },
+    {
+      "index": 602,
+      "identity": "Yu_Shyi-kun",
+      "role": "known",
+      "frame": 0,
+      "source": "Yu_Shyi-kun_0003.jpg",
+      "original_pixel_sha256": "eddb130765d3e1071cbd69528dfed539a7871d2908aaad18cc8eaeed41cdd53c"
+    },
+    {
+      "index": 603,
+      "identity": "Yu_Shyi-kun",
+      "role": "known",
+      "frame": 1,
+      "source": "Yu_Shyi-kun_0004.jpg",
+      "original_pixel_sha256": "699704c7d64b06c9ed9c05431790cc3e513b26b01cd79d447205c099d8a48ff3"
+    },
+    {
+      "index": 604,
+      "identity": "Zhang_Ziyi",
+      "role": "known",
+      "frame": 0,
+      "source": "Zhang_Ziyi_0003.jpg",
+      "original_pixel_sha256": "583298274700cef2d21067c8faea1560ae57e5a73c05eb3d735f94879c1b21ac"
+    },
+    {
+      "index": 605,
+      "identity": "Zhang_Ziyi",
+      "role": "known",
+      "frame": 1,
+      "source": "Zhang_Ziyi_0004.jpg",
+      "original_pixel_sha256": "caf796a7db7d45106dd16d3eafcf52fa47fc0fffcbc21f3e5aded1a9050f01fd"
+    },
+    {
+      "index": 606,
+      "identity": "Zinedine_Zidane",
+      "role": "known",
+      "frame": 0,
+      "source": "Zinedine_Zidane_0003.jpg",
+      "original_pixel_sha256": "6e631eda51e288e44d6e92ee83f8a7b6a35ad85dcfecaab81a5c391cd5648ca3"
+    },
+    {
+      "index": 607,
+      "identity": "Zinedine_Zidane",
+      "role": "known",
+      "frame": 1,
+      "source": "Zinedine_Zidane_0004.jpg",
+      "original_pixel_sha256": "776a882823971fb5ee5a7ea6e1e13b20443be61e4a4a62c7c8fa54c20c97de84"
+    },
+    {
+      "index": 608,
+      "identity": "Zoran_Djindjic",
+      "role": "unknown",
+      "frame": 0,
+      "source": "Zoran_Djindjic_0003.jpg",
+      "original_pixel_sha256": "bdaf3493fd00caaf7310eb75c18838454adfc5caee12c1845611c974fe0c10e4"
+    },
+    {
+      "index": 609,
+      "identity": "Zoran_Djindjic",
+      "role": "unknown",
+      "frame": 1,
+      "source": "Zoran_Djindjic_0004.jpg",
+      "original_pixel_sha256": "cf8e25ca74971c1e68b3ba51e657107c2eba1e2136aa8c88e23969aecc47dbce"
+    }
+  ],
+  "conditions": [
+    {
+      "id": "png",
+      "group": "lossless",
+      "codec": "png",
+      "quality": null,
+      "params": {
+        "codec": "png",
+        "png_compression": 3
+      },
+      "n": 610,
+      "file": "payloads/png.bin",
+      "file_bytes": 49973758,
+      "file_sha256": "d03edd748607be97854778c124a4a632a9d9b908624407868eea8e45268adfa8",
+      "total_payload_bytes": 49973758,
+      "payload_bytes_min": 48428,
+      "payload_bytes_max": 112955
+    },
+    {
+      "id": "jpeg_q95",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 95,
+      "params": {
+        "codec": "jpeg",
+        "quality": 95
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q95.bin",
+      "file_bytes": 11505439,
+      "file_sha256": "14b7171bc0e1a04bb7d534c8da7964372bcf441399a5813815bcc333e4f81b84",
+      "total_payload_bytes": 11505439,
+      "payload_bytes_min": 10381,
+      "payload_bytes_max": 29019
+    },
+    {
+      "id": "jpeg_q85",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 85,
+      "params": {
+        "codec": "jpeg",
+        "quality": 85
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q85.bin",
+      "file_bytes": 7733807,
+      "file_sha256": "2421cd28d126d9aaf4c09fed2e3bada1557af40cd1e81e7d7cdeacf041900fc7",
+      "total_payload_bytes": 7733807,
+      "payload_bytes_min": 7073,
+      "payload_bytes_max": 19227
+    },
+    {
+      "id": "jpeg_q70",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 70,
+      "params": {
+        "codec": "jpeg",
+        "quality": 70
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q70.bin",
+      "file_bytes": 5039366,
+      "file_sha256": "31ffb30fcd9b45c04e82b3962e89f9c83ae287666f6da59ad9f76e852f08322c",
+      "total_payload_bytes": 5039366,
+      "payload_bytes_min": 4660,
+      "payload_bytes_max": 12474
+    },
+    {
+      "id": "jpeg_q50",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 50,
+      "params": {
+        "codec": "jpeg",
+        "quality": 50
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q50.bin",
+      "file_bytes": 3872865,
+      "file_sha256": "68c49084e3553bac8341fc7ad089aa80ef3a50fae2a84daf8f26743690122717",
+      "total_payload_bytes": 3872865,
+      "payload_bytes_min": 3679,
+      "payload_bytes_max": 9597
+    },
+    {
+      "id": "jpeg_q35",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 35,
+      "params": {
+        "codec": "jpeg",
+        "quality": 35
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q35.bin",
+      "file_bytes": 3244129,
+      "file_sha256": "a0800cb968d5919f7e56a8ed24438aec1ab3a62e1c9a678eebc3ab8d9ddae607",
+      "total_payload_bytes": 3244129,
+      "payload_bytes_min": 3151,
+      "payload_bytes_max": 8049
+    },
+    {
+      "id": "jpeg_q20",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 20,
+      "params": {
+        "codec": "jpeg",
+        "quality": 20
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q20.bin",
+      "file_bytes": 2464357,
+      "file_sha256": "6ba81b20313f8be113831ffe219af49bba4eefb1047318a15b4d736f80bdb7d7",
+      "total_payload_bytes": 2464357,
+      "payload_bytes_min": 2581,
+      "payload_bytes_max": 6011
+    },
+    {
+      "id": "jpeg_q10",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 10,
+      "params": {
+        "codec": "jpeg",
+        "quality": 10
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q10.bin",
+      "file_bytes": 1817104,
+      "file_sha256": "4aa969bf5403dfa068d0ac5f847238e1ebb9612a6a84b62b343c3be22fb9366a",
+      "total_payload_bytes": 1817104,
+      "payload_bytes_min": 2131,
+      "payload_bytes_max": 4220
+    },
+    {
+      "id": "jpeg_q05",
+      "group": "jpeg",
+      "codec": "jpeg",
+      "quality": 5,
+      "params": {
+        "codec": "jpeg",
+        "quality": 5
+      },
+      "n": 610,
+      "file": "payloads/jpeg_q05.bin",
+      "file_bytes": 1415550,
+      "file_sha256": "06ab1eb2fd1725ca74ea7ca9f928c3636dba631630be0badca2593f368c80640",
+      "total_payload_bytes": 1415550,
+      "payload_bytes_min": 1883,
+      "payload_bytes_max": 3020
+    }
+  ],
+  "payload_rows": 5490,
+  "payloads_csv_sha256": "82101bc37a44c9ee34a730f0fb6e5d7c88a23ec3e6cd44c0976ea9b072504371",
+  "asset_sha256": {
+    "detector": {
+      "path": "assets/models/face_detection_yunet_2023mar.onnx",
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+    },
+    "embedder": {
+      "path": "assets/models/mobilefacenet.onnx",
+      "sha256": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f"
+    }
+  },
+  "code_sha256": {
+    "src/face_demo/compression_relay.py": "bc913951b5a9325f2423b0adc0a3fe5fd69db0289c874b29c553d83e408c3b71",
+    "src/face_demo/hardware_port.py": "bc0cbe8f0dfae97bae30ca2b2a191ddf90d754e8ca7005a5c0bd17f73ef163c0",
+    "scripts/compression_relay_data.py": "f24028dc5100b6d5f4b45ad145517d0279ab67ef7b6a87d595a69a01710e03c7",
+    "scripts/hardware_a2_ble_simulation.py": "8543398e84c093679df8e1dd82ca40f0268788f524fe2d26de55e5fc5584dbc3",
+    "src/face_demo/detector.py": "095ff3e1168a664cef6faabf8bb9c9079bd08b03f6b3e2b661b678e1874d3527",
+    "src/face_demo/aligner.py": "b57d89c61a34113ad8d1d6215110f95d3b6b03d33e2e81854ed1a88624aa5c4d",
+    "src/face_demo/embedder.py": "7d1c6b11f3942bc94f5b64210afca352fb20c1564cc5d09713e1b61664f6231d",
+    "src/face_demo/config.py": "6ff77a900176a10b60358de532ee57f11f01bdb8a075a640cd5d65aa60ec253a"
+  },
+  "encoder": {
+    "opencv": "5.0.0",
+    "opencv_file": "D:\\code_in_vscode\\vision_code\\.venv\\Lib\\site-packages\\cv2\\__init__.py",
+    "numpy": "2.5.2",
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "jpeg_qualities": [
+      95,
+      85,
+      70,
+      50,
+      35,
+      20,
+      10,
+      5
+    ],
+    "png_compression": 3,
+    "limit": null
+  },
+  "relay": {
+    "implementation": "face_demo.hardware_port.HttpRelayPeer",
+    "path": "/relay",
+    "loopback_address": "127.0.0.1:35799",
+    "requests": 5490,
+    "all_ok": true,
+    "note": "loopback only; not a phone, radio or production service"
+  },
+  "ble_model": {
+    "implementation": "scripts/hardware_a2_ble_simulation.py",
+    "functions": [
+      "frame_chunks",
+      "simulate_transaction"
+    ],
+    "mode": "2M_DLE251",
+    "ci_ms": 15.0,
+    "cap": 6,
+    "loss_prob": 0.0,
+    "n_frames": 1,
+    "deterministic": true,
+    "note": "A2 unencrypted conditional link model; no RF measurement, no loss/retry"
+  }
+}

@@ -1,0 +1,32 @@
+test_frame_rejects_oversize_payload (test_emergency_tools.MtlsFrameTests.test_frame_rejects_oversize_payload) ... ok
+test_length_prefixed_frames_preserve_payload (test_emergency_tools.MtlsFrameTests.test_length_prefixed_frames_preserve_payload) ... ok
+test_threshold_respects_calibration_far_and_maximises_correct (test_emergency_tools.QuantizationHelperTests.test_threshold_respects_calibration_far_and_maximises_correct) ... ok
+test_folds_cover_every_identity_once_and_balance_roles (test_expanded_eval.ExpandedDesignTests.test_folds_cover_every_identity_once_and_balance_roles) ... ok
+test_gate_matches_bruteforce_grid (test_expanded_eval.ExpandedDesignTests.test_gate_matches_bruteforce_grid) ... ok
+test_gate_respects_calibration_budget (test_expanded_eval.ExpandedDesignTests.test_gate_respects_calibration_budget) ... ok
+test_roles_are_balanced_and_order_invariant (test_expanded_eval.ExpandedDesignTests.test_roles_are_balanced_and_order_invariant) ... ok
+test_reliable_demo_path (test_glassid.EngineIntegrationTests.test_reliable_demo_path) ... ok
+test_legacy_rows_are_consolidated_not_replayed (test_glassid.RegistryTests.test_legacy_rows_are_consolidated_not_replayed) ... ok
+test_running_prototype_equals_normalised_mean (test_glassid.RegistryTests.test_running_prototype_equals_normalised_mean) ... ok
+test_calibration_artifact_is_from_frozen_protocol (test_glassid.ResolverTests.test_calibration_artifact_is_from_frozen_protocol) ... ok
+test_confident_frame_is_immediate (test_glassid.ResolverTests.test_confident_frame_is_immediate) ... ok
+test_narrow_margin_defers_then_fuses (test_glassid.ResolverTests.test_narrow_margin_defers_then_fuses) ... ok
+test_unknown_stays_abstained_after_budget (test_glassid.ResolverTests.test_unknown_stays_abstained_after_budget) ... ok
+test_cohort_normalization_preserves_ranking_and_outputs_affine_scores (test_protocol_extension.ProtocolExtensionTests.test_cohort_normalization_preserves_ranking_and_outputs_affine_scores) ... ok
+test_crc_rejects_a_loss_that_increases_with_threshold (test_protocol_extension.ProtocolExtensionTests.test_crc_rejects_a_loss_that_increases_with_threshold) ... ok
+test_crc_uses_the_bounded_loss_n_plus_one_formula (test_protocol_extension.ProtocolExtensionTests.test_crc_uses_the_bounded_loss_n_plus_one_formula) ... ok
+test_empirical_threshold_counts_correct_known_accepts_and_resolves_ties_up (test_protocol_extension.ProtocolExtensionTests.test_empirical_threshold_counts_correct_known_accepts_and_resolves_ties_up) ... ok
+test_first_run_and_cached_quality_rows_agree_on_validity (test_protocol_extension.ProtocolExtensionTests.test_first_run_and_cached_quality_rows_agree_on_validity) ... ok
+test_fusion_skips_zero_weight_observations_and_abstains_when_none_valid (test_protocol_extension.ProtocolExtensionTests.test_fusion_skips_zero_weight_observations_and_abstains_when_none_valid) ... ok
+test_pose_proxy_is_zero_for_symmetric_landmarks (test_protocol_extension.ProtocolExtensionTests.test_pose_proxy_is_zero_for_symmetric_landmarks) ... ok
+test_quality_weight_penalizes_bad_pose_and_ignores_fallback (test_protocol_extension.ProtocolExtensionTests.test_quality_weight_penalizes_bad_pose_and_ignores_fallback) ... ok
+test_empty_registry_returns_empty_snapshot (test_registry_cache.RegistryCacheTests.test_empty_registry_returns_empty_snapshot) ... ok
+test_enroll_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_enroll_invalidates_snapshot) ... ok
+test_external_commit_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_external_commit_invalidates_snapshot) ... ok
+test_remove_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_remove_invalidates_snapshot) ... ok
+test_second_read_reuses_readonly_snapshot (test_registry_cache.RegistryCacheTests.test_second_read_reuses_readonly_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 4.268s
+
+OK

@@ -1,0 +1,194 @@
+{
+  "status": "passed",
+  "checks_passed": 20,
+  "checks_total": 20,
+  "generated": "2026-12-18T20:27:16+08:00",
+  "checks": [
+    {
+      "name": "status finished and prereg hash matches file",
+      "passed": true
+    },
+    {
+      "name": "all result JSON numbers finite",
+      "passed": true
+    },
+    {
+      "name": "counts: 192 primary, 12 extra sensitivity, 204 summary rows",
+      "passed": true
+    },
+    {
+      "name": "raw rows equal 48 deterministic primary + 144*256 stochastic + 12 deterministic sensitivity",
+      "passed": true
+    },
+    {
+      "name": "typical slice has 16 rows (2 payload x 2 frames x 4 losses x 1 CI x 1 cap)",
+      "passed": true
+    },
+    {
+      "name": "known airtimes: 2M 1048/44 us, 1M 2088/80 us",
+      "passed": true
+    },
+    {
+      "name": "known base packet counts 205 / 617 / 2500 / 7527",
+      "passed": true
+    },
+    {
+      "name": "result JSON known packet counts match",
+      "passed": true
+    },
+    {
+      "name": "source register reused Cai archive exists and hash matches",
+      "passed": true
+    },
+    {
+      "name": "scenario ids unique in summary and raw ids all in summary",
+      "passed": true
+    },
+    {
+      "name": "all 204 summary rows recomputed from raw rows and identities hold",
+      "passed": true
+    },
+    {
+      "name": "all 36924 raw runs: active<=wallclock, attempts=base+retransmissions, positive finite resources",
+      "passed": true
+    },
+    {
+      "name": "48 zero-loss scenarios equal an independent deterministic schedule",
+      "passed": true
+    },
+    {
+      "name": "counts classified: 60 zero-loss (48 primary+12 sensitivity), 144 stochastic",
+      "passed": true
+    },
+    {
+      "name": "all four cap=1 zero-loss CI families are nondecreasing with CI",
+      "passed": true
+    },
+    {
+      "name": "two frames double baseline packets and never reduce zero-loss active time",
+      "passed": true
+    },
+    {
+      "name": "every summary row completes within 600 s",
+      "passed": true
+    },
+    {
+      "name": "energy at 20 mW is exactly twice energy at 10 mW",
+      "passed": true
+    },
+    {
+      "name": "hand anchor 50k 1-frame 15ms cap6 p0: 511.356 ms, active 286.82 ms, 35 events",
+      "passed": true
+    },
+    {
+      "name": "hand anchor 150528 1-frame 15ms cap6 p0: 1536.924 ms, active 863.316 ms, 103 events",
+      "passed": true
+    }
+  ],
+  "preregistered_prediction_deviations": [
+    {
+      "prereg_claim": "all zero-loss CI families nondecreasing in CI",
+      "outcome": "not_met",
+      "explanation": "With cap=unlimited, a longer CI packs more packets per event and amortizes polling/IFS overhead, so duration can decrease with CI. All cap=1 and cap=6 families remain monotone. The preregistered blanket direction was too strong; outputs unchanged and this is reported.",
+      "cases": [
+        {
+          "payload_bytes": "50000",
+          "n_frames": "1",
+          "cap": "unlimited",
+          "ci_ms_duration_ms": [
+            [
+              7.5,
+              306.924
+            ],
+            [
+              15.0,
+              306.924
+            ],
+            [
+              30.0,
+              292.236
+            ],
+            [
+              60.0,
+              291.468
+            ]
+          ]
+        },
+        {
+          "payload_bytes": "50000",
+          "n_frames": "2",
+          "cap": "unlimited",
+          "ci_ms_duration_ms": [
+            [
+              7.5,
+              614.424
+            ],
+            [
+              15.0,
+              613.884
+            ],
+            [
+              30.0,
+              585.276
+            ],
+            [
+              60.0,
+              583.116
+            ]
+          ]
+        },
+        {
+          "payload_bytes": "150528",
+          "n_frames": "1",
+          "cap": "unlimited",
+          "ci_ms_duration_ms": [
+            [
+              7.5,
+              925.248
+            ],
+            [
+              15.0,
+              924.708
+            ],
+            [
+              30.0,
+              881.1
+            ],
+            [
+              60.0,
+              880.332
+            ]
+          ]
+        },
+        {
+          "payload_bytes": "150528",
+          "n_frames": "2",
+          "cap": "unlimited",
+          "ci_ms_duration_ms": [
+            [
+              7.5,
+              1850.532
+            ],
+            [
+              15.0,
+              1850.532
+            ],
+            [
+              30.0,
+              1762.236
+            ],
+            [
+              60.0,
+              1760.844
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "prereg_claim": "V1/V4 implied every p>0 replicate must have at least one retry",
+      "outcome": "audit_statement_corrected",
+      "explanation": "With finite replicates at p=0.001 some trajectories legitimately have zero losses and attempts==base. Raw data are valid; the audit only requires attempts>=base for p>0 and attempts==base for deterministic p=0."
+    }
+  ]
+}

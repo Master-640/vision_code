@@ -1,0 +1,1227 @@
+{
+  "passed": 244,
+  "total": 244,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "prereg hash matches results",
+      "passed": true,
+      "detail": "27b29b42c8e6af855fd7728cdd0c76a05c05f3fb48f92469b174f413b39c75f7"
+    },
+    {
+      "name": "prereg hash matches frozen",
+      "passed": true,
+      "detail": "27b29b42c8e6af855fd7728cdd0c76a05c05f3fb48f92469b174f413b39c75f7"
+    },
+    {
+      "name": "split hash matches frozen",
+      "passed": true,
+      "detail": "ed9257c2d41bafa0573c740967fd70b79310ddaeff1e27866c3d80f4ada6033a"
+    },
+    {
+      "name": "frozen parameter hash matches results",
+      "passed": true,
+      "detail": "0399b30d02f63cdc7aa11ca5402eaa4702939666d7292e4c39e58e26e789bbc9"
+    },
+    {
+      "name": "role sets are disjoint",
+      "passed": true,
+      "detail": "{'cal_known': 16, 'cal_unknown': 16, 'test_known': 30, 'test_unknown': 29}"
+    },
+    {
+      "name": "role counts match frozen design",
+      "passed": true,
+      "detail": "{'cal_known': 16, 'cal_unknown': 16, 'test_known': 30, 'test_unknown': 29}"
+    },
+    {
+      "name": "enrollment enumeration 1001",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1001",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1002",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1002",
+      "passed": true,
+      "detail": "0 vs 81"
+    },
+    {
+      "name": "enrollment enumeration 1003",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1003",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1004",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1004",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1005",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1005",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1006",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1006",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1007",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1007",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1008",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1008",
+      "passed": true,
+      "detail": "0 vs 76"
+    },
+    {
+      "name": "enrollment enumeration 1009",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1009",
+      "passed": true,
+      "detail": "3 vs 73"
+    },
+    {
+      "name": "enrollment enumeration 1010",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1010",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1011",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1011",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1012",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1012",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1013",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1013",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1014",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1014",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1015",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1015",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1016",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1016",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1017",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1017",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1018",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1018",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1019",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1019",
+      "passed": true,
+      "detail": "3 vs 73"
+    },
+    {
+      "name": "enrollment enumeration 1020",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1020",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1021",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1021",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1022",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1022",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1023",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1023",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1024",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1024",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1025",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1025",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1026",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1026",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1027",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1027",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1028",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1028",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1029",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1029",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1030",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1030",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1031",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1031",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1032",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1032",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1033",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1033",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1034",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1034",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1035",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1035",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1036",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1036",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1037",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1037",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1038",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1038",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1039",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1039",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1040",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1040",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1041",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1041",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1042",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1042",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1043",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1043",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1044",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1044",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1045",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1045",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1046",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1046",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1047",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1047",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1048",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1048",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1049",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1049",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1050",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1050",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1051",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1051",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1052",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1052",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1053",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1053",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1054",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1054",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1055",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1055",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1056",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1056",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1057",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1057",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1058",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1058",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1059",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1059",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1060",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1060",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1061",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1061",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1062",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1062",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1063",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1063",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1064",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1064",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1065",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1065",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1066",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1066",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1067",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1067",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1068",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1068",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1069",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1069",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1070",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1070",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1071",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1071",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1072",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1072",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1073",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1073",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1074",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1074",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1075",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1075",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1076",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1076",
+      "passed": true,
+      "detail": "0 vs 81"
+    },
+    {
+      "name": "enrollment enumeration 1077",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1077",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1078",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1078",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1079",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1079",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1080",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1080",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1081",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1081",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1082",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1082",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1083",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1083",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1084",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1084",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1085",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1085",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1086",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1086",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1087",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1087",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1088",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1088",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1089",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "enrollment/probe disjoint 1089",
+      "passed": true,
+      "detail": "0 vs 82"
+    },
+    {
+      "name": "enrollment enumeration 1090",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1090",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "enrollment enumeration 1091",
+      "passed": true,
+      "detail": "3"
+    },
+    {
+      "name": "enrollment/probe disjoint 1091",
+      "passed": true,
+      "detail": "3 vs 79"
+    },
+    {
+      "name": "all 7442 clips assigned exactly once",
+      "passed": true,
+      "detail": "7442"
+    },
+    {
+      "name": "observations rows",
+      "passed": true,
+      "detail": "7442"
+    },
+    {
+      "name": "extraction and observations agree",
+      "passed": true,
+      "detail": "{'dataset': 'CREMA-D', 'dataset_commit': '1658cd342dff90010aa843eaeebd53610a08b1dc', 'split_manifest_sha256': 'ed9257c2d41bafa0573c740967fd70b79310ddaeff1e27866c3d80f4ada6033a', 'skipped': [{'clip_id': '1076_MTI_SAD_XX', 'modality': 'face', 'error': 'no face detected in middle frame'}], 'n_clips': 7442, 'n_face_valid': 7441, 'n_voice_valid': 7442, 'n_both_valid': 7441, 'face_model_sha256': '9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f', 'voice_model_sha256': 'ce2c5db3fb2c438f1d58de35577c951bc27ea0d41ef74968de4a480a1a59e39b', 'prereg_sha256': '27b29b42c8e6af855fd7728cdd0c76a05c05f3fb48f92469b174f413b39c75f7', 'extraction_seconds': 826.7477233409882, 'finished_at': '2026-12-18T12:48:33+08:00'}"
+    },
+    {
+      "name": "voice extraction counts agree",
+      "passed": true,
+      "detail": "7442"
+    },
+    {
+      "name": "both extraction counts agree",
+      "passed": true,
+      "detail": "7441"
+    },
+    {
+      "name": "all methods evaluate the same both-valid test set",
+      "passed": true,
+      "detail": "{'face_only': (2358, 2370), 'voice_only': (2358, 2370), 'equal': (2358, 2370), 'fixed_weight': (2358, 2370), 'dynamic': (2358, 2370)}"
+    },
+    {
+      "name": "test denominators agree with counts",
+      "passed": true,
+      "detail": "{'known_total': 2358, 'unknown_total': 2371, 'both_valid_known': 2358, 'both_valid_unknown': 2370, 'face_invalid_total': 1, 'voice_invalid_total': 0}"
+    },
+    {
+      "name": "face_only calibration FAR inside its CRC-bound definition",
+      "passed": true,
+      "detail": "far=0.009153 bound=0.009908536585365854 expected=0.009908536585"
+    },
+    {
+      "name": "voice_only calibration FAR inside its CRC-bound definition",
+      "passed": true,
+      "detail": "far=0.009153 bound=0.009908536585365854 expected=0.009908536585"
+    },
+    {
+      "name": "equal calibration FAR inside its CRC-bound definition",
+      "passed": true,
+      "detail": "far=0.009153 bound=0.009908536585365854 expected=0.009908536585"
+    },
+    {
+      "name": "fixed_weight calibration FAR inside its CRC-bound definition",
+      "passed": true,
+      "detail": "far=0.009153 bound=0.009908536585365854 expected=0.009908536585"
+    },
+    {
+      "name": "dynamic calibration FAR inside its CRC-bound definition",
+      "passed": true,
+      "detail": "far=0.009153 bound=0.009908536585365854 expected=0.009908536585"
+    },
+    {
+      "name": "face_only summary recomputes",
+      "passed": true,
+      "detail": "top1=1.000000 tar=1.000000 far=0.091561"
+    },
+    {
+      "name": "face_only frozen threshold matches",
+      "passed": true,
+      "detail": "3.254680633544922 vs 3.254680633544922"
+    },
+    {
+      "name": "face_only accepts match score >= frozen threshold",
+      "passed": true,
+      "detail": "tau=3.254680633544922"
+    },
+    {
+      "name": "face_only correct acceptance equals top1 and accept",
+      "passed": true,
+      "detail": "face_only"
+    },
+    {
+      "name": "face_only test rows count",
+      "passed": true,
+      "detail": "4728"
+    },
+    {
+      "name": "voice_only summary recomputes",
+      "passed": true,
+      "detail": "top1=0.888041 tar=0.546650 far=0.025316"
+    },
+    {
+      "name": "voice_only frozen threshold matches",
+      "passed": true,
+      "detail": "3.5072174072265625 vs 3.5072174072265625"
+    },
+    {
+      "name": "voice_only accepts match score >= frozen threshold",
+      "passed": true,
+      "detail": "tau=3.5072174072265625"
+    },
+    {
+      "name": "voice_only correct acceptance equals top1 and accept",
+      "passed": true,
+      "detail": "voice_only"
+    },
+    {
+      "name": "voice_only test rows count",
+      "passed": true,
+      "detail": "4728"
+    },
+    {
+      "name": "equal summary recomputes",
+      "passed": true,
+      "detail": "top1=1.000000 tar=1.000000 far=0.057384"
+    },
+    {
+      "name": "equal frozen threshold matches",
+      "passed": true,
+      "detail": "2.5497360229492188 vs 2.5497360229492188"
+    },
+    {
+      "name": "equal accepts match score >= frozen threshold",
+      "passed": true,
+      "detail": "tau=2.5497360229492188"
+    },
+    {
+      "name": "equal correct acceptance equals top1 and accept",
+      "passed": true,
+      "detail": "equal"
+    },
+    {
+      "name": "equal test rows count",
+      "passed": true,
+      "detail": "4728"
+    },
+    {
+      "name": "fixed_weight summary recomputes",
+      "passed": true,
+      "detail": "top1=1.000000 tar=1.000000 far=0.057384"
+    },
+    {
+      "name": "fixed_weight frozen threshold matches",
+      "passed": true,
+      "detail": "2.5497360229492188 vs 2.5497360229492188"
+    },
+    {
+      "name": "fixed_weight accepts match score >= frozen threshold",
+      "passed": true,
+      "detail": "tau=2.5497360229492188"
+    },
+    {
+      "name": "fixed_weight correct acceptance equals top1 and accept",
+      "passed": true,
+      "detail": "fixed_weight"
+    },
+    {
+      "name": "fixed_weight test rows count",
+      "passed": true,
+      "detail": "4728"
+    },
+    {
+      "name": "dynamic summary recomputes",
+      "passed": true,
+      "detail": "top1=1.000000 tar=1.000000 far=0.053586"
+    },
+    {
+      "name": "dynamic frozen threshold matches",
+      "passed": true,
+      "detail": "4.856284554648878 vs 4.856284554648878"
+    },
+    {
+      "name": "dynamic accepts match score >= frozen threshold",
+      "passed": true,
+      "detail": "tau=4.856284554648878"
+    },
+    {
+      "name": "dynamic correct acceptance equals top1 and accept",
+      "passed": true,
+      "detail": "dynamic"
+    },
+    {
+      "name": "dynamic test rows count",
+      "passed": true,
+      "detail": "4728"
+    },
+    {
+      "name": "dynamic verdict uses frozen C1/C2/C3",
+      "passed": true,
+      "detail": "{'C1_top1_guardrail': True, 'C2_tar_superiority': False, 'C3_weights_vary': True, 'label': 'NOT_SUPPORTED'}"
+    },
+    {
+      "name": "weight rows are all both-valid test queries",
+      "passed": true,
+      "detail": "4728"
+    },
+    {
+      "name": "normalized weights finite and sum to one",
+      "passed": true,
+      "detail": "n=4728"
+    },
+    {
+      "name": "weight mean spread reported",
+      "passed": true,
+      "detail": "{'min': 0.50797528194238, 'q10': 0.5150631987639821, 'median': 0.5261111649524237, 'q90': 0.5519259157970052, 'max': 0.6795704734236567, 'std': 0.016190306835118594}"
+    },
+    {
+      "name": "verdict C3 agrees with measured weight spread",
+      "passed": true,
+      "detail": "{'C1_top1_guardrail': True, 'C2_tar_superiority': False, 'C3_weights_vary': True, 'label': 'NOT_SUPPORTED'}"
+    },
+    {
+      "name": "face quality AUC recomputes",
+      "passed": true,
+      "detail": "None vs None"
+    },
+    {
+      "name": "voice quality AUC recomputes",
+      "passed": true,
+      "detail": "0.6687812943185436 vs 0.6687812943185436"
+    },
+    {
+      "name": "face_only DET monotone",
+      "passed": true,
+      "detail": "n=4727"
+    },
+    {
+      "name": "voice_only DET monotone",
+      "passed": true,
+      "detail": "n=4727"
+    },
+    {
+      "name": "equal DET monotone",
+      "passed": true,
+      "detail": "n=4728"
+    },
+    {
+      "name": "fixed_weight DET monotone",
+      "passed": true,
+      "detail": "n=4728"
+    },
+    {
+      "name": "dynamic DET monotone",
+      "passed": true,
+      "detail": "n=4728"
+    },
+    {
+      "name": "comparison CIs saved",
+      "passed": true,
+      "detail": "['dynamic_vs_face_only', 'dynamic_vs_voice_only', 'dynamic_vs_equal', 'dynamic_vs_fixed_weight']"
+    },
+    {
+      "name": "old result unchanged outputs\\identity_decision_extension_20261218\\results.json",
+      "passed": true,
+      "detail": "a6fb493527607edac4548615194382c9cc6e3941167583779447956de5e28a01"
+    },
+    {
+      "name": "old result unchanged outputs\\identity_decision_extension_20261218\\summary.json",
+      "passed": true,
+      "detail": "e1b101e768ba37f002994127dbe80570d7c6b1da46d2a80fe60f650a4f756076"
+    },
+    {
+      "name": "old result unchanged outputs\\identity_decision_extension_20261218\\audit.json",
+      "passed": true,
+      "detail": "eec5de6cb3e3261b4a366d8ca7dbe8da8e9385e58c54c1856172df6330913a85"
+    },
+    {
+      "name": "old result unchanged outputs\\reliability\\results.json",
+      "passed": true,
+      "detail": "84fdf99c0c69a520e167bcc608ba7fcff5069c2fb902289acfd97f805c28040c"
+    },
+    {
+      "name": "old result unchanged outputs\\expanded_lfw\\results.json",
+      "passed": true,
+      "detail": "fa873296f5f6bd61f8db4b355d22d2a8b524c26728f9ea44183955063d2cddc7"
+    },
+    {
+      "name": "old result unchanged outputs\\far_exploration_20261218_aligned\\results.json",
+      "passed": true,
+      "detail": "de4f8ec230cb3f83f4ef4bdded037832a2a4a1b57a22e67ee703071132440b95"
+    }
+  ]
+}

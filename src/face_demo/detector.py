@@ -13,7 +13,7 @@ class FaceDetector:
     def __init__(self, score_threshold: float = 0.7, nms_threshold: float = 0.3,
                  top_k: int = 5000):
         if not DET_MODEL.exists():
-            raise FileNotFoundError(f"检测模型缺失: {DET_MODEL}\n请先运行 scripts/download_assets.py")
+            raise FileNotFoundError(f"检测模型缺失: {DET_MODEL}\n请先运行 src/scripts/download_assets.py")
         self._det = cv2.FaceDetectorYN_create(
             str(DET_MODEL), "", (320, 320),
             score_threshold, nms_threshold, top_k,

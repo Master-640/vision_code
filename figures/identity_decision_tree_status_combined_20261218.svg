@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3600 2070" width="3600" height="2070" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">
+  <rect width="3600" height="2070" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#102A43"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#4338CA"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#B45309"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#BE123C"/>
+    </marker>
+    <marker id="arrow-c6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#5EEAD4"/>
+    </marker>
+    <marker id="arrow-c7" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#A5B4FC"/>
+    </marker>
+    <marker id="arrow-c8" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#FCD34D"/>
+    </marker>
+    <marker id="arrow-c9" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#FDA4AF"/>
+    </marker>
+  </defs>
+  <rect x="1280.0" y="850.0" width="420.0" height="254.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" rx="8"/>
+  <path d="M 1416.1,579.0 L 1126.0,224.0" stroke="#0F766E" stroke-width="3" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,156.6 L 580.9,110.0" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,172.2 L 700.0,162.1" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,187.8 L 700.0,197.9" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,203.4 L 580.9,250.0" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 1350.0,596.1 L 1197.9,534.0" stroke="#4338CA" stroke-width="3" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,466.6 L 580.9,420.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,482.2 L 700.0,472.1" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,497.8 L 700.0,507.9" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,513.4 L 580.9,560.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 1350.0,693.9 L 1197.9,756.0" stroke="#B45309" stroke-width="3" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,776.6 L 580.9,730.0" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,792.2 L 700.0,782.1" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,807.8 L 700.0,817.9" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,823.4 L 580.9,870.0" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 1416.1,711.0 L 1126.0,1066.0" stroke="#BE123C" stroke-width="3" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1086.6 L 580.9,1040.0" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1102.2 L 700.0,1092.1" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1117.8 L 700.0,1127.9" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1133.4 L 580.9,1180.0" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 2133.9,579.0 L 2424.0,224.0" stroke="#1D4ED8" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,156.6 L 2969.1,110.0" stroke="#1D4ED8" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,172.2 L 2850.0,162.1" stroke="#1D4ED8" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,187.8 L 2850.0,197.9" stroke="#1D4ED8" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,203.4 L 2969.1,250.0" stroke="#1D4ED8" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2200.0,596.1 L 2352.1,534.0" stroke="#0E7490" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,466.6 L 2969.1,420.0" stroke="#0E7490" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,482.2 L 2850.0,472.1" stroke="#0E7490" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,497.8 L 2850.0,507.9" stroke="#0E7490" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,513.4 L 2969.1,560.0" stroke="#0E7490" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2200.0,693.9 L 2352.1,756.0" stroke="#C2410C" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,776.6 L 2969.1,730.0" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,792.2 L 2850.0,782.1" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,807.8 L 2850.0,817.9" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,823.4 L 2969.1,870.0" stroke="#C2410C" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2133.9,711.0 L 2424.0,1066.0" stroke="#6D28D9" stroke-width="3" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,1086.6 L 2969.1,1040.0" stroke="#6D28D9" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,1102.2 L 2850.0,1092.1" stroke="#6D28D9" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,1117.8 L 2850.0,1127.9" stroke="#6D28D9" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 2630.0,1133.4 L 2969.1,1180.0" stroke="#6D28D9" stroke-width="2.4" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="1350.0" y="579.0" width="240.0" height="132.0" fill="#102A43" stroke="#0B1F33" stroke-width="2" rx="8"/>
+  <text x="1470.0" y="639.4" font-size="31" fill="#FFFFFF" text-anchor="middle" font-weight="bold">软件</text>
+  <text x="1470.0" y="672.4" font-size="31" fill="#FFFFFF" text-anchor="middle" font-weight="bold">与算法</text>
+  <rect x="920.0" y="136.0" width="340.0" height="88.0" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="175.2" font-size="25" fill="#134E4A" text-anchor="middle" font-weight="bold">身份识别与决策</text>
+  <text x="1090.0" y="202.2" font-size="22" fill="#888888" text-anchor="middle">感知 → 比对 → 融合</text>
+  <rect x="40.0" y="52.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="88.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜人脸检测</text>
+  <rect x="40.0" y="118.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="154.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜特征提取</text>
+  <rect x="40.0" y="184.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="220.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜相似度比对</text>
+  <rect x="40.0" y="250.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="286.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜多模态动态加权融合（仅双模态探索）</text>
+  <rect x="920.0" y="446.0" width="340.0" height="88.0" fill="#E0E7FF" stroke="#4338CA" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="485.2" font-size="25" fill="#312E81" text-anchor="middle" font-weight="bold">数据存储与记忆</text>
+  <text x="1090.0" y="512.2" font-size="22" fill="#888888" text-anchor="middle">主库、多模态与缓存</text>
+  <rect x="40.0" y="362.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="398.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜PostgreSQL 多模态主库</text>
+  <rect x="40.0" y="428.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="464.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜512 维人脸特征</text>
+  <rect x="40.0" y="494.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="530.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜虹膜纹理 / 声纹特征（声纹已探索）</text>
+  <rect x="40.0" y="560.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="596.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜低频优先动态缓存（策略原型）</text>
+  <rect x="920.0" y="756.0" width="340.0" height="88.0" fill="#FEF3C7" stroke="#B45309" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="795.2" font-size="25" fill="#78350F" text-anchor="middle" font-weight="bold">端侧应用与通信</text>
+  <text x="1090.0" y="822.2" font-size="22" fill="#888888" text-anchor="middle">端侧、云端与通信安全</text>
+  <rect x="40.0" y="672.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="708.0" font-size="20" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜Android / Linux 端侧程序（Linux WSL2 已验）</text>
+  <rect x="40.0" y="738.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="774.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜Python / C++ 数据中间件</text>
+  <rect x="40.0" y="804.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="840.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜TCP 双向认证通信</text>
+  <rect x="40.0" y="870.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="906.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜数据库查询 / 修改接口</text>
+  <rect x="920.0" y="1066.0" width="340.0" height="88.0" fill="#FFE4E6" stroke="#BE123C" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="1105.2" font-size="25" fill="#881337" text-anchor="middle" font-weight="bold">质量验证与集成</text>
+  <text x="1090.0" y="1132.2" font-size="22" fill="#888888" text-anchor="middle">移植、测试与场景集成</text>
+  <rect x="40.0" y="982.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1018.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜识别算法量化与裁剪（INT8＋通道裁剪）</text>
+  <rect x="40.0" y="1048.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1084.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜检测→提取→比对接口</text>
+  <rect x="40.0" y="1114.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1150.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜准确率 / 实时性 / 稳定性测试</text>
+  <rect x="40.0" y="1180.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1216.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜智能家居 / 安防集成</text>
+  <rect x="1300.0" y="870.0" width="380.0" height="46.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="1490.0" y="900.0" font-size="20" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成（10 项·软件）</text>
+  <rect x="1300.0" y="926.0" width="380.0" height="46.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="1490.0" y="956.0" font-size="20" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成（5 项·软件）</text>
+  <rect x="1300.0" y="982.0" width="380.0" height="46.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="1490.0" y="1012.0" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成（17 项｜软件 1+硬件 16）</text>
+  <rect x="60.0" y="1272.0" width="1560.0" height="2.0" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="2" rx="0"/>
+  <rect x="1300.0" y="1038.0" width="380.0" height="46.0" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" rx="8"/>
+  <text x="1490.0" y="1068.0" font-size="20" fill="#1D4ED8" text-anchor="middle" font-weight="bold">蓝框＝仅条件仿真边界（硬件 4 项）</text>
+  <rect x="1960.0" y="579.0" width="240.0" height="132.0" fill="#102A43" stroke="#0B1F33" stroke-width="2" rx="8"/>
+  <text x="2080.0" y="639.4" font-size="31" fill="#FFFFFF" text-anchor="middle" font-weight="bold">硬件</text>
+  <text x="2080.0" y="672.4" font-size="31" fill="#FFFFFF" text-anchor="middle" font-weight="bold">与系统</text>
+  <rect x="2290.0" y="136.0" width="340.0" height="88.0" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+  <text x="2460.0" y="175.2" font-size="25" fill="#1E3A8A" text-anchor="middle" font-weight="bold">眼镜载体与主控</text>
+  <text x="2460.0" y="202.2" font-size="22" fill="#888888" text-anchor="middle">平台与开发环境</text>
+  <rect x="2850.0" y="52.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="88.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜可二次开发智能眼镜</text>
+  <rect x="2850.0" y="118.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="154.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜高通骁龙 AR1 Gen1 主控（示例）</text>
+  <rect x="2850.0" y="184.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="220.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜Android / Linux 嵌入式平台</text>
+  <rect x="2850.0" y="250.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="286.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜芯片选型与开发环境搭建</text>
+  <rect x="2290.0" y="446.0" width="340.0" height="88.0" fill="#CFFAFE" stroke="#0E7490" stroke-width="2" rx="8"/>
+  <text x="2460.0" y="485.2" font-size="25" fill="#155E75" text-anchor="middle" font-weight="bold">摄像采集与成像</text>
+  <text x="2460.0" y="512.2" font-size="22" fill="#888888" text-anchor="middle">光线、曝光与距离</text>
+  <rect x="2850.0" y="362.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="398.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜眼镜加装高灵敏度摄像头</text>
+  <rect x="2850.0" y="428.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="464.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜弱光 / 逆光成像</text>
+  <rect x="2850.0" y="494.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="530.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜曝光控制与运动模糊抑制</text>
+  <rect x="2850.0" y="560.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="596.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜有效识别距离设计</text>
+  <rect x="2290.0" y="756.0" width="340.0" height="88.0" fill="#FFEDD5" stroke="#C2410C" stroke-width="2" rx="8"/>
+  <text x="2460.0" y="795.2" font-size="25" fill="#7C2D12" text-anchor="middle" font-weight="bold">低功耗与续航</text>
+  <text x="2460.0" y="822.2" font-size="22" fill="#888888" text-anchor="middle">供电、节能与唤醒</text>
+  <rect x="2850.0" y="672.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#2563EB" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="708.4" font-size="21" fill="#1E3A8A" text-anchor="middle" font-weight="bold">○ 未完成｜低功耗电路与算法〔仅条件仿真〕</text>
+  <rect x="2850.0" y="738.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#2563EB" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="774.4" font-size="21" fill="#1E3A8A" text-anchor="middle" font-weight="bold">○ 未完成｜纽扣电池供电方案〔仅条件仿真〕</text>
+  <rect x="2850.0" y="804.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#2563EB" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="840.4" font-size="21" fill="#1E3A8A" text-anchor="middle" font-weight="bold">○ 未完成｜摄像头按需唤醒〔仅条件仿真〕</text>
+  <rect x="2850.0" y="870.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#2563EB" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="906.4" font-size="21" fill="#1E3A8A" text-anchor="middle" font-weight="bold">○ 未完成｜稳定运行 10 min〔仅条件仿真〕</text>
+  <rect x="2290.0" y="1066.0" width="340.0" height="88.0" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2" rx="8"/>
+  <text x="2460.0" y="1105.2" font-size="25" fill="#4C1D95" text-anchor="middle" font-weight="bold">结构、交互与配套</text>
+  <text x="2460.0" y="1132.2" font-size="22" fill="#888888" text-anchor="middle">佩戴、扩展与配套设备</text>
+  <rect x="2850.0" y="982.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="1018.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜模块化扩展：蓝牙 / Wi-Fi 6</text>
+  <rect x="2850.0" y="1048.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="1084.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜重量 / 材质 / 贴合舒适</text>
+  <rect x="2850.0" y="1114.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="1150.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜具有通信功能的手机</text>
+  <rect x="2850.0" y="1180.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="3180.0" y="1216.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜云服务器租用</text>
+  <rect x="1980.0" y="1272.0" width="1560.0" height="2.0" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="2" rx="0"/>
+  <rect x="60.0" y="1493.0" width="3480.0" height="2.0" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="2" rx="0"/>
+  <rect x="60.0" y="1661.0" width="850.0" height="288.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" rx="8"/>
+  <rect x="60.0" y="1600.0" width="850.0" height="58.0" fill="#102A43" stroke="#102A43" stroke-width="2" rx="8"/>
+  <text x="485.0" y="1637.4" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">① 口径与状态｜仅条件仿真，不是硬件实测</text>
+  <rect x="940.0" y="1661.0" width="850.0" height="288.0" fill="#F0FDFA" stroke="#99F6E4" stroke-width="2" rx="8"/>
+  <rect x="940.0" y="1600.0" width="850.0" height="58.0" fill="#0F766E" stroke="#0F766E" stroke-width="2" rx="8"/>
+  <text x="1365.0" y="1637.4" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">② BLE 事务级时延—能耗｜A2-1</text>
+  <rect x="1820.0" y="1661.0" width="850.0" height="288.0" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2" rx="8"/>
+  <rect x="1820.0" y="1600.0" width="850.0" height="58.0" fill="#B45309" stroke="#B45309" stroke-width="2" rx="8"/>
+  <text x="2245.0" y="1637.4" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">③ CR2032 直接供电｜A2-2 曲线数字化</text>
+  <rect x="2700.0" y="1661.0" width="850.0" height="288.0" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2" rx="8"/>
+  <rect x="2700.0" y="1600.0" width="850.0" height="58.0" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="2" rx="8"/>
+  <text x="3125.0" y="1637.4" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">④ 脉冲缓冲与 10 min 按需中继会话｜条件边界</text>
+  <text x="1800.0" y="66.0" font-size="38" fill="#0F172A" text-anchor="middle">原申报软硬件任务树｜当前状况（截至 2026-12-18）</text>
+  <text x="1800.0" y="106.0" font-size="20" fill="#64748B" text-anchor="middle">依据 2025 年申请书任务｜软件按代码与测试证据（Windows PC／Linux WSL2 原型），硬件按实物证据；蓝框＝仅条件仿真边界，不计完成</text>
+  <text x="60.0" y="41.0" font-size="20" fill="#0F172A" text-anchor="start">软件 16 项｜已完成 10 · 部分完成 5 · 未完成 1</text>
+  <text x="3540.0" y="41.0" font-size="20" fill="#1E3A8A" text-anchor="end">硬件 16 项｜已完成 0 · 部分完成 0 · 未完成 16（4项仅条件仿真）</text>
+  <text x="1490.0" y="837.0" font-size="20" fill="#0F172A" text-anchor="middle">状态图例</text>
+  <text x="60.0" y="1302.0" font-size="16.4" fill="#334155" text-anchor="start">软件判定口径（截至 2026-12-18；仅软件原型，非眼镜整机）：已完成＝有可运行代码与验证证据；部分完成＝只实现局部或替代能力；未完成＝要求的能力尚未实现。</text>
+  <text x="60.0" y="1330.0" font-size="16.4" fill="#92400E" text-anchor="start">部分完成说明：① PostgreSQL 多模态主库实为 SQLite 单原型库；② Python/C++ 中间件仅有 Python 数据层；③ 虹膜纹理未做（声纹仅探索）。</text>
+  <text x="60.0" y="1357.0" font-size="16.4" fill="#92400E" text-anchor="start">④ 多模态动态加权融合仅完成人脸+声纹的 CREMA-D 探索，主判据 NOT_SUPPORTED；⑤ Android 未做，Linux 仅 WSL2 本地原型（仍非真机）。</text>
+  <text x="60.0" y="1384.0" font-size="16.4" fill="#334155" text-anchor="start">缓存口径：低频优先动态缓存已实现为策略原型与合成回放；它不替代整库只读快照缓存，也未验证端到端时延或真实用户满意度。</text>
+  <text x="60.0" y="1412.0" font-size="15.4" fill="#334155" text-anchor="start">Linux 边界：WSL2 Ubuntu 24.04 x86_64 CPU 回环原型；64/64 为冻结暂存包测试，13/13 为三张查询图的跨系统一致性；未做 Android、ARM/NPU 或眼镜真机。</text>
+  <text x="60.0" y="1440.0" font-size="16.4" fill="#334155" text-anchor="start">软件侧更新：Android / Linux 端侧程序由未完成改为部分完成（Linux WSL2 已验；Android/真机未做），计数10/4/2→10/5/1；条件仿真仍只属硬件边界。</text>
+  <text x="60.0" y="1468.0" font-size="15.4" fill="#64748B" text-anchor="start">软件证据：docs/linux_wsl_edge_report_20261218.md；docs/pruning_report_20261218.md；docs/low_frequency_cache_report_20261218.md；docs/multimodal_dynamic_fusion_report_20261218.md。</text>
+  <text x="1980.0" y="1302.0" font-size="16.4" fill="#334155" text-anchor="start">硬件判定口径（截至 2026-12-18）：只按实物、驱动与实测证据；条件仿真不计入已完成或部分完成。</text>
+  <text x="1980.0" y="1330.0" font-size="16.4" fill="#334155" text-anchor="start">硬件 16 项均为“○ 未完成”：无智能眼镜实物、驱动或端侧/整机实测；软件侧 10/5/1 不含硬件任务。</text>
+  <text x="1980.0" y="1357.0" font-size="16.4" fill="#1D4ED8" text-anchor="start">蓝框 4 项仅有 A 轨／A2 条件仿真边界：低功耗电路与算法、纽扣电池供电方案、摄像头按需唤醒、稳定运行 10 min。</text>
+  <text x="1980.0" y="1384.0" font-size="16.4" fill="#1D4ED8" text-anchor="start">口径更新（用户确认）：以“稳定运行 10 min（600 s）”为本轮目标与验收尺度，不再使用 1000 h／24 h；不写成硬件已达标。</text>
+  <text x="1980.0" y="1412.0" font-size="16.4" fill="#64748B" text-anchor="start">证据边界：182 mW 是 12 MP@30 fps 持续满载压力，不是按需占空比；1 W 只是 AR1-class 压力参考，无 AR1 实测功耗。</text>
+  <text x="1980.0" y="1440.0" font-size="16.4" fill="#334155" text-anchor="start">独立核验：硬件 A2 审计 BLE 20/20、CR2032 21/21；Windows 68/68、WSL Linux 64/64；Linux 对照 13/13；旧 A 轨文件未改。</text>
+  <text x="1980.0" y="1468.0" font-size="15.4" fill="#64748B" text-anchor="start">硬件证据：docs/hardware_a2_simulation_report_20261218.md；docs/hardware_power_simulation_report_20261218.md（含预注册、偏差记录与 SHA）。</text>
+  <text x="92.0" y="1712.0" font-size="20" fill="#1E293B" text-anchor="start">目标口径：稳定运行 10 min（600 s）；不再使用 1000 h／24 h。</text>
+  <text x="92.0" y="1748.0" font-size="20" fill="#1E293B" text-anchor="start">软件侧（Windows PC＋WSL2 Linux 原型）：已完成 10 · 部分完成 5 · 未完成 1。</text>
+  <text x="92.0" y="1784.0" font-size="20" fill="#1E293B" text-anchor="start">硬件侧（实物）：0 完成 · 0 部分 · 16 未完成；无眼镜实物、</text>
+  <text x="92.0" y="1820.0" font-size="20" fill="#1E293B" text-anchor="start">驱动或整机实测，蓝框 4 项只标出条件仿真边界。</text>
+  <text x="92.0" y="1856.0" font-size="20" fill="#1E293B" text-anchor="start">PC 软件实际记录 22.7 min／41,407 帧不能替代硬件实测。</text>
+  <text x="972.0" y="1712.0" font-size="20" fill="#1E293B" text-anchor="start">乐观条件：2M+DLE251、CI 15 ms、cap 6、无丢包、20 mW。</text>
+  <text x="972.0" y="1748.0" font-size="20" fill="#1E293B" text-anchor="start">150,528 B×2 帧：墙钟 3.0805 s，A 轨理想串行 1.7203 s，×1.79；</text>
+  <text x="972.0" y="1784.0" font-size="20" fill="#1E293B" text-anchor="start">射频忙时 1.7266 s，耗 34.53 mJ（理想 34.41 mJ，+0.37%）。</text>
+  <text x="972.0" y="1820.0" font-size="20" fill="#1E293B" text-anchor="start">关 DLE：2M 151.54 mJ（4.40×）、1M 207.54 mJ（6.03×）。</text>
+  <text x="972.0" y="1856.0" font-size="20" fill="#1E293B" text-anchor="start">cap1：18.50 s；独立丢包 1%：均值 3.112 s／P95 3.126 s。</text>
+  <text x="972.0" y="1892.0" font-size="20" fill="#1E293B" text-anchor="start">204 场景单次事务均&lt;600 s（最慢确定性 73.98 s）；不等于连续稳定。</text>
+  <text x="1852.0" y="1712.0" font-size="20" fill="#1E293B" text-anchor="start">手册典型曲线：新鲜 OCV 3.1705 V、IR 10.396 Ω、Pmax 225.2 mW；</text>
+  <text x="1852.0" y="1748.0" font-size="20" fill="#1E293B" text-anchor="start">A 轨 3.0 V／10 Ω（Pmax 200 mW）是更保守的另一输入。</text>
+  <text x="1852.0" y="1784.0" font-size="20" fill="#1E293B" text-anchor="start">连续 600 s（±1 px 误差带）：10／20／46 mW 三档走满；</text>
+  <text x="1852.0" y="1820.0" font-size="20" fill="#1E293B" text-anchor="start">182 mW 在 175.2 s 先破 2.0 V（165.3–187.2 s），走不满 10 min；</text>
+  <text x="1852.0" y="1856.0" font-size="20" fill="#1E293B" text-anchor="start">1 W 压力起始无实数解（曲线外推，仅门槛示意）。182 mW 是</text>
+  <text x="1852.0" y="1892.0" font-size="20" fill="#1E293B" text-anchor="start">12 MP@30 fps 持续满载压力，不是按需采集实际占空比。</text>
+  <text x="2732.0" y="1712.0" font-size="20" fill="#1E293B" text-anchor="start">理想电容、3.3→3.0 V 示意窗、无 ESR／漏电／纹波：</text>
+  <text x="2732.0" y="1748.0" font-size="20" fill="#1E293B" text-anchor="start">46 mW FHD 一帧→1.62 mF；182 mW 12 MP 一帧→6.42 mF。</text>
+  <text x="2732.0" y="1784.0" font-size="20" fill="#1E293B" text-anchor="start">1 W 压力 10／100／1000 ms→10.58／105.82／1058.2 mF。</text>
+  <text x="2732.0" y="1820.0" font-size="20" fill="#1E293B" text-anchor="start">BLE CI 15 ms、cap 6、p=1%，1–60 次/min × η=1/.8/.6 ×</text>
+  <text x="2732.0" y="1856.0" font-size="20" fill="#1E293B" text-anchor="start">mean/P95 共 48/48 条件通过；最重慢供 78.62 mW、耗 4.742 mAh、</text>
+  <text x="2732.0" y="1892.0" font-size="20" fill="#1E293B" text-anchor="start">末压 2.585 V、缓冲 47.17 mJ。假设缓冲初满，未含 AR1／待机／屏幕／音频。</text>
+  <text x="60.0" y="2005.0" font-size="17" fill="#475569" text-anchor="start">条件性证据：公开规范／手册曲线＋显式假设｜独立审计 BLE 20/20、CR2032 21/21｜Windows 68/68、WSL Linux 64/64、Linux 对照 13/13｜旧 A 轨文件未改</text>
+  <text x="60.0" y="2035.0" font-size="15.4" fill="#64748B" text-anchor="start">完整出处、参数、限制与 SHA：docs/hardware_a2_simulation_report_20261218.md；docs/hardware_power_simulation_report_20261218.md。</text>
+</svg>

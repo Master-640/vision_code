@@ -1,0 +1,98 @@
+{
+  "kind": "SMART-HOME SIL software-in-the-loop closed-loop simulation (virtual devices; not real integration)",
+  "prereg_sha256": "9c1eaa59c93a37e9845476b2da5a6cdd15fe59cb00420f0e4098c93db026ab2c",
+  "simulation_parameters": {
+    "virtual_tick_is_not_seconds": true,
+    "command_ttl_ticks": 3,
+    "normal_delivery_ticks": 1,
+    "normal_ack_ticks": 1,
+    "ack_timeout_ticks": 6,
+    "max_ack_retries": 1,
+    "auto_relock_ticks": 5
+  },
+  "recognizer_precondition_passed": true,
+  "recognizer_decisions": [
+    {
+      "image": "obama2.jpg",
+      "observed": [
+        "identified",
+        "Barack Obama",
+        "reliable_first_frame"
+      ],
+      "passed": true
+    },
+    {
+      "image": "obama-240p.jpg",
+      "observed": [
+        "identified",
+        "Barack Obama",
+        "reliable_first_frame"
+      ],
+      "passed": true
+    },
+    {
+      "image": "alex-lacamoire.png",
+      "observed": [
+        "abstain",
+        null,
+        "below_reliability_gate"
+      ],
+      "passed": true
+    }
+  ],
+  "curated": {
+    "total": 8,
+    "passed": 8,
+    "all_passed": true,
+    "checks_total": 54,
+    "checks_passed": 54,
+    "failed": []
+  },
+  "curated_behaviour_totals": {
+    "ack_drops": 1,
+    "commands_emitted": 11,
+    "controller_restarts": 1,
+    "duplicate_deliveries_suppressed": 2,
+    "expired_rejections": 1,
+    "retries": 1,
+    "siren_actuations": 1,
+    "unlock_actuations": 4
+  },
+  "randomized": {
+    "trials": 256,
+    "passed_trials": 256,
+    "violations": 0,
+    "scheduled_events": 6144,
+    "decision_events": 4608,
+    "sensor_events": 1536,
+    "identified_events": 3584,
+    "abstain_events": 1024,
+    "authorized_events": 1792,
+    "denied_identified_events": 1792,
+    "expected_unlock_actuations": 1536,
+    "expected_expired_commands": 256,
+    "expected_alarm_commands": 828,
+    "expected_siren_actuations": 171,
+    "unlock_commands": 1792,
+    "light_commands": 1792,
+    "siren_commands": 828,
+    "unlock_actuations": 1536,
+    "light_actuations": 128,
+    "siren_actuations": 171,
+    "expired_rejections": 384,
+    "retries": 356,
+    "ack_drops": 458,
+    "duplicate_deliveries_suppressed": 679,
+    "stale_rejections": 0,
+    "total": 256,
+    "all_passed": true,
+    "violation_counts": {},
+    "zero_unsafe_unlocks": true
+  },
+  "primary_gate_passed": true,
+  "artifacts": {
+    "recognizer": "recognizer/recognizer.json",
+    "curated": "scenarios.json",
+    "random_trials": "random_trials.json"
+  }
+}

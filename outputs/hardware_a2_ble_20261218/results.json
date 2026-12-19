@@ -1,0 +1,104 @@
+{
+  "status": "finished",
+  "created": "2026-12-18T20:23:36+08:00",
+  "prereg": "docs/prereg_hardware_a2_ble_20261218.md",
+  "prereg_sha256": "608f2d3e5d5bbc5e7f06a6411724305dfd842a5e07924fd76ad9c18eee8bcc06",
+  "scope": "10 min usage window; per-transaction connected BLE abstraction; not hardware measurement",
+  "constants": {
+    "seed": 20261218,
+    "replicates_stochastic": 256,
+    "payload_bytes": [
+      50000,
+      150528
+    ],
+    "frame_counts": [
+      1,
+      2
+    ],
+    "ci_ms": [
+      7.5,
+      15.0,
+      30.0,
+      60.0
+    ],
+    "caps": [
+      "1",
+      "6",
+      "unlimited"
+    ],
+    "loss_probs": [
+      0.0,
+      0.001,
+      0.01,
+      0.05
+    ],
+    "active_mw": [
+      10.0,
+      20.0
+    ],
+    "t_ifs_us": 150.0,
+    "event_guard_us": 150.0,
+    "ideal_bit_rate": 1400000.0,
+    "modes": {
+      "2M_DLE251": {
+        "preamble": 2,
+        "mbps": 2.0,
+        "max_ll": 251
+      },
+      "2M_DLE27": {
+        "preamble": 2,
+        "mbps": 2.0,
+        "max_ll": 27
+      },
+      "1M_DLE251": {
+        "preamble": 1,
+        "mbps": 1.0,
+        "max_ll": 251
+      },
+      "1M_DLE27": {
+        "preamble": 1,
+        "mbps": 1.0,
+        "max_ll": 27
+      }
+    },
+    "att_l2cap_overhead_bytes": 7
+  },
+  "counts": {
+    "primary_scenarios": 192,
+    "mode_sensitivity_scenarios": 12,
+    "summary_rows": 204,
+    "raw_replication_rows": 36924
+  },
+  "headline": {
+    "ideal_tx_ms_for_primary_payload_frames": [
+      285.7142857142857,
+      571.4285714285714,
+      860.1600000000001,
+      1720.3200000000002
+    ],
+    "primary_zero_loss_p95_duration_ms_min": 291.468,
+    "primary_zero_loss_p95_duration_ms_min_case": "ble_p044",
+    "primary_zero_loss_p95_duration_ms_max": 73981.356,
+    "primary_zero_loss_p95_duration_ms_max_case": "ble_p180",
+    "all_primary_and_sensitivity_runs_completed_within_600s": true
+  },
+  "validation": {
+    "schema": "checks are recomputed independently by audit_hardware_a2_ble_results.py",
+    "known_packet_counts_2M_DLE251": {
+      "50000_one_frame": 205,
+      "150528_one_frame": 617
+    },
+    "known_airtimes_us": {
+      "2M_251_data": 1048.0,
+      "2M_empty": 44.0,
+      "1M_251_data": 2088.0,
+      "1M_empty": 80.0
+    }
+  },
+  "files": [
+    "transaction_grid.csv",
+    "per_replication.csv",
+    "typical_15ms_six_packets.csv",
+    "source_register.json"
+  ]
+}

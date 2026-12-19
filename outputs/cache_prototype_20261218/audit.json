@@ -1,0 +1,156 @@
+{
+  "checks_total": 37,
+  "checks_passed": 37,
+  "failed": [],
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "prereg sha256 matches",
+      "pass": true
+    },
+    {
+      "name": "status finished",
+      "pass": true
+    },
+    {
+      "name": "per-query rows complete",
+      "pass": true
+    },
+    {
+      "name": "all galleries present",
+      "pass": true
+    },
+    {
+      "name": "G3 array/names equal",
+      "pass": true
+    },
+    {
+      "name": "G3 exact evidence 610",
+      "pass": true
+    },
+    {
+      "name": "G3 exact decision 610",
+      "pass": true
+    },
+    {
+      "name": "G3 matrix bytes",
+      "pass": true
+    },
+    {
+      "name": "G3 positive paired median difference",
+      "pass": true
+    },
+    {
+      "name": "G3 per-query CSV rows",
+      "pass": true
+    },
+    {
+      "name": "G3 per-query medians equal summary",
+      "pass": true
+    },
+    {
+      "name": "G153 array/names equal",
+      "pass": true
+    },
+    {
+      "name": "G153 exact evidence 610",
+      "pass": true
+    },
+    {
+      "name": "G153 exact decision 610",
+      "pass": true
+    },
+    {
+      "name": "G153 matrix bytes",
+      "pass": true
+    },
+    {
+      "name": "G153 positive paired median difference",
+      "pass": true
+    },
+    {
+      "name": "G153 per-query CSV rows",
+      "pass": true
+    },
+    {
+      "name": "G153 per-query medians equal summary",
+      "pass": true
+    },
+    {
+      "name": "G1680 array/names equal",
+      "pass": true
+    },
+    {
+      "name": "G1680 exact evidence 610",
+      "pass": true
+    },
+    {
+      "name": "G1680 exact decision 610",
+      "pass": true
+    },
+    {
+      "name": "G1680 matrix bytes",
+      "pass": true
+    },
+    {
+      "name": "G1680 positive paired median difference",
+      "pass": true
+    },
+    {
+      "name": "G1680 per-query CSV rows",
+      "pass": true
+    },
+    {
+      "name": "G1680 per-query medians equal summary",
+      "pass": true
+    },
+    {
+      "name": "G5749 array/names equal",
+      "pass": true
+    },
+    {
+      "name": "G5749 exact evidence 610",
+      "pass": true
+    },
+    {
+      "name": "G5749 exact decision 610",
+      "pass": true
+    },
+    {
+      "name": "G5749 matrix bytes",
+      "pass": true
+    },
+    {
+      "name": "G5749 positive paired median difference",
+      "pass": true
+    },
+    {
+      "name": "G5749 per-query CSV rows",
+      "pass": true
+    },
+    {
+      "name": "G5749 per-query medians equal summary",
+      "pass": true
+    },
+    {
+      "name": "G153 legacy top1 0 mismatch",
+      "pass": true
+    },
+    {
+      "name": "G153 legacy max score diff <1e-5",
+      "pass": true
+    },
+    {
+      "name": "G153 primary CI excludes zero",
+      "pass": true
+    },
+    {
+      "name": "end-to-end result reported even if not better",
+      "pass": true
+    },
+    {
+      "name": "prereg file untouched by run order",
+      "pass": true
+    }
+  ]
+}

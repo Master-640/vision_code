@@ -1,0 +1,180 @@
+{
+  "kind": "real GlassID loopback HTTP recognizer feeding the SIL simulation",
+  "runtime": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "machine": "AMD64"
+  },
+  "versions": {
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "onnxruntime": "1.29.0"
+  },
+  "enrollments": [
+    {
+      "image": "obama.jpg",
+      "label": "Barack Obama",
+      "enrolled": true
+    },
+    {
+      "image": "biden.jpg",
+      "label": "Joe Biden",
+      "enrolled": true
+    },
+    {
+      "image": "lin-manuel-miranda.png",
+      "label": "Lin-Manuel Miranda",
+      "enrolled": true
+    }
+  ],
+  "health": {
+    "http_status": 200,
+    "elapsed_ms": 23.0795,
+    "body": {
+      "ok": true,
+      "status": "ok",
+      "service": "GlassID Linux edge simulation",
+      "platform": "win32",
+      "python": "3.12.10",
+      "opencv": "5.0.0",
+      "identities": 3
+    }
+  },
+  "queries": [
+    {
+      "image": "obama2.jpg",
+      "image_sha256": "a7efcc907375274796f39646510704aa86672d59f6d5469d69af3c85590976a6",
+      "content_type": "image/jpeg",
+      "http_status": 200,
+      "roundtrip_ms": 37.9421,
+      "body": {
+        "ok": true,
+        "faces": 1,
+        "decision": {
+          "state": "identified",
+          "identity": "Barack Obama",
+          "similarity": 0.5871460437774658,
+          "margin": 0.49383699893951416,
+          "frames_used": 1,
+          "reason": "reliable_first_frame"
+        }
+      }
+    },
+    {
+      "image": "obama-240p.jpg",
+      "image_sha256": "c2ee0d1070d2bdb9da76da876e3312bc8a07d543b6664af5390b8c3612d8cf62",
+      "content_type": "image/jpeg",
+      "http_status": 200,
+      "roundtrip_ms": 33.987,
+      "body": {
+        "ok": true,
+        "faces": 1,
+        "decision": {
+          "state": "identified",
+          "identity": "Barack Obama",
+          "similarity": 0.9123965501785278,
+          "margin": 0.8985517621040344,
+          "frames_used": 1,
+          "reason": "reliable_first_frame"
+        }
+      }
+    },
+    {
+      "image": "alex-lacamoire.png",
+      "image_sha256": "affd4bba70510b20286c5b392e6a73ef149f4dff02105a09e19ce80d7d138707",
+      "content_type": "image/png",
+      "http_status": 200,
+      "roundtrip_ms": 14.8473,
+      "body": {
+        "ok": true,
+        "faces": 1,
+        "decision": {
+          "state": "abstain",
+          "identity": null,
+          "similarity": 0.00226774625480175,
+          "margin": 0.09878141433000565,
+          "frames_used": 1,
+          "reason": "below_reliability_gate"
+        }
+      }
+    }
+  ],
+  "negative_route": {
+    "http_status": 404,
+    "elapsed_ms": 0.8095,
+    "body": {
+      "ok": false,
+      "error": "not_found"
+    }
+  },
+  "decision_preconditions": [
+    {
+      "image": "obama2.jpg",
+      "expected": [
+        "identified",
+        "Barack Obama",
+        "reliable_first_frame"
+      ],
+      "observed": [
+        "identified",
+        "Barack Obama",
+        "reliable_first_frame"
+      ],
+      "passed": true,
+      "decision": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.5871460437774658,
+        "margin": 0.49383699893951416,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      }
+    },
+    {
+      "image": "obama-240p.jpg",
+      "expected": [
+        "identified",
+        "Barack Obama",
+        "reliable_first_frame"
+      ],
+      "observed": [
+        "identified",
+        "Barack Obama",
+        "reliable_first_frame"
+      ],
+      "passed": true,
+      "decision": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.9123965501785278,
+        "margin": 0.8985517621040344,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      }
+    },
+    {
+      "image": "alex-lacamoire.png",
+      "expected": [
+        "abstain",
+        null,
+        "below_reliability_gate"
+      ],
+      "observed": [
+        "abstain",
+        null,
+        "below_reliability_gate"
+      ],
+      "passed": true,
+      "decision": {
+        "state": "abstain",
+        "identity": null,
+        "similarity": 0.00226774625480175,
+        "margin": 0.09878141433000565,
+        "frames_used": 1,
+        "reason": "below_reliability_gate"
+      }
+    }
+  ],
+  "precondition_passed": true,
+  "precondition_errors": []
+}

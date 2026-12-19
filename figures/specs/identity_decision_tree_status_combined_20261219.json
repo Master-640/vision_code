@@ -1,0 +1,1374 @@
+{
+  "title": "原申报软硬件任务树｜当前状况（截至 2026-12-19）",
+  "canvas": {
+    "width": 3600,
+    "height": 2070
+  },
+  "style": {
+    "font_family": "Microsoft YaHei, Noto Sans SC, sans-serif",
+    "font_size": 22,
+    "bg_color": "#FFFFFF",
+    "palette": [
+      "#102A43",
+      "#64748B",
+      "#0F766E",
+      "#4338CA",
+      "#B45309",
+      "#BE123C",
+      "#5EEAD4",
+      "#A5B4FC",
+      "#FCD34D",
+      "#FDA4AF"
+    ]
+  },
+  "labels": [
+    {
+      "text": "原申报软硬件任务树｜当前状况（截至 2026-12-19）",
+      "x": 1800,
+      "y": 66,
+      "font_size": 38,
+      "color": "#0F172A",
+      "anchor": "middle"
+    },
+    {
+      "text": "依据 2025 年申请书任务｜软件按代码与测试证据（Windows PC／Linux WSL2／软件在环仿真），硬件按实物证据；蓝框＝仅条件仿真边界，不计完成",
+      "x": 1800,
+      "y": 106,
+      "font_size": 20,
+      "color": "#64748B",
+      "anchor": "middle"
+    },
+    {
+      "text": "软件 16 项｜已完成 10 · 部分完成 6 · 未完成 0",
+      "x": 60,
+      "y": 41,
+      "font_size": 20,
+      "color": "#0F172A",
+      "anchor": "start"
+    },
+    {
+      "text": "硬件 16 项｜已完成 0 · 部分完成 0 · 未完成 16（4项仅条件仿真）",
+      "x": 3540,
+      "y": 41,
+      "font_size": 20,
+      "color": "#1E3A8A",
+      "anchor": "end"
+    },
+    {
+      "text": "状态图例",
+      "x": 1490,
+      "y": 837,
+      "font_size": 20,
+      "color": "#0F172A",
+      "anchor": "middle"
+    },
+    {
+      "text": "软件判定口径（截至 2026-12-19；仅软件原型，非眼镜整机）：已完成＝有可运行代码与验证证据；部分完成＝只实现局部或替代能力；未完成＝要求的能力尚未实现。",
+      "x": 60,
+      "y": 1302,
+      "font_size": 16.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "部分完成说明：① PostgreSQL 多模态主库实为 SQLite 单原型库；② Python/C++ 中间件仅有 Python 数据层；③ 虹膜纹理未做（声纹仅探索）。",
+      "x": 60,
+      "y": 1330,
+      "font_size": 15.4,
+      "color": "#92400E",
+      "anchor": "start"
+    },
+    {
+      "text": "④ 多模态仅人脸+声纹 CREMA-D 探索，主判据 NOT_SUPPORTED；⑤ Android 未做，Linux 仅 WSL2 本地原型；⑥ 智能家居仅软件在环仿真。",
+      "x": 60,
+      "y": 1357,
+      "font_size": 15.4,
+      "color": "#92400E",
+      "anchor": "start"
+    },
+    {
+      "text": "边界：缓存为策略原型与合成回放；Linux 为 WSL2 x86_64 回环原型；智能家居为软件在环与虚拟设备；均非真机或真实平台集成。",
+      "x": 60,
+      "y": 1384,
+      "font_size": 15.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "智能家居证据：固定场景 8/8（54/54 检查）、随机 256/256 试验全通过；六条硬不变量零违反；独立审计 20/20；全仓 75/75 测试。",
+      "x": 60,
+      "y": 1412,
+      "font_size": 15.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "软件侧更新：智能家居 / 安防集成由未完成改为部分完成（软件在环仿真），计数10/5/1→10/6/0；未完成0项不等于各项都已验收；条件仿真仍只属硬件边界。",
+      "x": 60,
+      "y": 1440,
+      "font_size": 15.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "软件证据：docs/smart_home_sil_report_20261219.md；docs/linux_wsl_edge_report_20261218.md；docs/pruning_report_20261218.md；其余见 README。",
+      "x": 60,
+      "y": 1468,
+      "font_size": 15.4,
+      "color": "#64748B",
+      "anchor": "start"
+    },
+    {
+      "text": "硬件判定口径（截至 2026-12-19）：只按实物、驱动与实测证据；条件仿真不计入已完成或部分完成。",
+      "x": 1980,
+      "y": 1302,
+      "font_size": 16.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "硬件 16 项均为“○ 未完成”：无智能眼镜实物、驱动或端侧/整机实测；软件侧 10/6/0 不含硬件任务。",
+      "x": 1980,
+      "y": 1330,
+      "font_size": 16.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "蓝框 4 项仅有 A 轨／A2 条件仿真边界：低功耗电路与算法、纽扣电池供电方案、摄像头按需唤醒、稳定运行 10 min。",
+      "x": 1980,
+      "y": 1357,
+      "font_size": 16.4,
+      "color": "#1D4ED8",
+      "anchor": "start"
+    },
+    {
+      "text": "口径更新（用户确认）：以“稳定运行 10 min（600 s）”为本轮目标与验收尺度，不再使用 1000 h／24 h；不写成硬件已达标。",
+      "x": 1980,
+      "y": 1384,
+      "font_size": 16.4,
+      "color": "#1D4ED8",
+      "anchor": "start"
+    },
+    {
+      "text": "证据边界：182 mW 是 12 MP@30 fps 持续满载压力，不是按需占空比；1 W 只是 AR1-class 压力参考，无 AR1 实测功耗。",
+      "x": 1980,
+      "y": 1412,
+      "font_size": 16.4,
+      "color": "#64748B",
+      "anchor": "start"
+    },
+    {
+      "text": "独立核验：硬件 A2 审计 BLE 20/20、CR2032 21/21；Windows 75/75、WSL Linux 64/64；智能家居 SIL 审计 20/20；旧 A 轨文件未改。",
+      "x": 1980,
+      "y": 1440,
+      "font_size": 16.4,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "硬件证据：docs/hardware_a2_simulation_report_20261218.md；docs/hardware_power_simulation_report_20261218.md（含预注册、偏差记录与 SHA）。",
+      "x": 1980,
+      "y": 1468,
+      "font_size": 15.4,
+      "color": "#64748B",
+      "anchor": "start"
+    },
+    {
+      "text": "目标口径：稳定运行 10 min（600 s）；不再使用 1000 h／24 h。",
+      "x": 92,
+      "y": 1712,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "软件侧（Windows PC＋WSL2 Linux＋软件在环）：已完成 10 · 部分完成 6 · 未完成 0。",
+      "x": 92,
+      "y": 1748,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "硬件侧（实物）：0 完成 · 0 部分 · 16 未完成；无眼镜实物、",
+      "x": 92,
+      "y": 1784,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "驱动或整机实测，蓝框 4 项只标出条件仿真边界。",
+      "x": 92,
+      "y": 1820,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "PC 软件实际记录 22.7 min／41,407 帧不能替代硬件实测。",
+      "x": 92,
+      "y": 1856,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "乐观条件：2M+DLE251、CI 15 ms、cap 6、无丢包、20 mW。",
+      "x": 972,
+      "y": 1712,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "150,528 B×2 帧：墙钟 3.0805 s，A 轨理想串行 1.7203 s，×1.79；",
+      "x": 972,
+      "y": 1748,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "射频忙时 1.7266 s，耗 34.53 mJ（理想 34.41 mJ，+0.37%）。",
+      "x": 972,
+      "y": 1784,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "关 DLE：2M 151.54 mJ（4.40×）、1M 207.54 mJ（6.03×）。",
+      "x": 972,
+      "y": 1820,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "cap1：18.50 s；独立丢包 1%：均值 3.112 s／P95 3.126 s。",
+      "x": 972,
+      "y": 1856,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "204 场景单次事务均<600 s（最慢确定性 73.98 s）；不等于连续稳定。",
+      "x": 972,
+      "y": 1892,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "手册典型曲线：新鲜 OCV 3.1705 V、IR 10.396 Ω、Pmax 225.2 mW；",
+      "x": 1852,
+      "y": 1712,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "A 轨 3.0 V／10 Ω（Pmax 200 mW）是更保守的另一输入。",
+      "x": 1852,
+      "y": 1748,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "连续 600 s（±1 px 误差带）：10／20／46 mW 三档走满；",
+      "x": 1852,
+      "y": 1784,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "182 mW 在 175.2 s 先破 2.0 V（165.3–187.2 s），走不满 10 min；",
+      "x": 1852,
+      "y": 1820,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "1 W 压力起始无实数解（曲线外推，仅门槛示意）。182 mW 是",
+      "x": 1852,
+      "y": 1856,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "12 MP@30 fps 持续满载压力，不是按需采集实际占空比。",
+      "x": 1852,
+      "y": 1892,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "理想电容、3.3→3.0 V 示意窗、无 ESR／漏电／纹波：",
+      "x": 2732,
+      "y": 1712,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "46 mW FHD 一帧→1.62 mF；182 mW 12 MP 一帧→6.42 mF。",
+      "x": 2732,
+      "y": 1748,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "1 W 压力 10／100／1000 ms→10.58／105.82／1058.2 mF。",
+      "x": 2732,
+      "y": 1784,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "BLE CI 15 ms、cap 6、p=1%，1–60 次/min × η=1/.8/.6 ×",
+      "x": 2732,
+      "y": 1820,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "mean/P95 共 48/48 条件通过；最重慢供 78.62 mW、耗 4.742 mAh、",
+      "x": 2732,
+      "y": 1856,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "末压 2.585 V、缓冲 47.17 mJ。假设缓冲初满，未含 AR1／待机／屏幕／音频。",
+      "x": 2732,
+      "y": 1892,
+      "font_size": 20,
+      "color": "#1E293B",
+      "anchor": "start"
+    },
+    {
+      "text": "条件性证据：公开规范／手册曲线＋显式假设｜独立审计 BLE 20/20、CR2032 21/21｜Windows 75/75、WSL Linux 64/64、智能家居 SIL 审计 20/20｜旧 A 轨文件未改",
+      "x": 60,
+      "y": 2005,
+      "font_size": 17,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "完整出处、参数、限制与 SHA：docs/hardware_a2_simulation_report_20261218.md；docs/hardware_power_simulation_report_20261218.md。",
+      "x": 60,
+      "y": 2035,
+      "font_size": 15.4,
+      "color": "#64748B",
+      "anchor": "start"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "root",
+      "label": "软件\n与算法",
+      "x": 1470,
+      "y": 645,
+      "width": 240,
+      "height": 132,
+      "shape": "rounded",
+      "fill": "#102A43",
+      "stroke": "#0B1F33",
+      "text_color": "#FFFFFF",
+      "font_size": 31
+    },
+    {
+      "id": "branch_1",
+      "label": "身份识别与决策",
+      "x": 1090,
+      "y": 180,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#CCFBF1",
+      "stroke": "#0F766E",
+      "text_color": "#134E4A",
+      "font_size": 25,
+      "sublabel": "感知 → 比对 → 融合"
+    },
+    {
+      "id": "leaf_1_1",
+      "label": "✓ 已完成｜人脸检测",
+      "x": 370,
+      "y": 81,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_1_2",
+      "label": "✓ 已完成｜特征提取",
+      "x": 370,
+      "y": 147,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_1_3",
+      "label": "✓ 已完成｜相似度比对",
+      "x": 370,
+      "y": 213,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_1_4",
+      "label": "△ 部分完成｜多模态动态加权融合（仅双模态探索）",
+      "x": 370,
+      "y": 279,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "branch_2",
+      "label": "数据存储与记忆",
+      "x": 1090,
+      "y": 490,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#E0E7FF",
+      "stroke": "#4338CA",
+      "text_color": "#312E81",
+      "font_size": 25,
+      "sublabel": "主库、多模态与缓存"
+    },
+    {
+      "id": "leaf_2_1",
+      "label": "△ 部分完成｜PostgreSQL 多模态主库",
+      "x": 370,
+      "y": 391,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_2_2",
+      "label": "✓ 已完成｜512 维人脸特征",
+      "x": 370,
+      "y": 457,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_2_3",
+      "label": "△ 部分完成｜虹膜纹理 / 声纹特征（声纹已探索）",
+      "x": 370,
+      "y": 523,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_2_4",
+      "label": "✓ 已完成｜低频优先动态缓存（策略原型）",
+      "x": 370,
+      "y": 589,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "branch_3",
+      "label": "端侧应用与通信",
+      "x": 1090,
+      "y": 800,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#B45309",
+      "text_color": "#78350F",
+      "font_size": 25,
+      "sublabel": "端侧、云端与通信安全"
+    },
+    {
+      "id": "leaf_3_1",
+      "label": "△ 部分完成｜Android / Linux 端侧程序（Linux WSL2 已验）",
+      "x": 370,
+      "y": 701,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 20
+    },
+    {
+      "id": "leaf_3_2",
+      "label": "△ 部分完成｜Python / C++ 数据中间件",
+      "x": 370,
+      "y": 767,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_3_3",
+      "label": "✓ 已完成｜TCP 双向认证通信",
+      "x": 370,
+      "y": 833,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_3_4",
+      "label": "✓ 已完成｜数据库查询 / 修改接口",
+      "x": 370,
+      "y": 899,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "branch_4",
+      "label": "质量验证与集成",
+      "x": 1090,
+      "y": 1110,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#FFE4E6",
+      "stroke": "#BE123C",
+      "text_color": "#881337",
+      "font_size": 25,
+      "sublabel": "移植、测试与场景集成"
+    },
+    {
+      "id": "leaf_4_1",
+      "label": "✓ 已完成｜识别算法量化与裁剪（INT8＋通道裁剪）",
+      "x": 370,
+      "y": 1011,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_4_2",
+      "label": "✓ 已完成｜检测→提取→比对接口",
+      "x": 370,
+      "y": 1077,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_4_3",
+      "label": "✓ 已完成｜准确率 / 实时性 / 稳定性测试",
+      "x": 370,
+      "y": 1143,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_4_4",
+      "label": "△ 部分完成｜智能家居 / 安防集成（软件在环仿真）",
+      "x": 370,
+      "y": 1209,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 20
+    },
+    {
+      "id": "legend_done",
+      "label": "✓ 已完成（10 项·软件）",
+      "x": 1490,
+      "y": 893,
+      "width": 380,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 20
+    },
+    {
+      "id": "legend_partial",
+      "label": "△ 部分完成（6 项·软件）",
+      "x": 1490,
+      "y": 949,
+      "width": 380,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 20
+    },
+    {
+      "id": "legend_todo",
+      "label": "○ 未完成（16 项｜软件 0+硬件 16）",
+      "x": 1490,
+      "y": 1005,
+      "width": 380,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 20
+    },
+    {
+      "id": "footer_rule",
+      "label": "",
+      "x": 840,
+      "y": 1273,
+      "width": 1560,
+      "height": 2,
+      "shape": "rect",
+      "fill": "#CBD5E1",
+      "stroke": "#CBD5E1"
+    },
+    {
+      "id": "legend_sim",
+      "label": "蓝框＝仅条件仿真边界（硬件 4 项）",
+      "x": 1490,
+      "y": 1061,
+      "width": 380,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#EFF6FF",
+      "stroke": "#2563EB",
+      "text_color": "#1D4ED8",
+      "font_size": 20
+    },
+    {
+      "id": "hw_root",
+      "label": "硬件\n与系统",
+      "x": 2080,
+      "y": 645,
+      "width": 240,
+      "height": 132,
+      "shape": "rounded",
+      "fill": "#102A43",
+      "stroke": "#0B1F33",
+      "text_color": "#FFFFFF",
+      "font_size": 31
+    },
+    {
+      "id": "hw_branch_1",
+      "label": "眼镜载体与主控",
+      "x": 2460,
+      "y": 180,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#DBEAFE",
+      "stroke": "#1D4ED8",
+      "text_color": "#1E3A8A",
+      "font_size": 25,
+      "sublabel": "平台与开发环境"
+    },
+    {
+      "id": "hw_leaf_1_1",
+      "label": "○ 未完成｜可二次开发智能眼镜",
+      "x": 3180,
+      "y": 81,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_1_2",
+      "label": "○ 未完成｜高通骁龙 AR1 Gen1 主控（示例）",
+      "x": 3180,
+      "y": 147,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_1_3",
+      "label": "○ 未完成｜Android / Linux 嵌入式平台",
+      "x": 3180,
+      "y": 213,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_1_4",
+      "label": "○ 未完成｜芯片选型与开发环境搭建",
+      "x": 3180,
+      "y": 279,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_branch_2",
+      "label": "摄像采集与成像",
+      "x": 2460,
+      "y": 490,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#CFFAFE",
+      "stroke": "#0E7490",
+      "text_color": "#155E75",
+      "font_size": 25,
+      "sublabel": "光线、曝光与距离"
+    },
+    {
+      "id": "hw_leaf_2_1",
+      "label": "○ 未完成｜眼镜加装高灵敏度摄像头",
+      "x": 3180,
+      "y": 391,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_2_2",
+      "label": "○ 未完成｜弱光 / 逆光成像",
+      "x": 3180,
+      "y": 457,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_2_3",
+      "label": "○ 未完成｜曝光控制与运动模糊抑制",
+      "x": 3180,
+      "y": 523,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_2_4",
+      "label": "○ 未完成｜有效识别距离设计",
+      "x": 3180,
+      "y": 589,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_branch_3",
+      "label": "低功耗与续航",
+      "x": 2460,
+      "y": 800,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#FFEDD5",
+      "stroke": "#C2410C",
+      "text_color": "#7C2D12",
+      "font_size": 25,
+      "sublabel": "供电、节能与唤醒"
+    },
+    {
+      "id": "hw_leaf_3_1",
+      "label": "○ 未完成｜低功耗电路与算法〔仅条件仿真〕",
+      "x": 3180,
+      "y": 701,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#2563EB",
+      "text_color": "#1E3A8A",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_3_2",
+      "label": "○ 未完成｜纽扣电池供电方案〔仅条件仿真〕",
+      "x": 3180,
+      "y": 767,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#2563EB",
+      "text_color": "#1E3A8A",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_3_3",
+      "label": "○ 未完成｜摄像头按需唤醒〔仅条件仿真〕",
+      "x": 3180,
+      "y": 833,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#2563EB",
+      "text_color": "#1E3A8A",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_3_4",
+      "label": "○ 未完成｜稳定运行 10 min〔仅条件仿真〕",
+      "x": 3180,
+      "y": 899,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#2563EB",
+      "text_color": "#1E3A8A",
+      "font_size": 21
+    },
+    {
+      "id": "hw_branch_4",
+      "label": "结构、交互与配套",
+      "x": 2460,
+      "y": 1110,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#EDE9FE",
+      "stroke": "#6D28D9",
+      "text_color": "#4C1D95",
+      "font_size": 25,
+      "sublabel": "佩戴、扩展与配套设备"
+    },
+    {
+      "id": "hw_leaf_4_1",
+      "label": "○ 未完成｜模块化扩展：蓝牙 / Wi-Fi 6",
+      "x": 3180,
+      "y": 1011,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_4_2",
+      "label": "○ 未完成｜重量 / 材质 / 贴合舒适",
+      "x": 3180,
+      "y": 1077,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_4_3",
+      "label": "○ 未完成｜具有通信功能的手机",
+      "x": 3180,
+      "y": 1143,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_leaf_4_4",
+      "label": "○ 未完成｜云服务器租用",
+      "x": 3180,
+      "y": 1209,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "hw_footer_rule",
+      "label": "",
+      "x": 2760,
+      "y": 1273,
+      "width": 1560,
+      "height": 2,
+      "shape": "rect",
+      "fill": "#CBD5E1",
+      "stroke": "#CBD5E1"
+    },
+    {
+      "id": "section_rule",
+      "label": "",
+      "x": 1800,
+      "y": 1494,
+      "width": 3480,
+      "height": 2,
+      "shape": "rect",
+      "fill": "#CBD5E1",
+      "stroke": "#CBD5E1"
+    },
+    {
+      "id": "evidence_body_1",
+      "label": "",
+      "x": 485,
+      "y": 1805,
+      "width": 850,
+      "height": 288,
+      "shape": "rounded",
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "font_size": 20
+    },
+    {
+      "id": "evidence_head_1",
+      "label": "① 口径与状态｜仅条件仿真，不是硬件实测",
+      "x": 485,
+      "y": 1629,
+      "width": 850,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#102A43",
+      "stroke": "#102A43",
+      "text_color": "#FFFFFF",
+      "font_size": 24
+    },
+    {
+      "id": "evidence_body_2",
+      "label": "",
+      "x": 1365,
+      "y": 1805,
+      "width": 850,
+      "height": 288,
+      "shape": "rounded",
+      "fill": "#F0FDFA",
+      "stroke": "#99F6E4",
+      "font_size": 20
+    },
+    {
+      "id": "evidence_head_2",
+      "label": "② BLE 事务级时延—能耗｜A2-1",
+      "x": 1365,
+      "y": 1629,
+      "width": 850,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#0F766E",
+      "stroke": "#0F766E",
+      "text_color": "#FFFFFF",
+      "font_size": 24
+    },
+    {
+      "id": "evidence_body_3",
+      "label": "",
+      "x": 2245,
+      "y": 1805,
+      "width": 850,
+      "height": 288,
+      "shape": "rounded",
+      "fill": "#FFFBEB",
+      "stroke": "#FCD34D",
+      "font_size": 20
+    },
+    {
+      "id": "evidence_head_3",
+      "label": "③ CR2032 直接供电｜A2-2 曲线数字化",
+      "x": 2245,
+      "y": 1629,
+      "width": 850,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#B45309",
+      "stroke": "#B45309",
+      "text_color": "#FFFFFF",
+      "font_size": 24
+    },
+    {
+      "id": "evidence_body_4",
+      "label": "",
+      "x": 3125,
+      "y": 1805,
+      "width": 850,
+      "height": 288,
+      "shape": "rounded",
+      "fill": "#EFF6FF",
+      "stroke": "#BFDBFE",
+      "font_size": 20
+    },
+    {
+      "id": "evidence_head_4",
+      "label": "④ 脉冲缓冲与 10 min 按需中继会话｜条件边界",
+      "x": 3125,
+      "y": 1629,
+      "width": 850,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#1D4ED8",
+      "stroke": "#1D4ED8",
+      "text_color": "#FFFFFF",
+      "font_size": 24
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "to": "branch_1",
+      "color": "#0F766E",
+      "thickness": 3
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_1",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_2",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_3",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_4",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "root",
+      "to": "branch_2",
+      "color": "#4338CA",
+      "thickness": 3
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_1",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_2",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_3",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_4",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "root",
+      "to": "branch_3",
+      "color": "#B45309",
+      "thickness": 3
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_1",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_2",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_3",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_4",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "root",
+      "to": "branch_4",
+      "color": "#BE123C",
+      "thickness": 3
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_1",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_2",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_3",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_4",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_root",
+      "to": "hw_branch_1",
+      "color": "#1D4ED8",
+      "thickness": 3
+    },
+    {
+      "from": "hw_branch_1",
+      "to": "hw_leaf_1_1",
+      "color": "#1D4ED8",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_1",
+      "to": "hw_leaf_1_2",
+      "color": "#1D4ED8",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_1",
+      "to": "hw_leaf_1_3",
+      "color": "#1D4ED8",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_1",
+      "to": "hw_leaf_1_4",
+      "color": "#1D4ED8",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_root",
+      "to": "hw_branch_2",
+      "color": "#0E7490",
+      "thickness": 3
+    },
+    {
+      "from": "hw_branch_2",
+      "to": "hw_leaf_2_1",
+      "color": "#0E7490",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_2",
+      "to": "hw_leaf_2_2",
+      "color": "#0E7490",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_2",
+      "to": "hw_leaf_2_3",
+      "color": "#0E7490",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_2",
+      "to": "hw_leaf_2_4",
+      "color": "#0E7490",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_root",
+      "to": "hw_branch_3",
+      "color": "#C2410C",
+      "thickness": 3
+    },
+    {
+      "from": "hw_branch_3",
+      "to": "hw_leaf_3_1",
+      "color": "#C2410C",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_3",
+      "to": "hw_leaf_3_2",
+      "color": "#C2410C",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_3",
+      "to": "hw_leaf_3_3",
+      "color": "#C2410C",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_3",
+      "to": "hw_leaf_3_4",
+      "color": "#C2410C",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_root",
+      "to": "hw_branch_4",
+      "color": "#6D28D9",
+      "thickness": 3
+    },
+    {
+      "from": "hw_branch_4",
+      "to": "hw_leaf_4_1",
+      "color": "#6D28D9",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_4",
+      "to": "hw_leaf_4_2",
+      "color": "#6D28D9",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_4",
+      "to": "hw_leaf_4_3",
+      "color": "#6D28D9",
+      "thickness": 2.4
+    },
+    {
+      "from": "hw_branch_4",
+      "to": "hw_leaf_4_4",
+      "color": "#6D28D9",
+      "thickness": 2.4
+    }
+  ],
+  "groups": [
+    {
+      "node_ids": [
+        "legend_done",
+        "legend_partial",
+        "legend_todo",
+        "legend_sim"
+      ],
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "padding": 20
+    }
+  ]
+}

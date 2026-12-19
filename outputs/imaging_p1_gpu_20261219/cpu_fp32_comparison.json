@@ -1,0 +1,105 @@
+{
+  "comparison": "GPU RTX A4000 FP32 replication vs authoritative CPU FP32 P1 result",
+  "rows_compared": 23790,
+  "per_query_differences": {
+    "top1": 18,
+    "top1_correct": 2,
+    "accepted": 3,
+    "tar_event": 2,
+    "far_event": 1
+  },
+  "per_query_differences_by_condition": {
+    "clean": {
+      "top1": 1
+    },
+    "res_s080": {
+      "top1": 1
+    },
+    "res_s040": {
+      "top1": 1,
+      "top1_correct": 1
+    },
+    "res_s025": {
+      "top1": 1
+    },
+    "res_s020": {
+      "accepted": 1,
+      "tar_event": 1
+    },
+    "res_s015": {
+      "accepted": 1,
+      "tar_event": 1,
+      "top1": 1
+    },
+    "backlight_e2_g20": {
+      "top1": 1
+    },
+    "backlight_e3_g30": {
+      "top1": 1
+    },
+    "backlight_e4_g10": {
+      "accepted": 1,
+      "far_event": 1
+    },
+    "backlight_e4_g20": {
+      "top1": 1,
+      "top1_correct": 1
+    },
+    "backlight_e4_g30": {
+      "top1": 1
+    },
+    "motion_L08_A00": {
+      "top1": 1
+    },
+    "motion_L12_A00": {
+      "top1": 1
+    },
+    "motion_L24_A00": {
+      "top1": 1
+    },
+    "motion_L32_A00": {
+      "top1": 4
+    },
+    "motion_L16_A45": {
+      "top1": 2
+    }
+  },
+  "score_top1_max_abs_diff": 0.0005322694778442383,
+  "score_top1_mean_abs_diff": 6.933284186228875e-05,
+  "margin_max_abs_diff": 0.0007588565349578857,
+  "aggregate_count_differences": {
+    "detected_n": [],
+    "closed_set_top1_correct": [
+      [
+        "res_s040",
+        302,
+        301
+      ],
+      [
+        "backlight_e4_g20",
+        219,
+        220
+      ]
+    ],
+    "tar_correct_accept": [
+      [
+        "res_s020",
+        258,
+        259
+      ],
+      [
+        "res_s015",
+        138,
+        139
+      ]
+    ],
+    "unknown_accept": [
+      [
+        "backlight_e4_g10",
+        12,
+        13
+      ]
+    ]
+  },
+  "conclusion": "GPU FP32 clean anchor exact; conditional differences are tiny numerical perturbations of rank/threshold at a few boundary queries; CPU result remains authoritative; GPU INT8 excluded."
+}

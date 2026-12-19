@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checked_items": 49868,
+  "independent_issue_count": 0,
+  "issues": [],
+  "groups_checked": 10,
+  "per_query_rows_checked": 6100,
+  "metrics_recomputed": [
+    "closed_set_top1",
+    "tar",
+    "far",
+    "detected_n",
+    "TAR/FAR events",
+    "Wilson",
+    "paired identity-cluster bootstrap deltas (redrawn)",
+    "payload and BLE distribution statistics",
+    "clean and PNG baseline",
+    "per-query flags and scores"
+  ],
+  "note": "bootstrap replicates were independently re-seeded and redrawn from per-query rows"
+}

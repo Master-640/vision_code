@@ -1,0 +1,104 @@
+{
+  "status": "posthoc_descriptive_not_confirmatory",
+  "methods": {
+    "face_only": {
+      "tar_wilson95": [
+        0.9983735323104151,
+        1.0000000000000002
+      ],
+      "far_wilson95": [
+        0.08060151319173661,
+        0.1038427584312766
+      ],
+      "min_known_top1_score": 6.656133651733398,
+      "max_unknown_top1_score": 4.8209123611450195,
+      "test_oracle_separable": true
+    },
+    "voice_only": {
+      "tar_wilson95": [
+        0.5264968976447678,
+        0.5666507601619716
+      ],
+      "far_wilson95": [
+        0.01971898880658522,
+        0.03245023182966468
+      ],
+      "min_known_top1_score": 0.5563594102859497,
+      "max_unknown_top1_score": 4.440343856811523,
+      "test_oracle_separable": false
+    },
+    "equal": {
+      "tar_wilson95": [
+        0.9983735323104151,
+        1.0000000000000002
+      ],
+      "far_wilson95": [
+        0.0487169641316628,
+        0.06748349137716045
+      ],
+      "min_known_top1_score": 4.226001262664795,
+      "max_unknown_top1_score": 3.581266164779663,
+      "test_oracle_separable": true
+    },
+    "fixed_weight": {
+      "tar_wilson95": [
+        0.9983735323104151,
+        1.0000000000000002
+      ],
+      "far_wilson95": [
+        0.0487169641316628,
+        0.06748349137716045
+      ],
+      "min_known_top1_score": 4.226001262664795,
+      "max_unknown_top1_score": 3.581266164779663,
+      "test_oracle_separable": true
+    },
+    "dynamic": {
+      "tar_wilson95": [
+        0.9983735323104151,
+        1.0000000000000002
+      ],
+      "far_wilson95": [
+        0.04522093566719425,
+        0.06339687360671899
+      ],
+      "min_known_top1_score": 8.384590281683606,
+      "max_unknown_top1_score": 6.810068480322849,
+      "test_oracle_separable": true
+    }
+  },
+  "far_differences_pp": {
+    "dynamic_minus_face_only": {
+      "difference_pp": -3.797468354430379,
+      "ci95_pp": [
+        -8.199509699719961,
+        -0.2956081081081081
+      ],
+      "draws": 5000
+    },
+    "dynamic_minus_voice_only": {
+      "difference_pp": 2.8270042194092833,
+      "ci95_pp": [
+        -0.7575917132572566,
+        8.115502751885543
+      ],
+      "draws": 5000
+    },
+    "dynamic_minus_equal": {
+      "difference_pp": -0.3797468354430379,
+      "ci95_pp": [
+        -1.2658227848101267,
+        0.37879585662862825
+      ],
+      "draws": 5000
+    },
+    "dynamic_minus_fixed_weight": {
+      "difference_pp": -0.3797468354430379,
+      "ci95_pp": [
+        -1.2658227848101267,
+        0.37879585662862825
+      ],
+      "draws": 5000
+    }
+  }
+}

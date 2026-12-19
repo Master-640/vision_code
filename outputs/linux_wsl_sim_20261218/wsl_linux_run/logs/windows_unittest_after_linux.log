@@ -1,0 +1,131 @@
+python.exe : test_health_is_json_and_includes_runtime (test_edge_http.EdgeHttpTests.test_health_is_json_and_includes_ru
+ntime) ... ok
+所在位置 行:1 字符: 257
++ ... og'; $out = & 'D:\code_in_vscode\vision_code\.venv\Scripts\python.exe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_health_is_...runtime) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_identify_returns_the_engine_decision (test_edge_http.EdgeHttpTests.test_identify_returns_the_engine_decision) ... 
+ok
+test_no_face_and_bad_inputs_have_structured_errors (test_edge_http.EdgeHttpTests.test_no_face_and_bad_inputs_have_struc
+tured_errors) ... ok
+test_non_loopback_binding_is_refused (test_edge_http.EdgeHttpTests.test_non_loopback_binding_is_refused) ... ok
+test_frame_rejects_oversize_payload (test_emergency_tools.MtlsFrameTests.test_frame_rejects_oversize_payload) ... ok
+test_length_prefixed_frames_preserve_payload (test_emergency_tools.MtlsFrameTests.test_length_prefixed_frames_preserve_
+payload) ... ok
+test_threshold_respects_calibration_far_and_maximises_correct (test_emergency_tools.QuantizationHelperTests.test_thresh
+old_respects_calibration_far_and_maximises_correct) ... ok
+test_folds_cover_every_identity_once_and_balance_roles (test_expanded_eval.ExpandedDesignTests.test_folds_cover_every_i
+dentity_once_and_balance_roles) ... ok
+test_gate_matches_bruteforce_grid (test_expanded_eval.ExpandedDesignTests.test_gate_matches_bruteforce_grid) ... ok
+test_gate_respects_calibration_budget (test_expanded_eval.ExpandedDesignTests.test_gate_respects_calibration_budget) ..
+. ok
+test_roles_are_balanced_and_order_invariant (test_expanded_eval.ExpandedDesignTests.test_roles_are_balanced_and_order_i
+nvariant) ... ok
+test_reliable_demo_path (test_glassid.EngineIntegrationTests.test_reliable_demo_path) ... [ WARN:0@3.430] global net_im
+pl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph e
+ngine for now
+ok
+test_legacy_rows_are_consolidated_not_replayed (test_glassid.RegistryTests.test_legacy_rows_are_consolidated_not_replay
+ed) ... ok
+test_running_prototype_equals_normalised_mean (test_glassid.RegistryTests.test_running_prototype_equals_normalised_mean
+) ... ok
+test_calibration_artifact_is_from_frozen_protocol (test_glassid.ResolverTests.test_calibration_artifact_is_from_frozen_
+protocol) ... ok
+test_confident_frame_is_immediate (test_glassid.ResolverTests.test_confident_frame_is_immediate) ... ok
+test_narrow_margin_defers_then_fuses (test_glassid.ResolverTests.test_narrow_margin_defers_then_fuses) ... ok
+test_unknown_stays_abstained_after_budget (test_glassid.ResolverTests.test_unknown_stays_abstained_after_budget) ... ok
+test_airtimes_and_known_packet_counts (test_hardware_a2.HardwareA2BleTests.test_airtimes_and_known_packet_counts) ... o
+k
+test_loss_repeats_same_payload_and_power_scales (test_hardware_a2.HardwareA2BleTests.test_loss_repeats_same_payload_and
+_power_scales) ... ok
+test_packet_cap_and_frames (test_hardware_a2.HardwareA2BleTests.test_packet_cap_and_frames) ... ok
+test_zero_loss_anchor (test_hardware_a2.HardwareA2BleTests.test_zero_loss_anchor) ... ok
+test_capacitance_and_energy_identity (test_hardware_a2.HardwareA2CoinCellTests.test_capacitance_and_energy_identity) ..
+. ok
+test_ccv_crosscheck (test_hardware_a2.HardwareA2CoinCellTests.test_ccv_crosscheck) ... ok
+test_constant_power_roots_and_cutoff (test_hardware_a2.HardwareA2CoinCellTests.test_constant_power_roots_and_cutoff) ..
+. ok
+test_digitized_fresh_points (test_hardware_a2.HardwareA2CoinCellTests.test_digitized_fresh_points) ... ok
+test_direct_600s_boundary (test_hardware_a2.HardwareA2CoinCellTests.test_direct_600s_boundary) ... ok
+test_break_even_energy (test_hardware_power_simulation.HardwarePowerSimulationTests.test_break_even_energy) ... ok
+test_event_driven_simulation_matches_closed_form (test_hardware_power_simulation.HardwarePowerSimulationTests.test_even
+t_driven_simulation_matches_closed_form) ... ok
+test_event_envelope_known_boundaries_and_clamp (test_hardware_power_simulation.HardwarePowerSimulationTests.test_event_
+envelope_known_boundaries_and_clamp) ... ok
+test_fresh_cell_peak_screen (test_hardware_power_simulation.HardwarePowerSimulationTests.test_fresh_cell_peak_screen) .
+.. ok
+test_known_battery_energies_and_power_ceilings (test_hardware_power_simulation.HardwarePowerSimulationTests.test_known_
+battery_energies_and_power_ceilings) ... ok
+test_offload_event_extrema (test_hardware_power_simulation.HardwarePowerSimulationTests.test_offload_event_extrema) ...
+ ok
+test_capacity_and_pre_update_hits_hold_across_a_long_sequence (test_low_frequency_cache.LowFrequencyCacheTests.test_cap
+acity_and_pre_update_hits_hold_across_a_long_sequence) ... ok
+test_equal_counts_prefer_the_recent_identity (test_low_frequency_cache.LowFrequencyCacheTests.test_equal_counts_prefer_
+the_recent_identity) ... ok
+test_first_request_misses_and_second_can_admit_a_recurring_identity (test_low_frequency_cache.LowFrequencyCacheTests.te
+st_first_request_misses_and_second_can_admit_a_recurring_identity) ... ok
+test_invalid_parameters_are_rejected (test_low_frequency_cache.LowFrequencyCacheTests.test_invalid_parameters_are_rejec
+ted) ... ok
+test_invalidation_removes_feature_and_history_then_new_feature_is_used (test_low_frequency_cache.LowFrequencyCacheTests
+.test_invalidation_removes_feature_and_history_then_new_feature_is_used) ... ok
+test_one_off_visitor_is_not_cached_and_expired_history_leaves_cache (test_low_frequency_cache.LowFrequencyCacheTests.te
+st_one_off_visitor_is_not_cached_and_expired_history_leaves_cache) ... ok
+test_rare_recurring_identity_replaces_a_more_frequent_one (test_low_frequency_cache.LowFrequencyCacheTests.test_rare_re
+curring_identity_replaces_a_more_frequent_one) ... ok
+test_structured_head_prunes_dependent_tensors_and_runs (test_model_pruning.ModelPruningTests.test_structured_head_prune
+s_dependent_tensors_and_runs) ... ok
+test_structured_prune_is_deterministic (test_model_pruning.ModelPruningTests.test_structured_prune_is_deterministic) ..
+. ok
+test_top_channels_ties_pick_smallest_indices_and_keep_order (test_model_pruning.ModelPruningTests.test_top_channels_tie
+s_pick_smallest_indices_and_keep_order) ... ok
+test_unstructured_prune_zeros_exact_global_count_and_keeps_shape (test_model_pruning.ModelPruningTests.test_unstructure
+d_prune_zeros_exact_global_count_and_keeps_shape) ... ok
+test_accept_threshold_meets_crc_budget (test_multimodal_fusion.MultimodalFusionTest.test_accept_threshold_meets_crc_bud
+get) ... ok
+test_det_curve_is_monotone_in_far_and_tar (test_multimodal_fusion.MultimodalFusionTest.test_det_curve_is_monotone_in_fa
+r_and_tar) ... ok
+test_fit_logistic_handles_one_class_without_blowing_up (test_multimodal_fusion.MultimodalFusionTest.test_fit_logistic_h
+andles_one_class_without_blowing_up) ... ok
+test_fit_logistic_learns_a_monotone_signal (test_multimodal_fusion.MultimodalFusionTest.test_fit_logistic_learns_a_mono
+tone_signal) ... ok
+test_normalized_weights (test_multimodal_fusion.MultimodalFusionTest.test_normalized_weights) ... ok
+test_paired_cluster_bootstrap_beats_none (test_multimodal_fusion.MultimodalFusionTest.test_paired_cluster_bootstrap_bea
+ts_none) ... ok
+test_paired_cluster_bootstrap_identical_zero (test_multimodal_fusion.MultimodalFusionTest.test_paired_cluster_bootstrap
+_identical_zero) ... ok
+test_roc_auc (test_multimodal_fusion.MultimodalFusionTest.test_roc_auc) ... ok
+test_sigmoid_is_stable (test_multimodal_fusion.MultimodalFusionTest.test_sigmoid_is_stable) ... ok
+test_standardized_quality_bounds_and_monotonic_direction (test_multimodal_fusion.MultimodalFusionTest.test_standardized
+_quality_bounds_and_monotonic_direction) ... ok
+test_top1_scores (test_multimodal_fusion.MultimodalFusionTest.test_top1_scores) ... ok
+test_cohort_normalization_preserves_ranking_and_outputs_affine_scores (test_protocol_extension.ProtocolExtensionTests.t
+est_cohort_normalization_preserves_ranking_and_outputs_affine_scores) ... ok
+test_crc_rejects_a_loss_that_increases_with_threshold (test_protocol_extension.ProtocolExtensionTests.test_crc_rejects_
+a_loss_that_increases_with_threshold) ... ok
+test_crc_uses_the_bounded_loss_n_plus_one_formula (test_protocol_extension.ProtocolExtensionTests.test_crc_uses_the_bou
+nded_loss_n_plus_one_formula) ... ok
+test_empirical_threshold_counts_correct_known_accepts_and_resolves_ties_up (test_protocol_extension.ProtocolExtensionTe
+sts.test_empirical_threshold_counts_correct_known_accepts_and_resolves_ties_up) ... ok
+test_first_run_and_cached_quality_rows_agree_on_validity (test_protocol_extension.ProtocolExtensionTests.test_first_run
+_and_cached_quality_rows_agree_on_validity) ... ok
+test_fusion_skips_zero_weight_observations_and_abstains_when_none_valid (test_protocol_extension.ProtocolExtensionTests
+.test_fusion_skips_zero_weight_observations_and_abstains_when_none_valid) ... ok
+test_pose_proxy_is_zero_for_symmetric_landmarks (test_protocol_extension.ProtocolExtensionTests.test_pose_proxy_is_zero
+_for_symmetric_landmarks) ... ok
+test_quality_weight_penalizes_bad_pose_and_ignores_fallback (test_protocol_extension.ProtocolExtensionTests.test_qualit
+y_weight_penalizes_bad_pose_and_ignores_fallback) ... ok
+test_empty_registry_returns_empty_snapshot (test_registry_cache.RegistryCacheTests.test_empty_registry_returns_empty_sn
+apshot) ... ok
+test_enroll_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_enroll_invalidates_snapshot) ... ok
+test_external_commit_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_external_commit_invalidates_snap
+shot) ... ok
+test_remove_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_remove_invalidates_snapshot) ... ok
+test_second_read_reuses_readonly_snapshot (test_registry_cache.RegistryCacheTests.test_second_read_reuses_readonly_snap
+shot) ... ok
+
+----------------------------------------------------------------------
+Ran 68 tests in 4.045s
+
+OK

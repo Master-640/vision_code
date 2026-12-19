@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "checks_passed": 21,
+  "checks_total": 21,
+  "generated": "2026-12-18T20:23:45+08:00",
+  "diagnostics": {
+    "ccv_max_abs_residual_v": 0.029117321653316708,
+    "ccv_mean_abs_residual_v": 0.0012868915696148929,
+    "ccv_max_abs_residual_q2_to_q204_v": 0.011763268236922864
+  },
+  "checks": [
+    {
+      "name": "status finished; prereg hash matches file",
+      "passed": true
+    },
+    {
+      "name": "result JSON finite and render hash frozen",
+      "passed": true
+    },
+    {
+      "name": "row counts match prereg: curves206, raw501, envelope42, limits15, 600s15, pulse5, session48, trace6000",
+      "passed": true
+    },
+    {
+      "name": "archived Energizer handbook and datasheet exist with registered hashes",
+      "passed": true
+    },
+    {
+      "name": "first source is Energizer handbook and render source registered",
+      "passed": true
+    },
+    {
+      "name": "independent pixel re-digitization reproduces all 206 resampled OCV/IR rows",
+      "passed": true
+    },
+    {
+      "name": "q grid is exactly 0..205 mAh and every row finite; uncertainty bands exact",
+      "passed": true
+    },
+    {
+      "name": "raw pixel CSV has 501 columns and expected nonblank counts OCV476/IR501/CCV492",
+      "passed": true
+    },
+    {
+      "name": "75-ohm predicted CCV equals OCV*75/(75+IR); reported residuals match",
+      "passed": true
+    },
+    {
+      "name": "CCV cross-check max absolute residual below 0.035 V and mean below 0.002 V",
+      "passed": true
+    },
+    {
+      "name": "fresh digitized IR is near 10 ohm and fresh OCV within 3.16..3.20 V",
+      "passed": true
+    },
+    {
+      "name": "reported fresh OCV/IR/Pmax equal curve-derived values",
+      "passed": true
+    },
+    {
+      "name": "all 42 direct-envelope rows recompute Pmax, voltage roots and feasibility",
+      "passed": true
+    },
+    {
+      "name": "all 15 first-infeasible thresholds recompute over q=1..205",
+      "passed": true
+    },
+    {
+      "name": "all 15 direct 600 s trajectories recompute with 6000 steps and cutoff/support gates",
+      "passed": true
+    },
+    {
+      "name": "all five pulse rows recompute load/battery energy, capacitance and illustrative ESR",
+      "passed": true
+    },
+    {
+      "name": "all 48 session rows recompute BLE input, event energy, battery power, q/v and buffer state",
+      "passed": true
+    },
+    {
+      "name": "48/48 sessions conditional pass and buffer never negative in reported rows",
+      "passed": true
+    },
+    {
+      "name": "two-frame high p95 event energy exceeds low p95 event energy; energy rises with event rate",
+      "passed": true
+    },
+    {
+      "name": "6000-row sample trace has 300 events, nonnegative buffer, starts full-scale and stays within capacity",
+      "passed": true
+    },
+    {
+      "name": "headline direct600 survival map matches table",
+      "passed": true
+    }
+  ]
+}

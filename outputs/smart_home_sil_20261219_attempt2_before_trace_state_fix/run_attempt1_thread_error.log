@@ -1,0 +1,74 @@
+python.exe : [ WARN:0@0.432] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Ta
+rgets are not supported by the new graph engine for now
+所在位置 行:1 字符: 287
++ ... ll; $text = & 'D:\code_in_vscode\vision_code\.venv\Scripts\python.exe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ WARN:0@0.432]... engine for now:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 2788)
+Traceback (most recent call last):
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 318, in _handle_request_noblo
+ck
+    self.process_request(request, client_address)
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 349, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "D:\code_in_vscode\vision_code\src\face_demo\edge_http.py", line 70, in do_GET
+    self._send(*application.health())
+                ^^^^^^^^^^^^^^^^^^^^
+  File "D:\code_in_vscode\vision_code\src\face_demo\edge_http.py", line 40, in health
+    "identities": len(self.engine.registry),
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\code_in_vscode\vision_code\src\face_demo\registry.py", line 153, in __len__
+    return int(self._conn.execute("SELECT COUNT(*) FROM identity_profiles").fetchone()[0])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was creat
+ed in thread id 2184 and this is thread id 13520.
+----------------------------------------
+Traceback (most recent call last):
+  File "D:\code_in_vscode\vision_code\scripts\smart_home_sil_eval.py", line 597, in <module>
+    main()
+  File "D:\code_in_vscode\vision_code\scripts\smart_home_sil_eval.py", line 536, in main
+    recognizer = run_recognizer(out)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "D:\code_in_vscode\vision_code\scripts\smart_home_sil_eval.py", line 96, in run_recognizer
+    health_status, health_body, health_ms = call(base + "/health")
+                                            ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\code_in_vscode\vision_code\scripts\smart_home_sil_eval.py", line 68, in call
+    with urlopen(request, timeout=60) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 1348, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1430, in getresponse
+    response.begin()
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\24478\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response

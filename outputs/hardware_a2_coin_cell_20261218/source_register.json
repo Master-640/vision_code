@@ -1,0 +1,48 @@
+{
+  "accessed": "2026-12-18",
+  "note": "Energizer典型参考曲线，非本项目电芯实测；数字化图带1像素误差带。",
+  "sources": [
+    {
+      "id": "energizer_lithium_coin_handbook_2026",
+      "title": "Primary Lithium Coin Handbook and Application Manual",
+      "publisher": "Energizer",
+      "url": "https://data.energizer.com/wp-content/uploads/2026/05/Lithium-Coin-app-manual-0526.pdf",
+      "reused_archive_from": "hardware_power_simulation_20261218",
+      "archive_file": "outputs/hardware_power_simulation_20261218/sources/energizer_lithium_coin_handbook_2026.pdf",
+      "sha256": "970a1761c74d9fd347f48bd6113db42e0a4cbe8a797a9d216047e08e7aa55757",
+      "tier": "b",
+      "confidence": "高（原手册如此绘制）；不表示本项目电芯实测",
+      "facts": [
+        "Page 4: 2032 Battery 75 Ohm Pulse (~30mA), 0.1 Sec ON / 4.9 Sec OFF; OCV/CCV/IR vs capacity plots",
+        "Fresh CR2032 starting IR near 10 ohms; 50 ms 25 ohm pulse example computes about 9 ohms",
+        "Battery IR typically increases during discharge; drain rate and duty cycle affect IR"
+      ]
+    },
+    {
+      "id": "energizer_cr2032_datasheet",
+      "title": "Energizer CR2032 Product Datasheet",
+      "publisher": "Energizer",
+      "url": "https://energizer.com/canada/wp-content/uploads/sites/4/2024/09/cr2032.pdf",
+      "reused_archive_from": "hardware_power_simulation_20261218",
+      "archive_file": "outputs/hardware_power_simulation_20261218/sources/energizer_cr2032_datasheet.pdf",
+      "sha256": "ff05548e1efc6164fc779836976b0de4859ddcfa0c4f058dd55147bdc239d41f",
+      "tier": "b",
+      "confidence": "高（背景容量，非脉冲模型标定）",
+      "facts": [
+        "Typical capacity 235 mAh to 2.0 V at 15 kOhm and 21 C; pulse drain 2 s x 12/day at 400 Ohm"
+      ]
+    },
+    {
+      "id": "derived_handbook_page4_render",
+      "title": "Derived 180 dpi render of handbook page 4 used for curve digitization",
+      "publisher": "local pdftoppm render of Energizer handbook",
+      "path": "outputs/hardware_a2_coin_cell_20261218/sources/energizer_handbook_p4_180dpi.png",
+      "sha256": "e1310969f24aa696791e2242bbd7c806a557b864a57c24f6b7fb1b2f13e0c217",
+      "tier": "a",
+      "confidence": "高（本地渲染产物，逐字节哈希固定）",
+      "facts": [
+        "1530 x 1980 RGB raster; axes calibrated per prereg; digitization uncertainty one source pixel"
+      ]
+    }
+  ]
+}

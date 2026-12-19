@@ -1,0 +1,88 @@
+providers {'fp32': ['CUDAExecutionProvider', 'CPUExecutionProvider'], 'int8': ['CUDAExecutionProvider', 'CPUExecutionProvider']}
+[ WARN:0@0.521] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@1.108] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.706] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@1.015] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.834] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.990] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.682] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.691] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.633] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.401] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.697] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.516] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.717] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@1.807] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@2.008] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@2.398] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@2.912] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@3.226] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@6.037] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@6.136] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@9.108] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@10.328] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@10.296] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@13.199] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@15.805] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@19.607] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@19.876] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@20.168] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@20.704] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@26.299] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@33.805] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@39.297] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@47.298] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@52.697] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@53.990] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@56.206] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@60.165] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@60.810] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@61.097] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+parity {"fp32": {"aligned_n": 610, "cpu_providers": ["CPUExecutionProvider"], "gpu_providers": ["CUDAExecutionProvider", "CPUExecutionProvider"], "cpu_batch1_seconds": 49.78710540384054, "gpu_batched_seconds": 12.927181289996952, "batch_size": 256, "embedding_max_abs_diff": 0.0003048442304134369, "embedding_mean_abs_diff": 4.1545500198034525e-05, "cosine_min": 0.9999986886978149, "cosine_mean": 0.9999994039535522, "score_max_abs_diff": 0.0003247074782848358, "score_mean_abs_diff": 5.7222026953240857e-05, "top1_label_disagreements": 1}, "int8": {"aligned_n": 610, "cpu_providers": ["CPUExecutionProvider"], "gpu_providers": ["CUDAExecutionProvider", "CPUExecutionProvider"], "cpu_batch1_seconds": 52.903129282873124, "gpu_batched_seconds": 9.158289056038484, "batch_size": 256, "embedding_max_abs_diff": 0.045341361314058304, "embedding_mean_abs_diff": 0.006800472672927351, "cosine_min": 0.9589025974273682, "cosine_mean": 0.9810482859611511, "score_max_abs_diff": 0.05123748630285263, "score_mean_abs_diff": 0.0094263581559062, "top1_label_disagreements": 56}}
+[01/39] clean detected=610/610 wall=154.0s
+[02/39] res_s080 detected=610/610 wall=168.6s
+[03/39] res_s060 detected=610/610 wall=184.2s
+[04/39] res_s050 detected=610/610 wall=200.4s
+[05/39] res_s040 detected=610/610 wall=216.7s
+[06/39] res_s030 detected=610/610 wall=233.6s
+[07/39] res_s025 detected=607/610 wall=249.8s
+[08/39] res_s020 detected=597/610 wall=265.8s
+[09/39] res_s015 detected=439/610 wall=282.1s
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/root/autodl-tmp/glassid_gpu_20261219/repo/scripts/imaging_p1_gpu_eval.py", line 198, in detect_condition
+    return {"id": cid, "metadata": metadata, "aligned": np.stack(aligned), "elapsed_s": time.perf_counter() - started}
+                                                        ^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/glassid_gpu_20261219/venv/lib/python3.12/site-packages/numpy/core/shape_base.py", line 445, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/autodl-tmp/glassid_gpu_20261219/repo/scripts/imaging_p1_gpu_eval.py", line 415, in <module>
+    main()
+  File "/root/autodl-tmp/glassid_gpu_20261219/repo/scripts/imaging_p1_gpu_eval.py", line 295, in main
+    for ci, det in enumerate(pool.map(detect_condition, jobs), 1):
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: need at least one array to stack

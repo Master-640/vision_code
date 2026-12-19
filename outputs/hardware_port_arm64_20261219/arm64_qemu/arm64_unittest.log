@@ -1,0 +1,30 @@
+Error in cpuinfo: failed to parse the list of possible processors in /sys/devices/system/cpu/possible
+Error in cpuinfo: failed to parse the list of present processors in /sys/devices/system/cpu/present
+Error in cpuinfo: failed to parse both lists of possible and present processors
+onnxruntime cpuid_info warning: Failed to initialize PyTorch cpuinfo library. May cause CPU EP performance degradation due to undetected CPU features.
+onnxruntime cpuid_info warning: Unknown CPU vendor. cpuinfo_vendor value: 0
+onnxruntime warning: cpuinfo_initialize failed. May cause CPU EP performance degradation due to undetected CPU features.
+test_engine_backend_injection_and_bridge_records (tests.test_hardware_port.HardwarePortTests.test_engine_backend_injection_and_bridge_records) ... ok
+test_frame_packet_validates_shape_dtype_and_metadata (tests.test_hardware_port.HardwarePortTests.test_frame_packet_validates_shape_dtype_and_metadata) ... ok
+test_http_relay_round_trip_idempotency_and_error_receipt (tests.test_hardware_port.HardwarePortTests.test_http_relay_round_trip_idempotency_and_error_receipt) ... ok
+test_opencv_camera_adapter_uses_device_frames (tests.test_hardware_port.HardwarePortTests.test_opencv_camera_adapter_uses_device_frames) ... ok
+test_power_log_trapezoid_integration_and_validation (tests.test_hardware_port.HardwarePortTests.test_power_log_trapezoid_integration_and_validation) ... ok
+test_replay_camera_order_metadata_and_lifecycle (tests.test_hardware_port.HardwarePortTests.test_replay_camera_order_metadata_and_lifecycle) ... ok
+test_replay_camera_rejects_nonmonotonic_sequence (tests.test_hardware_port.HardwarePortTests.test_replay_camera_rejects_nonmonotonic_sequence) ... ok
+test_reliable_demo_path (tests.test_glassid.EngineIntegrationTests.test_reliable_demo_path) ... [ WARN:0@8.593] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+ok
+test_legacy_rows_are_consolidated_not_replayed (tests.test_glassid.RegistryTests.test_legacy_rows_are_consolidated_not_replayed) ... ok
+test_running_prototype_equals_normalised_mean (tests.test_glassid.RegistryTests.test_running_prototype_equals_normalised_mean) ... ok
+test_calibration_artifact_is_from_frozen_protocol (tests.test_glassid.ResolverTests.test_calibration_artifact_is_from_frozen_protocol) ... ok
+test_confident_frame_is_immediate (tests.test_glassid.ResolverTests.test_confident_frame_is_immediate) ... ok
+test_narrow_margin_defers_then_fuses (tests.test_glassid.ResolverTests.test_narrow_margin_defers_then_fuses) ... ok
+test_unknown_stays_abstained_after_budget (tests.test_glassid.ResolverTests.test_unknown_stays_abstained_after_budget) ... ok
+test_health_is_json_and_includes_runtime (tests.test_edge_http.EdgeHttpTests.test_health_is_json_and_includes_runtime) ... ok
+test_identify_returns_the_engine_decision (tests.test_edge_http.EdgeHttpTests.test_identify_returns_the_engine_decision) ... ok
+test_no_face_and_bad_inputs_have_structured_errors (tests.test_edge_http.EdgeHttpTests.test_no_face_and_bad_inputs_have_structured_errors) ... ok
+test_non_loopback_binding_is_refused (tests.test_edge_http.EdgeHttpTests.test_non_loopback_binding_is_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 18.056s
+
+OK

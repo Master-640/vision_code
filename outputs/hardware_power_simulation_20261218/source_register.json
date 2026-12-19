@@ -1,0 +1,121 @@
+{
+  "accessed": "2026-12-18",
+  "note": "本地归档用于离线核对；PDF 版权归原始发布者。档位与置信度适用于本报告对来源内容的引用，不表示来源数值是本项目实测。",
+  "sources": [
+    {
+      "id": "energizer_cr2032",
+      "title": "ENERGIZER CR2032 Product Datasheet",
+      "publisher": "Energizer",
+      "url": "https://energizer.com/canada/wp-content/uploads/sites/4/2024/09/cr2032.pdf",
+      "archive_file": "sources/energizer_cr2032_datasheet.pdf",
+      "sha256": "ff05548e1efc6164fc779836976b0de4859ddcfa0c4f058dd55147bdc239d41f",
+      "tier": "b",
+      "confidence": "高",
+      "facts": [
+        "Nominal Voltage: 3.0 Volts",
+        "Typical Capacity: 235 mAh (to 2.0 volts) (Rated at 15K ohms at 21°C)",
+        "Pulse Drain: 2 seconds X 12 times/day, 400 ohms, ~6.8 mA @2.7V",
+        "Bkgnd Drain: Continuous 21°C, 15K ohms, 0.19 mA @2.9V"
+      ]
+    },
+    {
+      "id": "energizer_cr2450",
+      "title": "ENERGIZER CR2450 Product Datasheet",
+      "publisher": "Energizer",
+      "url": "https://energizer.com/canada/wp-content/uploads/sites/4/2024/09/cr2450.pdf",
+      "archive_file": "sources/energizer_cr2450_datasheet.pdf",
+      "sha256": "537429858e7ac7457d3de63ee763b9753e0fd86113e85ed06c203581c4fa7b9b",
+      "tier": "b",
+      "confidence": "高",
+      "facts": [
+        "Nominal Voltage: 3.0 Volts",
+        "Typical Capacity: 620 mAh (to 2.0 volts) (Rated at 7.5K ohms at 21°C)",
+        "Pulse Drain: 2 seconds X 12 times/day, 300 ohms, 9.0 mA @2.7V",
+        "Bkgnd Drain: Continuous 7.5K ohms, 0.39 mA @2.9V"
+      ]
+    },
+    {
+      "id": "energizer_coin_handbook",
+      "title": "Primary Lithium Coin Handbook and Application Manual",
+      "publisher": "Energizer",
+      "url": "https://data.energizer.com/wp-content/uploads/2026/05/Lithium-Coin-app-manual-0526.pdf",
+      "archive_file": "sources/energizer_lithium_coin_handbook_2026.pdf",
+      "sha256": "970a1761c74d9fd347f48bd6113db42e0a4cbe8a797a9d216047e08e7aa55757",
+      "tier": "b",
+      "confidence": "高",
+      "facts": [
+        "Lithium coin cell capacity is influenced by drain rate, cutoff voltage, and operating temperature.",
+        "The starting IR of a 2032 battery is near 10 ohms.",
+        "The battery IR will typically increase during discharge.",
+        "Cold temperatures reduce battery voltage and runtime.",
+        "Coin cells lose approximately 1% of their capacity per year in storage at normal room temperature."
+      ]
+    },
+    {
+      "id": "qualcomm_ar1_brief",
+      "title": "Snapdragon AR1 Gen 1 Platform Product Brief",
+      "publisher": "Qualcomm Technologies",
+      "url": "https://docs.qualcomm.com/bundle/publicresource/87-86507-1_REV_A_Snapdragon_AR1_Gen_1_Platform_Product_Brief.pdf",
+      "archive_file": "sources/qualcomm_ar1_gen1_product_brief.pdf",
+      "sha256": "6f2cd677674270f9d45a269f5ada1e35574f31e5b7066506473925122da5b9f1",
+      "tier": "b",
+      "confidence": "高",
+      "facts": [
+        "Product brief says the platform is optimized for lightweight, battery-efficient smart glasses and lists CPU, NPU, Spectra ISP, camera and connectivity capabilities.",
+        "The downloaded brief contains no measured or guaranteed power-consumption number suitable for the event-energy model."
+      ]
+    },
+    {
+      "id": "cai_2026_cvpr_supplement",
+      "title": "Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing (Supplementary Material)",
+      "publisher": "Cai et al., CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Cai_Color_When_It_CVPR_2026_supplemental.pdf",
+      "archive_file": "sources/cai_2026_color_when_it_counts_supplement.pdf",
+      "sha256": "093f6ef27a489b133f4837420ca8dd06316d17de638d76f4b69eac8be1d87779",
+      "tier": "b",
+      "confidence": "高（只限“论文如此报告”）；不能当作本项目器件实测",
+      "facts": [
+        "A dedicated always-on grayscale sensor operates at <2 mW.",
+        "Commercial RGB sensors with additional color-ISP processing can be far higher (e.g. Sony IMX681: 182 mW).",
+        "BLE-class radio active power is on the magnitude of ~10-20 mW.",
+        "A 224x224 8-bit gray frame is ~50 KB, yielding ~0.3 s over BLE (~1.4 Mbps under LE 2M).",
+        "The paper explicitly notes different sensor resolutions (12 MP RGB vs 0.1 MP grayscale) in its comparison."
+      ]
+    },
+    {
+      "id": "cai_2026_arxiv",
+      "title": "Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing",
+      "publisher": "arXiv:2603.22466; accepted at CVPR 2026 Main track",
+      "url": "https://export.arxiv.org/abs/2603.22466",
+      "tier": "b",
+      "confidence": "高",
+      "facts": [
+        "Authors: Weitong Cai, Hang Zhang, Yukai Huang, Shitong Sun, Jiankang Deng, Songcen Xu, Jifei Song, Zhensong Zhang.",
+        "Comments: Accepted at CVPR 2026 (Main track)."
+      ]
+    },
+    {
+      "id": "sunnic_imx681",
+      "title": "Sony IMX681 感光元件",
+      "publisher": "尚立股份有限公司（Sony 授权代理）",
+      "url": "https://www.sunnic.com/tw/SUNNIC/news-detail/919/",
+      "tier": "d",
+      "confidence": "中（单一代理页）",
+      "facts": [
+        "Power Consumption: 182mW@30fps 12M pixels; 46mW@30fps Full HD."
+      ]
+    },
+    {
+      "id": "verge_ar1_power",
+      "title": "Here are the Qualcomm chips that power Meta's Quest 3 and new Ray-Bans",
+      "publisher": "The Verge",
+      "url": "https://www.theverge.com/2023/9/27/23891035/meta-quest-3-qualcomm-snapdragon-xr2-gen-2-ar1-gen-1",
+      "tier": "d",
+      "confidence": "低到中（二手转述；仅作压力场景）",
+      "facts": [
+        "Qualcomm says the glasses run with under one watt of power. This is a platform target statement, not a measured inference-load power.",
+        "The 1000 mW value is used only as an illustrative peak-supply stress scenario, not as an AR1 measurement."
+      ]
+    }
+  ]
+}

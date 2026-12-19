@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 2480" width="1680" height="2480" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">
+  <rect width="1680" height="2480" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#102A43"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#0F766E"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#4338CA"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#B45309"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#BE123C"/>
+    </marker>
+    <marker id="arrow-c6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#5EEAD4"/>
+    </marker>
+    <marker id="arrow-c7" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#A5B4FC"/>
+    </marker>
+    <marker id="arrow-c8" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#FCD34D"/>
+    </marker>
+    <marker id="arrow-c9" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#FDA4AF"/>
+    </marker>
+  </defs>
+  <rect x="1320.0" y="850.0" width="300.0" height="198.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" rx="8"/>
+  <path d="M 1416.1,579.0 L 1126.0,224.0" stroke="#0F766E" stroke-width="3" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,156.6 L 580.9,110.0" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,172.2 L 700.0,162.1" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,187.8 L 700.0,197.9" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 920.0,203.4 L 580.9,250.0" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 1350.0,596.1 L 1197.9,534.0" stroke="#4338CA" stroke-width="3" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,466.6 L 580.9,420.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,482.2 L 700.0,472.1" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,497.8 L 700.0,507.9" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 920.0,513.4 L 580.9,560.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 1350.0,693.9 L 1197.9,756.0" stroke="#B45309" stroke-width="3" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,776.6 L 580.9,730.0" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,792.2 L 700.0,782.1" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,807.8 L 700.0,817.9" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 920.0,823.4 L 580.9,870.0" stroke="#B45309" stroke-width="2.4" fill="none" marker-end="url(#arrow-c4)"/>
+  <path d="M 1416.1,711.0 L 1126.0,1066.0" stroke="#BE123C" stroke-width="3" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1086.6 L 580.9,1040.0" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1102.2 L 700.0,1092.1" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1117.8 L 700.0,1127.9" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 920.0,1133.4 L 580.9,1180.0" stroke="#BE123C" stroke-width="2.4" fill="none" marker-end="url(#arrow-c5)"/>
+  <path d="M 876.9,1614.0 L 1080.0,1773.4" stroke="#0F766E" stroke-width="2.4" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 744.9,1614.0 L 633.5,1648.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 521.8,1702.0 L 493.4,1735.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <path d="M 568.2,1702.0 L 596.6,1735.0" stroke="#4338CA" stroke-width="2.4" fill="none" marker-end="url(#arrow-c3)"/>
+  <rect x="1350.0" y="579.0" width="240.0" height="132.0" fill="#102A43" stroke="#0B1F33" stroke-width="2" rx="8"/>
+  <text x="1470.0" y="639.4" font-size="31" fill="#FFFFFF" text-anchor="middle" font-weight="bold">软件</text>
+  <text x="1470.0" y="672.4" font-size="31" fill="#FFFFFF" text-anchor="middle" font-weight="bold">与算法</text>
+  <rect x="920.0" y="136.0" width="340.0" height="88.0" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="175.2" font-size="25" fill="#134E4A" text-anchor="middle" font-weight="bold">身份识别与决策</text>
+  <text x="1090.0" y="202.2" font-size="22" fill="#888888" text-anchor="middle">感知 → 比对 → 融合</text>
+  <rect x="40.0" y="52.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="88.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜人脸检测</text>
+  <rect x="40.0" y="118.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="154.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜特征提取</text>
+  <rect x="40.0" y="184.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="220.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜相似度比对</text>
+  <rect x="40.0" y="250.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="370.0" y="286.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜多模态动态加权融合</text>
+  <rect x="920.0" y="446.0" width="340.0" height="88.0" fill="#E0E7FF" stroke="#4338CA" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="485.2" font-size="25" fill="#312E81" text-anchor="middle" font-weight="bold">数据存储与记忆</text>
+  <text x="1090.0" y="512.2" font-size="22" fill="#888888" text-anchor="middle">主库、多模态与缓存</text>
+  <rect x="40.0" y="362.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="398.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜PostgreSQL 多模态主库</text>
+  <rect x="40.0" y="428.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="464.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜512 维人脸特征</text>
+  <rect x="40.0" y="494.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="370.0" y="530.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜虹膜纹理 / 声纹特征</text>
+  <rect x="40.0" y="560.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="370.0" y="596.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜低频优先动态缓存</text>
+  <rect x="920.0" y="756.0" width="340.0" height="88.0" fill="#FEF3C7" stroke="#B45309" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="795.2" font-size="25" fill="#78350F" text-anchor="middle" font-weight="bold">端侧应用与通信</text>
+  <text x="1090.0" y="822.2" font-size="22" fill="#888888" text-anchor="middle">端侧、云端与通信安全</text>
+  <rect x="40.0" y="672.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="370.0" y="708.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜Android / Linux 端侧程序</text>
+  <rect x="40.0" y="738.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="774.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜Python / C++ 数据中间件</text>
+  <rect x="40.0" y="804.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="840.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜TCP 双向认证通信</text>
+  <rect x="40.0" y="870.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="906.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜数据库查询 / 修改接口</text>
+  <rect x="920.0" y="1066.0" width="340.0" height="88.0" fill="#FFE4E6" stroke="#BE123C" stroke-width="2" rx="8"/>
+  <text x="1090.0" y="1105.2" font-size="25" fill="#881337" text-anchor="middle" font-weight="bold">质量验证与集成</text>
+  <text x="1090.0" y="1132.2" font-size="22" fill="#888888" text-anchor="middle">移植、测试与场景集成</text>
+  <rect x="40.0" y="982.0" width="660.0" height="58.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1018.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成｜识别算法量化与裁剪</text>
+  <rect x="40.0" y="1048.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1084.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜检测→提取→比对接口</text>
+  <rect x="40.0" y="1114.0" width="660.0" height="58.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1150.3" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成｜准确率 / 实时性 / 稳定性测试</text>
+  <rect x="40.0" y="1180.0" width="660.0" height="58.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="370.0" y="1216.3" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成｜智能家居 / 安防集成</text>
+  <rect x="1340.0" y="870.0" width="260.0" height="46.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" rx="8"/>
+  <text x="1470.0" y="900.4" font-size="21" fill="#14532D" text-anchor="middle" font-weight="bold">✓ 已完成（8 项）</text>
+  <rect x="1340.0" y="926.0" width="260.0" height="46.0" fill="#FEF3C7" stroke="#D97706" stroke-width="2" rx="8"/>
+  <text x="1470.0" y="956.4" font-size="21" fill="#92400E" text-anchor="middle" font-weight="bold">△ 部分完成（3 项）</text>
+  <rect x="1340.0" y="982.0" width="260.0" height="46.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" rx="8"/>
+  <text x="1470.0" y="1012.4" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">○ 未完成（5 项）</text>
+  <rect x="60.0" y="1272.0" width="1560.0" height="2.0" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="2" rx="0"/>
+  <rect x="60.0" y="1436.5" width="1560.0" height="3.0" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="2" rx="0"/>
+  <rect x="460.0" y="1556.0" width="760.0" height="58.0" fill="#CCFBF1" stroke="#0F766E" stroke-width="2" rx="8"/>
+  <text x="840.0" y="1592.9" font-size="22.5" fill="#115E59" text-anchor="middle" font-weight="bold">已开展工作｜身份识别与决策扩展（未计入原 16 项）</text>
+  <rect x="235.0" y="1648.0" width="620.0" height="54.0" fill="#E0E7FF" stroke="#4338CA" stroke-width="2" rx="8"/>
+  <text x="545.0" y="1682.5" font-size="21.5" fill="#312E81" text-anchor="middle" font-weight="bold">创新算法｜本轮新增两个实现与评测节点</text>
+  <rect x="50.0" y="1735.0" width="470.0" height="485.0" fill="#FFF7ED" stroke="#D97706" stroke-width="2" rx="8"/>
+  <rect x="570.0" y="1735.0" width="470.0" height="485.0" fill="#F0FDF4" stroke="#15803D" stroke-width="2" rx="8"/>
+  <rect x="1080.0" y="1735.0" width="520.0" height="485.0" fill="#FFF1F2" stroke="#BE123C" stroke-width="2" rx="8"/>
+  <rect x="60.0" y="2254.0" width="1560.0" height="2.0" fill="#E2E8F0" stroke="#E2E8F0" stroke-width="2" rx="0"/>
+  <text x="1620.0" y="66.0" font-size="34" fill="#0F172A" text-anchor="end">原申报软件任务树｜完成情况（截至 2026-12-17）</text>
+  <text x="1620.0" y="106.0" font-size="19" fill="#64748B" text-anchor="end">依据 2025 年申请书软件任务；按当前代码、测试与评测结果标注｜PC 端软件原型，非智能眼镜整机</text>
+  <text x="60.0" y="41.0" font-size="20" fill="#0F172A" text-anchor="start">已完成 8 · 部分完成 3 · 未完成 5（共 16 项）</text>
+  <text x="1470.0" y="837.0" font-size="20" fill="#0F172A" text-anchor="middle">状态图例</text>
+  <text x="60.0" y="1302.0" font-size="17" fill="#334155" text-anchor="start">判定口径（截至 2026-12-17，仅 PC 端软件原型）：已完成＝有可运行代码与验证证据；部分完成＝只实现替代或局部能力；未完成＝当前仓库未见实现。</text>
+  <text x="60.0" y="1334.0" font-size="17" fill="#92400E" text-anchor="start">部分完成说明：① PostgreSQL 多模态主库实际为 SQLite 单原型库；② Python/C++ 中间件仅有 Python 本地数据层；③ 量化与裁剪仅完成静态 INT8 量化，未做剪枝。</text>
+  <text x="60.0" y="1366.0" font-size="17" fill="#64748B" text-anchor="start">边界：本机 mTLS ≠ 眼镜/端云集成；22.7 分钟短稳 ≠ 原申报 24 h 达标；37.46 ms 为 PC 内部固定图时延，非摄像头端到端。</text>
+  <text x="60.0" y="1487.0" font-size="28" fill="#0F172A" text-anchor="start">2026-12-18 已开展｜身份识别与决策：协议扩展与创新算法</text>
+  <text x="60.0" y="1521.0" font-size="18" fill="#475569" text-anchor="start">已实现并完成一次性 AgeDB 探索｜新增工作不计入原树 16 项，不改旧状态、旧 LFW 主表或 AgeDB v1 数字。</text>
+  <text x="1620.0" y="1487.0" font-size="17.5" fill="#0F766E" text-anchor="end">挂接方式｜“身份识别与决策”父节点下新增已开展工作子分支</text>
+  <text x="1620.0" y="1521.0" font-size="17.5" fill="#475569" text-anchor="end">读法｜青色虚线＝新工作挂接；实线＝新子节点；边框色＝本轮判定</text>
+  <text x="1620.0" y="1576.0" font-size="16.5" fill="#0F766E" text-anchor="end">← 新工作子分支</text>
+  <text x="76.0" y="1784.0" font-size="22.5" fill="#9A3412" text-anchor="start">A1｜轨迹级多帧顺序证据</text>
+  <text x="76.0" y="1819.0" font-size="16.8" fill="#C2410C" text-anchor="start">预注册判定｜点门槛 GO；质量加权归因未过</text>
+  <text x="76.0" y="1867.0" font-size="17.0" fill="#172534" text-anchor="start">做法｜质量加权融合 + 过线停帧（≤4 帧）</text>
+  <text x="76.0" y="1897.2" font-size="17.0" fill="#172534" text-anchor="start">最终闭环 Top-1｜106/107 = 99.07%</text>
+  <text x="76.0" y="1927.4" font-size="17.0" fill="#172534" text-anchor="start">T-B2｜106/107；T-B4 等权｜107/107</text>
+  <text x="76.0" y="1957.6" font-size="17.0" fill="#172534" text-anchor="start">α=.05｜TAR 97.20% / FAR 2.83%</text>
+  <text x="76.0" y="1987.8" font-size="17.0" fill="#172534" text-anchor="start">T-B2｜TAR 96.26% / FAR 9.43%</text>
+  <text x="76.0" y="2018.0" font-size="17.0" fill="#172534" text-anchor="start">ΔTAR +0.93 pp [−1.87, +4.67]（含 0）</text>
+  <text x="76.0" y="2048.2" font-size="17.0" fill="#172534" text-anchor="start">ΔFAR −6.60 pp [−11.32, −1.89]</text>
+  <text x="76.0" y="2078.4" font-size="17.0" fill="#172534" text-anchor="start">均值 2.63 帧；T-B2 固定 2 帧</text>
+  <text x="76.0" y="2108.6" font-size="17.0" fill="#172534" text-anchor="start">等权消融｜TAR 97.20% / FAR 2.83%（同）</text>
+  <text x="76.0" y="2138.8" font-size="17.0" fill="#172534" text-anchor="start">判定｜点门槛 GO；质量加权归因未过</text>
+  <text x="76.0" y="2169.0" font-size="17.0" fill="#172534" text-anchor="start">结论｜多帧/停帧有信号，不能归因于权重</text>
+  <text x="596.0" y="1784.0" font-size="22.5" fill="#166534" text-anchor="start">A2｜AdaFace IR-50 冻结表征</text>
+  <text x="596.0" y="1819.0" font-size="16.8" fill="#15803D" text-anchor="start">预注册判定｜α=.05 双门 PASS（仅探索）</text>
+  <text x="596.0" y="1867.0" font-size="16.6" fill="#172534" text-anchor="start">做法｜换公开预训练、不微调；全量重注册</text>
+  <text x="596.0" y="1897.5" font-size="16.6" fill="#172534" text-anchor="start">阈值｜只在校准集重选；FP32 为主对比</text>
+  <text x="596.0" y="1928.0" font-size="16.6" fill="#172534" text-anchor="start">闭环 Top-1｜415/428 = 96.96%</text>
+  <text x="596.0" y="1958.5" font-size="16.6" fill="#172534" text-anchor="start">FP32 对照｜402/428 = 93.93%；p=.00117</text>
+  <text x="596.0" y="1989.0" font-size="16.6" fill="#172534" text-anchor="start">α=.05｜TAR 92.99% / FAR 3.77%</text>
+  <text x="596.0" y="2019.5" font-size="16.6" fill="#172534" text-anchor="start">FP32 同底座｜TAR 82.94% / FAR 5.90%</text>
+  <text x="596.0" y="2050.0" font-size="16.6" fill="#172534" text-anchor="start">ΔTAR +10.05 pp [6.78, 13.79]</text>
+  <text x="596.0" y="2080.5" font-size="16.6" fill="#172534" text-anchor="start">ΔFAR −2.12 pp [−4.95, +0.94]（含 0）</text>
+  <text x="596.0" y="2111.0" font-size="16.6" fill="#172534" text-anchor="start">α=.01 反向｜TAR 30.37% vs FP32 46.73%</text>
+  <text x="596.0" y="2141.5" font-size="16.6" fill="#172534" text-anchor="start">代价｜28.36 ms / 166.3 MiB；FP32 3.82 / 13.0</text>
+  <text x="596.0" y="2172.0" font-size="16.6" fill="#172534" text-anchor="start">判定｜α=.05 双门 PASS；严格点不占优</text>
+  <text x="596.0" y="2202.5" font-size="16.6" fill="#172534" text-anchor="start">边界｜探索性；不替换 LFW 主表或产品证明</text>
+  <text x="1116.0" y="1784.0" font-size="22.5" fill="#9F1239" text-anchor="start">P1｜协议扩展：归一化 + CRC</text>
+  <text x="1116.0" y="1819.0" font-size="16.8" fill="#BE123C" text-anchor="start">预注册判定｜FAR 降但 TAR 也降：未支持</text>
+  <text x="1116.0" y="1867.0" font-size="17.0" fill="#172534" text-anchor="start">做法｜参考人群 T-归一化 → 身份级 CRC</text>
+  <text x="1116.0" y="1897.2" font-size="17.0" fill="#172534" text-anchor="start">FP32 α=.05｜TAR 82.94% / FAR 5.90%</text>
+  <text x="1116.0" y="1927.4" font-size="17.0" fill="#172534" text-anchor="start">Raw-Empirical｜TAR 85.98% / FAR 8.96%</text>
+  <text x="1116.0" y="1957.6" font-size="17.0" fill="#172534" text-anchor="start">ΔTAR −3.04 pp [−5.61, −0.93]（&lt;0）</text>
+  <text x="1116.0" y="1987.8" font-size="17.0" fill="#172534" text-anchor="start">ΔFAR −3.07 pp [−5.66, −0.71]（同样&lt;0）</text>
+  <text x="1116.0" y="2018.0" font-size="17.0" fill="#172534" text-anchor="start">INT8｜TAR 84.81→79.67；FAR 8.25→4.48</text>
+  <text x="1116.0" y="2048.2" font-size="17.0" fill="#172534" text-anchor="start">校准期望风险上界≤.05；测试实测可超目标</text>
+  <text x="1116.0" y="2078.4" font-size="17.0" fill="#172534" text-anchor="start">α=.01｜FP32 TAR 82.01→46.73；FAR→0</text>
+  <text x="1116.0" y="2108.6" font-size="17.0" fill="#172534" text-anchor="start">Top-1｜归一化未改变任何查询的排序</text>
+  <text x="1116.0" y="2138.8" font-size="17.0" fill="#172534" text-anchor="start">判定｜FAR 降、TAR 也降：不是同风险更优</text>
+  <text x="1116.0" y="2169.0" font-size="17.0" fill="#172534" text-anchor="start">结论｜已实现并评测；未过门槛，保留负结果</text>
+  <text x="60.0" y="2292.0" font-size="18.2" fill="#334155" text-anchor="start">判定口径｜三条线均先预注册再跑；报计数/分母、点估计与配对区间；未过门槛保留负结果，不按测试集再调阈值或权重。</text>
+  <text x="60.0" y="2328.0" font-size="17.4" fill="#475569" text-anchor="start">边界｜AgeDB 测试集在旧 B0–B3 已使用，本轮只是一次探索；同人离线帧组不是连续视频；AdaFace 为公开镜像权重（SHA 已核），仅研究筛选。</text>
+  <text x="60.0" y="2364.0" font-size="17.4" fill="#475569" text-anchor="start">状态｜原树 16 项及完成/部分完成/未完成数量未改；P1/A1/A2 是新增工作节点，不并入旧数。证据与可复现命令见本轮报告。</text>
+<path id="work-parent-connector" d="M 1090,136 L 1090,130 Q 1090,122 1098,122 L 1642,122 Q 1650,122 1650,130 L 1650,1577 Q 1650,1585 1642,1585 L 1223,1585" fill="none" stroke="#0F766E" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="12,7" marker-end="url(#arrow-c2)"/>
+</svg>

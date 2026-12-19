@@ -1,0 +1,45 @@
+{
+  "accessed": "2026-12-18",
+  "note": "模型是公开规范与论文参数的约束抽象，不是手机或本项目蓝牙实测。",
+  "sources": [
+    {
+      "id": "bluetooth_core_6_1_ll",
+      "title": "Bluetooth Core Specification v6.1, Vol 6 Part B Link Layer Specification",
+      "publisher": "Bluetooth SIG",
+      "url": "https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core-61/out/en/low-energy-controller/link-layer-specification.html",
+      "tier": "b",
+      "confidence": "高（规范条款）；模型实现属于本脚本的透明抽象",
+      "facts": [
+        "LE uncoded 1M/2M PHYs, connection events, inter-frame spacing default 150 us",
+        "Data physical channel payload up to 251 octets; PDU header, preamble and CRC framing",
+        "connection interval range 7.5 ms to 4000 ms"
+      ]
+    },
+    {
+      "id": "bluetooth_core_6_1_att",
+      "title": "Bluetooth Core Specification v6.1, Vol 3 Part F Attribute Protocol",
+      "publisher": "Bluetooth SIG",
+      "url": "https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core-61/out/en/host/attribute-protocol--att-.html",
+      "tier": "b",
+      "confidence": "高（ATT notification opcode与handle）",
+      "facts": [
+        "ATT notification carries attribute opcode 1 octet and handle 2 octets; ATT value max is ATT_MTU-3"
+      ]
+    },
+    {
+      "id": "cai_2026_supplement",
+      "title": "Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing (Supplementary Material)",
+      "publisher": "Cai et al., CVPR 2026",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Cai_Color_When_It_CVPR_2026_supplemental.pdf",
+      "reused_archive_from": "hardware_power_simulation_20261218",
+      "archive_file": "outputs/hardware_power_simulation_20261218/sources/cai_2026_color_when_it_counts_supplement.pdf",
+      "sha256": "093f6ef27a489b133f4837420ca8dd06316d17de638d76f4b69eac8be1d87779",
+      "tier": "b",
+      "confidence": "高（只限论文如此报告的本项目外参照，不是本项目实测）",
+      "facts": [
+        "~50 KB grayscale frame, 224x224x3=150528-byte RGB frame as payload references",
+        "BLE-class radio active power ~10-20 mW; ideal ~1.4 Mbit/s LE 2M reference"
+      ]
+    }
+  ]
+}

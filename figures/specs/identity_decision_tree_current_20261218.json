@@ -1,0 +1,1367 @@
+{
+  "title": "原申报软件任务树｜截至 2026-12-18 的当前进展",
+  "canvas": {
+    "width": 1680,
+    "height": 3480
+  },
+  "style": {
+    "font_family": "Microsoft YaHei, Noto Sans SC, sans-serif",
+    "font_size": 22,
+    "bg_color": "#FFFFFF",
+    "palette": [
+      "#102A43",
+      "#64748B",
+      "#0F766E",
+      "#4338CA",
+      "#B45309",
+      "#BE123C",
+      "#5EEAD4",
+      "#A5B4FC",
+      "#FCD34D",
+      "#FDA4AF"
+    ]
+  },
+  "labels": [
+    {
+      "text": "原申报软件任务树｜截至 2026-12-18 的当前进展",
+      "x": 1620,
+      "y": 66,
+      "font_size": 34,
+      "color": "#0F172A",
+      "anchor": "end"
+    },
+    {
+      "text": "依据 2025 年申请书软件任务；按当前代码、测试与评测结果标注｜PC 端软件原型，非智能眼镜整机",
+      "x": 1620,
+      "y": 106,
+      "font_size": 19,
+      "color": "#64748B",
+      "anchor": "end"
+    },
+    {
+      "text": "已完成 8 · 部分完成 3 · 未完成 5（共 16 项）",
+      "x": 60,
+      "y": 41,
+      "font_size": 20,
+      "color": "#0F172A",
+      "anchor": "start"
+    },
+    {
+      "text": "状态图例",
+      "x": 1470,
+      "y": 837,
+      "font_size": 20,
+      "color": "#0F172A",
+      "anchor": "middle"
+    },
+    {
+      "text": "判定口径（截至 2026-12-17，仅 PC 端软件原型）：已完成＝有可运行代码与验证证据；部分完成＝只实现替代或局部能力；未完成＝当前仓库未见实现。",
+      "x": 60,
+      "y": 1302,
+      "font_size": 17,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "部分完成说明：① PostgreSQL 多模态主库实际为 SQLite 单原型库；② Python/C++ 中间件仅有 Python 本地数据层；③ 量化与裁剪仅完成静态 INT8 量化，未做剪枝。",
+      "x": 60,
+      "y": 1334,
+      "font_size": 17,
+      "color": "#92400E",
+      "anchor": "start"
+    },
+    {
+      "text": "边界：本机 mTLS ≠ 眼镜/端云集成；22.7 分钟短稳 ≠ 原申报 24 h 达标；37.46 ms 为 PC 内部固定图时延，非摄像头端到端。",
+      "x": 60,
+      "y": 1366,
+      "font_size": 17,
+      "color": "#64748B",
+      "anchor": "start"
+    },
+    {
+      "text": "2026-12-18 已开展｜身份识别与决策：协议扩展与创新算法",
+      "x": 60,
+      "y": 1487,
+      "font_size": 28,
+      "color": "#0F172A",
+      "anchor": "start"
+    },
+    {
+      "text": "已实现并完成一次性 AgeDB 探索｜新增工作不计入原树 16 项，不改旧状态、旧 LFW 主表或 AgeDB v1 数字。",
+      "x": 60,
+      "y": 1521,
+      "font_size": 18,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "挂接方式｜“身份识别与决策”父节点下新增已开展工作子分支",
+      "x": 1620,
+      "y": 1487,
+      "font_size": 17.5,
+      "color": "#0F766E",
+      "anchor": "end"
+    },
+    {
+      "text": "读法｜青色虚线＝新工作挂接；实线＝新子节点；边框色＝本轮判定",
+      "x": 1620,
+      "y": 1521,
+      "font_size": 17.5,
+      "color": "#475569",
+      "anchor": "end"
+    },
+    {
+      "text": "← 新工作子分支",
+      "x": 1620,
+      "y": 1576,
+      "font_size": 16.5,
+      "color": "#0F766E",
+      "anchor": "end"
+    },
+    {
+      "text": "A1｜轨迹级多帧顺序证据",
+      "x": 76,
+      "y": 1784,
+      "font_size": 22.5,
+      "color": "#9A3412",
+      "anchor": "start"
+    },
+    {
+      "text": "预注册判定｜点门槛 GO；质量加权归因未过",
+      "x": 76,
+      "y": 1819,
+      "font_size": 16.8,
+      "color": "#C2410C",
+      "anchor": "start"
+    },
+    {
+      "text": "做法｜质量加权融合 + 过线停帧（≤4 帧）",
+      "x": 76,
+      "y": 1867.0,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "最终闭环 Top-1｜106/107 = 99.07%",
+      "x": 76,
+      "y": 1897.2,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "T-B2｜106/107；T-B4 等权｜107/107",
+      "x": 76,
+      "y": 1927.4,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.05｜TAR 97.20% / FAR 2.83%",
+      "x": 76,
+      "y": 1957.6,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "T-B2｜TAR 96.26% / FAR 9.43%",
+      "x": 76,
+      "y": 1987.8,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔTAR +0.93 pp [−1.87, +4.67]（含 0）",
+      "x": 76,
+      "y": 2018.0,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔFAR −6.60 pp [−11.32, −1.89]",
+      "x": 76,
+      "y": 2048.2,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "均值 2.63 帧；T-B2 固定 2 帧",
+      "x": 76,
+      "y": 2078.4,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "等权消融｜TAR 97.20% / FAR 2.83%（同）",
+      "x": 76,
+      "y": 2108.6,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "判定｜点门槛 GO；质量加权归因未过",
+      "x": 76,
+      "y": 2138.8,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "结论｜多帧/停帧有信号，不能归因于权重",
+      "x": 76,
+      "y": 2169.0,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "A2｜AdaFace IR-50 冻结表征",
+      "x": 596,
+      "y": 1784,
+      "font_size": 22.5,
+      "color": "#166534",
+      "anchor": "start"
+    },
+    {
+      "text": "预注册判定｜α=.05 双门 PASS（仅探索）",
+      "x": 596,
+      "y": 1819,
+      "font_size": 16.8,
+      "color": "#15803D",
+      "anchor": "start"
+    },
+    {
+      "text": "做法｜换公开预训练、不微调；全量重注册",
+      "x": 596,
+      "y": 1867.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "阈值｜只在校准集重选；FP32 为主对比",
+      "x": 596,
+      "y": 1897.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "闭环 Top-1｜415/428 = 96.96%",
+      "x": 596,
+      "y": 1928.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "FP32 对照｜402/428 = 93.93%；p=.00117",
+      "x": 596,
+      "y": 1958.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.05｜TAR 92.99% / FAR 3.77%",
+      "x": 596,
+      "y": 1989.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "FP32 同底座｜TAR 82.94% / FAR 5.90%",
+      "x": 596,
+      "y": 2019.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔTAR +10.05 pp [6.78, 13.79]",
+      "x": 596,
+      "y": 2050.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔFAR −2.12 pp [−4.95, +0.94]（含 0）",
+      "x": 596,
+      "y": 2080.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.01 反向｜TAR 30.37% vs FP32 46.73%",
+      "x": 596,
+      "y": 2111.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "代价｜28.36 ms / 166.3 MiB；FP32 3.82 / 13.0",
+      "x": 596,
+      "y": 2141.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "判定｜α=.05 双门 PASS；严格点不占优",
+      "x": 596,
+      "y": 2172.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "边界｜探索性；不替换 LFW 主表或产品证明",
+      "x": 596,
+      "y": 2202.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "P1｜协议扩展：归一化 + CRC",
+      "x": 1116,
+      "y": 1784,
+      "font_size": 22.5,
+      "color": "#9F1239",
+      "anchor": "start"
+    },
+    {
+      "text": "预注册判定｜FAR 降但 TAR 也降：未支持",
+      "x": 1116,
+      "y": 1819,
+      "font_size": 16.8,
+      "color": "#BE123C",
+      "anchor": "start"
+    },
+    {
+      "text": "做法｜参考人群 T-归一化 → 身份级 CRC",
+      "x": 1116,
+      "y": 1867.0,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "FP32 α=.05｜TAR 82.94% / FAR 5.90%",
+      "x": 1116,
+      "y": 1897.2,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "Raw-Empirical｜TAR 85.98% / FAR 8.96%",
+      "x": 1116,
+      "y": 1927.4,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔTAR −3.04 pp [−5.61, −0.93]（<0）",
+      "x": 1116,
+      "y": 1957.6,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔFAR −3.07 pp [−5.66, −0.71]（同样<0）",
+      "x": 1116,
+      "y": 1987.8,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "INT8｜TAR 84.81→79.67；FAR 8.25→4.48",
+      "x": 1116,
+      "y": 2018.0,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "校准期望风险上界≤.05；测试实测可超目标",
+      "x": 1116,
+      "y": 2048.2,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.01｜FP32 TAR 82.01→46.73；FAR→0",
+      "x": 1116,
+      "y": 2078.4,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "Top-1｜归一化未改变任何查询的排序",
+      "x": 1116,
+      "y": 2108.6,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "判定｜FAR 降、TAR 也降：不是同风险更优",
+      "x": 1116,
+      "y": 2138.8,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "结论｜已实现并评测；未过门槛，保留负结果",
+      "x": 1116,
+      "y": 2169.0,
+      "font_size": 17.0,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "判定口径｜三条线均先预注册再跑；报计数/分母、点估计与配对区间；未过门槛保留负结果，不按测试集再调阈值或权重。",
+      "x": 60,
+      "y": 2292,
+      "font_size": 18.2,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "边界｜AgeDB 测试集在旧 B0–B3 已使用，本轮只是一次探索；同人离线帧组不是连续视频；AdaFace 为公开镜像权重（SHA 已核），仅研究筛选。",
+      "x": 60,
+      "y": 2328,
+      "font_size": 17.4,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "状态｜原树 16 项及完成/部分完成/未完成数量未改；P1/A1/A2 是新增工作节点，不并入旧数。证据与可复现命令见本轮报告。",
+      "x": 60,
+      "y": 2364,
+      "font_size": 17.4,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "2026-12-18 新增｜多模态动态加权融合：人脸 RGB + 声纹（CREMA-D 探索）",
+      "x": 60,
+      "y": 2508,
+      "font_size": 28,
+      "color": "#0F172A",
+      "anchor": "start"
+    },
+    {
+      "text": "真实双模态、预注册与留出评测已完成｜主判据 NOT_SUPPORTED｜M1 为新增探索，不计旧 16 项",
+      "x": 60,
+      "y": 2542,
+      "font_size": 18,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "挂接方式｜由上方“已开展工作”分支续接的 M1 探索",
+      "x": 1620,
+      "y": 2508,
+      "font_size": 17.5,
+      "color": "#0F766E",
+      "anchor": "end"
+    },
+    {
+      "text": "读法｜红色边框＝本轮负结果；旧树状态、旧数字、旧工作卡不变",
+      "x": 1620,
+      "y": 2542,
+      "font_size": 17.5,
+      "color": "#475569",
+      "anchor": "end"
+    },
+    {
+      "text": "M1｜人脸–声纹动态质量加权融合",
+      "x": 160,
+      "y": 2739,
+      "font_size": 22.5,
+      "color": "#9F1239",
+      "anchor": "start"
+    },
+    {
+      "text": "预注册判定｜NOT_SUPPORTED（TAR 无提升空间）",
+      "x": 160,
+      "y": 2774,
+      "font_size": 16.8,
+      "color": "#BE123C",
+      "anchor": "start"
+    },
+    {
+      "text": "范围｜仅人脸 RGB + 声纹；虹膜未做",
+      "x": 160,
+      "y": 2822.0,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "数据｜CREMA-D 91 人 / 7,442 段；MOBIO 未获许可",
+      "x": 160,
+      "y": 2851.2,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "划分｜校准 16 身份；测试 30 known / 29 unknown",
+      "x": 160,
+      "y": 2880.4,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "共同分析集｜2,358 known / 2,370 unknown",
+      "x": 160,
+      "y": 2909.6,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "方法｜冻结 MobileFaceNet + WeSpeaker；质量权重",
+      "x": 160,
+      "y": 2938.8,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.01 Top-1｜2,358/2,358 = 100%",
+      "x": 160,
+      "y": 2968.0,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.01 TAR｜2,358/2,358 = 100%",
+      "x": 160,
+      "y": 2997.2,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "α=.01 FAR｜127/2,370 = 5.36%",
+      "x": 160,
+      "y": 3026.4,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "对照 FAR｜人脸 9.16%；等权 / 固定 5.74%",
+      "x": 160,
+      "y": 3055.6,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "ΔTAR｜相对等权 / 固定 / 最佳单模态均 0",
+      "x": 160,
+      "y": 3084.8,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "C1 PASS；C2 FAIL；动态加权未获支持",
+      "x": 160,
+      "y": 3114.0,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "质量｜声纹 AUC=.669；人脸全对，AUC 无定义",
+      "x": 160,
+      "y": 3143.2,
+      "font_size": 16.8,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "边界与偏差｜不能写成动态加权成功",
+      "x": 1000,
+      "y": 2739,
+      "font_size": 22.5,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "证据登记｜探索性诊断，非 MOBIO 独立确认",
+      "x": 1000,
+      "y": 2774,
+      "font_size": 16.8,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "偏差｜首次阈值矩阵展平错误，整轮已作废",
+      "x": 1000,
+      "y": 2822.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "修正｜取每查询融合最高分后按同一预注册重跑",
+      "x": 1000,
+      "y": 2852.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "已看测试后重跑｜只能作探索性诊断",
+      "x": 1000,
+      "y": 2883.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "测试集｜人脸单模态 Top-1 已达 100%",
+      "x": 1000,
+      "y": 2913.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "阈值迁移｜校准 FAR=.01 → 测试动态 FAR 5.36%",
+      "x": 1000,
+      "y": 2944.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "诊断｜测试阈值 oracle：含人脸 4 法 FAR=0 / TAR=100%",
+      "x": 1000,
+      "y": 2974.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "事后 FAR｜动态−等权/固定 −0.38 pp，区间含 0",
+      "x": 1000,
+      "y": 3005.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "仅声纹驱动权重｜人脸质量模型只剩常数截距",
+      "x": 1000,
+      "y": 3035.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "边界｜CREMA-D 为表演语料；虹膜未做",
+      "x": 1000,
+      "y": 3066.0,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "状态｜原 16 项与上节 P1/A1/A2 状态不改",
+      "x": 1000,
+      "y": 3096.5,
+      "font_size": 16.6,
+      "color": "#172534",
+      "anchor": "start"
+    },
+    {
+      "text": "判定口径｜预注册先冻结；主判据未过如实保留。作废运行、偏差记录、审计与主图在报告中有完整出处。",
+      "x": 60,
+      "y": 3342,
+      "font_size": 18.0,
+      "color": "#334155",
+      "anchor": "start"
+    },
+    {
+      "text": "边界｜MOBIO EULA 受限；CREMA-D 是情绪表演语料；本轮不是原申报完整多模态达标，也不改旧 LFW / AgeDB 数字。",
+      "x": 60,
+      "y": 3378,
+      "font_size": 17.4,
+      "color": "#475569",
+      "anchor": "start"
+    },
+    {
+      "text": "状态｜M1 为新增已开展工作（探索性负结果），不并入原 16 项；旧树 8 完成 / 3 部分 / 5 未完成数量保持不变。",
+      "x": 60,
+      "y": 3414,
+      "font_size": 17.4,
+      "color": "#475569",
+      "anchor": "start"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "root",
+      "label": "软件\n与算法",
+      "x": 1470,
+      "y": 645,
+      "width": 240,
+      "height": 132,
+      "shape": "rounded",
+      "fill": "#102A43",
+      "stroke": "#0B1F33",
+      "text_color": "#FFFFFF",
+      "font_size": 31
+    },
+    {
+      "id": "branch_1",
+      "label": "身份识别与决策",
+      "x": 1090,
+      "y": 180,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#CCFBF1",
+      "stroke": "#0F766E",
+      "text_color": "#134E4A",
+      "font_size": 25,
+      "sublabel": "感知 → 比对 → 融合"
+    },
+    {
+      "id": "leaf_1_1",
+      "label": "✓ 已完成｜人脸检测",
+      "x": 370,
+      "y": 81,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_1_2",
+      "label": "✓ 已完成｜特征提取",
+      "x": 370,
+      "y": 147,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_1_3",
+      "label": "✓ 已完成｜相似度比对",
+      "x": 370,
+      "y": 213,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_1_4",
+      "label": "○ 未完成｜多模态动态加权融合",
+      "x": 370,
+      "y": 279,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "branch_2",
+      "label": "数据存储与记忆",
+      "x": 1090,
+      "y": 490,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#E0E7FF",
+      "stroke": "#4338CA",
+      "text_color": "#312E81",
+      "font_size": 25,
+      "sublabel": "主库、多模态与缓存"
+    },
+    {
+      "id": "leaf_2_1",
+      "label": "△ 部分完成｜PostgreSQL 多模态主库",
+      "x": 370,
+      "y": 391,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_2_2",
+      "label": "✓ 已完成｜512 维人脸特征",
+      "x": 370,
+      "y": 457,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_2_3",
+      "label": "○ 未完成｜虹膜纹理 / 声纹特征",
+      "x": 370,
+      "y": 523,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_2_4",
+      "label": "○ 未完成｜低频优先动态缓存",
+      "x": 370,
+      "y": 589,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "branch_3",
+      "label": "端侧应用与通信",
+      "x": 1090,
+      "y": 800,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#B45309",
+      "text_color": "#78350F",
+      "font_size": 25,
+      "sublabel": "端侧、云端与通信安全"
+    },
+    {
+      "id": "leaf_3_1",
+      "label": "○ 未完成｜Android / Linux 端侧程序",
+      "x": 370,
+      "y": 701,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_3_2",
+      "label": "△ 部分完成｜Python / C++ 数据中间件",
+      "x": 370,
+      "y": 767,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_3_3",
+      "label": "✓ 已完成｜TCP 双向认证通信",
+      "x": 370,
+      "y": 833,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_3_4",
+      "label": "✓ 已完成｜数据库查询 / 修改接口",
+      "x": 370,
+      "y": 899,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "branch_4",
+      "label": "质量验证与集成",
+      "x": 1090,
+      "y": 1110,
+      "width": 340,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#FFE4E6",
+      "stroke": "#BE123C",
+      "text_color": "#881337",
+      "font_size": 25,
+      "sublabel": "移植、测试与场景集成"
+    },
+    {
+      "id": "leaf_4_1",
+      "label": "△ 部分完成｜识别算法量化与裁剪",
+      "x": 370,
+      "y": 1011,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_4_2",
+      "label": "✓ 已完成｜检测→提取→比对接口",
+      "x": 370,
+      "y": 1077,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_4_3",
+      "label": "✓ 已完成｜准确率 / 实时性 / 稳定性测试",
+      "x": 370,
+      "y": 1143,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "leaf_4_4",
+      "label": "○ 未完成｜智能家居 / 安防集成",
+      "x": 370,
+      "y": 1209,
+      "width": 660,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "legend_done",
+      "label": "✓ 已完成（8 项）",
+      "x": 1470,
+      "y": 893,
+      "width": 260,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#DCFCE7",
+      "stroke": "#16A34A",
+      "text_color": "#14532D",
+      "font_size": 21
+    },
+    {
+      "id": "legend_partial",
+      "label": "△ 部分完成（3 项）",
+      "x": 1470,
+      "y": 949,
+      "width": 260,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#FEF3C7",
+      "stroke": "#D97706",
+      "text_color": "#92400E",
+      "font_size": 21
+    },
+    {
+      "id": "legend_todo",
+      "label": "○ 未完成（5 项）",
+      "x": 1470,
+      "y": 1005,
+      "width": 260,
+      "height": 46,
+      "shape": "rounded",
+      "fill": "#F1F5F9",
+      "stroke": "#94A3B8",
+      "text_color": "#475569",
+      "font_size": 21
+    },
+    {
+      "id": "footer_rule",
+      "label": "",
+      "x": 840,
+      "y": 1273,
+      "width": 1560,
+      "height": 2,
+      "shape": "rect",
+      "fill": "#CBD5E1",
+      "stroke": "#CBD5E1"
+    },
+    {
+      "id": "work_separator",
+      "label": "",
+      "x": 840,
+      "y": 1438,
+      "width": 1560,
+      "height": 3,
+      "shape": "rect",
+      "fill": "#CBD5E1",
+      "stroke": "#CBD5E1"
+    },
+    {
+      "id": "work_branch",
+      "label": "已开展工作｜身份识别与决策扩展（未计入原 16 项）",
+      "x": 840,
+      "y": 1585,
+      "width": 760,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#CCFBF1",
+      "stroke": "#0F766E",
+      "text_color": "#115E59",
+      "font_size": 22.5
+    },
+    {
+      "id": "innovation_node",
+      "label": "创新算法｜本轮新增两个实现与评测节点",
+      "x": 545,
+      "y": 1675,
+      "width": 620,
+      "height": 54,
+      "shape": "rounded",
+      "fill": "#E0E7FF",
+      "stroke": "#4338CA",
+      "text_color": "#312E81",
+      "font_size": 21.5
+    },
+    {
+      "id": "a1_card",
+      "label": "",
+      "x": 285,
+      "y": 1977.5,
+      "width": 470,
+      "height": 485,
+      "shape": "rounded",
+      "fill": "#FFF7ED",
+      "stroke": "#D97706"
+    },
+    {
+      "id": "a2_card",
+      "label": "",
+      "x": 805,
+      "y": 1977.5,
+      "width": 470,
+      "height": 485,
+      "shape": "rounded",
+      "fill": "#F0FDF4",
+      "stroke": "#15803D"
+    },
+    {
+      "id": "protocol_card",
+      "label": "",
+      "x": 1340,
+      "y": 1977.5,
+      "width": 520,
+      "height": 485,
+      "shape": "rounded",
+      "fill": "#FFF1F2",
+      "stroke": "#BE123C"
+    },
+    {
+      "id": "work_footer_rule",
+      "label": "",
+      "x": 840,
+      "y": 2255,
+      "width": 1560,
+      "height": 2,
+      "shape": "rect",
+      "fill": "#E2E8F0",
+      "stroke": "#E2E8F0"
+    },
+    {
+      "id": "m1_separator",
+      "label": "",
+      "x": 840,
+      "y": 2465,
+      "width": 1560,
+      "height": 3,
+      "shape": "rounded",
+      "fill": "#CBD5E1",
+      "stroke": "#CBD5E1"
+    },
+    {
+      "id": "m1_branch",
+      "label": "已开展工作｜M1 人脸–声纹动态质量加权融合（新增探索）",
+      "x": 840,
+      "y": 2600,
+      "width": 760,
+      "height": 58,
+      "shape": "rounded",
+      "fill": "#CCFBF1",
+      "stroke": "#0F766E",
+      "text_color": "#115E59",
+      "font_size": 22.0
+    },
+    {
+      "id": "m1_main_card",
+      "label": "",
+      "x": 510,
+      "y": 2970.0,
+      "width": 780,
+      "height": 560,
+      "shape": "rounded",
+      "fill": "#FFF1F2",
+      "stroke": "#BE123C"
+    },
+    {
+      "id": "m1_side_card",
+      "label": "",
+      "x": 1230,
+      "y": 2970.0,
+      "width": 600,
+      "height": 560,
+      "shape": "rounded",
+      "fill": "#F8FAFC",
+      "stroke": "#64748B"
+    },
+    {
+      "id": "m1_footer_rule",
+      "label": "",
+      "x": 840,
+      "y": 3305,
+      "width": 1560,
+      "height": 2,
+      "shape": "rounded",
+      "fill": "#E2E8F0",
+      "stroke": "#E2E8F0"
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "to": "branch_1",
+      "color": "#0F766E",
+      "thickness": 3
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_1",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_2",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_3",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_1",
+      "to": "leaf_1_4",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "root",
+      "to": "branch_2",
+      "color": "#4338CA",
+      "thickness": 3
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_1",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_2",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_3",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_2",
+      "to": "leaf_2_4",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "root",
+      "to": "branch_3",
+      "color": "#B45309",
+      "thickness": 3
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_1",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_2",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_3",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_3",
+      "to": "leaf_3_4",
+      "color": "#B45309",
+      "thickness": 2.4
+    },
+    {
+      "from": "root",
+      "to": "branch_4",
+      "color": "#BE123C",
+      "thickness": 3
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_1",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_2",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_3",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "branch_4",
+      "to": "leaf_4_4",
+      "color": "#BE123C",
+      "thickness": 2.4
+    },
+    {
+      "from": "work_branch",
+      "to": "protocol_card",
+      "color": "#0F766E",
+      "thickness": 2.4
+    },
+    {
+      "from": "work_branch",
+      "to": "innovation_node",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "innovation_node",
+      "to": "a1_card",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "innovation_node",
+      "to": "a2_card",
+      "color": "#4338CA",
+      "thickness": 2.4
+    },
+    {
+      "from": "m1_branch",
+      "to": "m1_main_card",
+      "color": "#BE123C",
+      "thickness": 2.2
+    },
+    {
+      "from": "m1_branch",
+      "to": "m1_side_card",
+      "color": "#64748B",
+      "thickness": 2.2
+    }
+  ],
+  "groups": [
+    {
+      "node_ids": [
+        "legend_done",
+        "legend_partial",
+        "legend_todo"
+      ],
+      "fill": "#F8FAFC",
+      "stroke": "#CBD5E1",
+      "padding": 20
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "issues": [],
+  "n_conditions": 32,
+  "stored_images": 19520,
+  "stored_images_expected": 19520,
+  "equal_checks": 770,
+  "checked_groups": {
+    "clean": 1,
+    "auto": 25,
+    "locked": 6
+  },
+  "policy_records_checked": 54,
+  "policy_targets_unique": 31,
+  "clean_exact_bytes_vs_lfw_decode": true,
+  "smoke": false,
+  "method": "all file hashes/shapes/keys; fixed 4 rows per condition recomputed from raw parquet; all clean rows exact; all policy equations and aliases checked"
+}

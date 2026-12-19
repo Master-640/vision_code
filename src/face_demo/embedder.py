@@ -15,7 +15,7 @@ class FaceEmbedder:
     def __init__(self, model_path: Path | str | None = None) -> None:
         self.model_path = Path(model_path) if model_path is not None else EMB_MODEL
         if not self.model_path.exists():
-            raise FileNotFoundError(f"特征模型缺失: {self.model_path}\n请先运行 scripts/download_assets.py")
+            raise FileNotFoundError(f"特征模型缺失: {self.model_path}\n请先运行 src/scripts/download_assets.py")
         self._sess = ort.InferenceSession(
             str(self.model_path), providers=["CPUExecutionProvider"])
         self._input_name = self._sess.get_inputs()[0].name

@@ -3,7 +3,7 @@
 The resolver never changes the face embedding model. It uses two observable
 signals from the closed-set similarity vector: the best similarity and the gap
 to the second-best candidate. Calibration is a small JSON artefact produced by
-``scripts/study_reliability.py`` on a person-disjoint calibration split.
+``src/scripts/study_reliability.py`` on a person-disjoint calibration split.
 """
 
 from __future__ import annotations

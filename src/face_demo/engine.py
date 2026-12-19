@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import numpy as np
 
@@ -13,6 +14,9 @@ from .detector import FaceDetector
 from .embedder import FaceEmbedder
 from .registry import FaceRegistry
 from .resolver import Decision, ReliabilityCalibration, ReliabilityResolver
+
+if TYPE_CHECKING:
+    from .hardware_port import InferenceBackend
 
 
 @dataclass(frozen=True)
@@ -26,9 +30,16 @@ class GlassIDEngine:
     """Perception -> prototype vault -> reliability resolver -> decision."""
 
     def __init__(self, db_path: Path = DB_PATH,
-                 calibration: ReliabilityCalibration | None = None) -> None:
-        self.detector = FaceDetector()
-        self.embedder = FaceEmbedder()
+                 calibration: ReliabilityCalibration | None = None,
+                 backend: InferenceBackend | None = None) -> None:
+        if backend is not None:
+            if not callable(getattr(backend, "detect", None)) or not callable(getattr(backend, "embed", None)):
+                raise TypeError("backend must provide callable detect() and embed()")
+            self.detector = backend
+            self.embedder = backend
+        else:
+            self.detector = FaceDetector()
+            self.embedder = FaceEmbedder()
         self.registry = FaceRegistry(db_path)
         self.resolver = ReliabilityResolver(self.registry, calibration)
 

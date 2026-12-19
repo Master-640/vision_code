@@ -1,0 +1,10 @@
+{
+  "P1_fp32_supported": false,
+  "P1_int8_supported": false,
+  "A1_fp32_GO": true,
+  "A1_fp32_quality_weight_supported": false,
+  "A1_int8_GO": true,
+  "A2_H2a": true,
+  "A2_H2b": true,
+  "A2_overall": true
+}

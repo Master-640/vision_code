@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated report and this repository."
+title: "GlassID：面向智能眼镜场景的可靠性感知人脸身份解析架构"
+type: software
+repository-code: "https://github.com/Master-640/vision_code"
+authors:
+  - family-names: Liu
+    given-names: Ruihan
+    affiliation: Southern University of Science and Technology
+version: 0.1.0
+date-released: 2026-12-19
+keywords:
+  - face recognition
+  - open-set identification
+  - reliable decision
+  - reproducibility
+preferred-citation:
+  type: report
+  title: "GlassID：面向智能眼镜场景的可靠性感知人脸身份解析架构"
+  authors:
+    - family-names: Liu
+      given-names: Ruihan
+      affiliation: Southern University of Science and Technology
+  year: 2026

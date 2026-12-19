@@ -1,0 +1,30 @@
+{
+    "checked_at":  "2026-12-18T22:18:28.6152417+08:00",
+    "boot_time_before_local":  "2026-12-11T22:06:22+08:00",
+    "boot_time_after_local":  "2026-12-18T22:06:35+08:00",
+    "wsl_status_exit":  0,
+    "wsl_status_text":  "默认分发: Ubuntu\r\n默认版本: 2",
+    "wsl_version_text":  "WSL 版本: 3.0.5.0\r\n内核版本: 6.18.58.1-1\r\nWSLg 版本: 1.0.79\r\nMSRDC 版本: 1.2.7391\r\nDirect3D 版本: 1.611.1-81528511\r\nDXCore 版本: 10.0.26100.1-240331-1435.ge-release\r\nWindows 版本: 10.0.26300.10251",
+    "wsl_distro_list_text":  "NAME      STATE           VERSION\r\n* Ubuntu    Running         2",
+    "services":  [
+                     {
+                         "name":  "hns",
+                         "status":  "Running",
+                         "start_type":  "Manual"
+                     },
+                     {
+                         "name":  "vmcompute",
+                         "status":  "Running",
+                         "start_type":  "Manual"
+                     },
+                     {
+                         "name":  "WSLService",
+                         "status":  "Running",
+                         "start_type":  "Automatic"
+                     }
+                 ],
+    "cbs_reboot_pending":  false,
+    "windows_update_reboot_required":  false,
+    "rootfs_sha256":  "8251e27ffff381a4af5f41dcb94d867de3e0d9774a9241908ab34555d99315ea",
+    "staging_sha256":  "7bfe9cd762c7f11105d13af8ef4d7313d6635b2a2d414fb2ea61b9fcaf906138"
+}

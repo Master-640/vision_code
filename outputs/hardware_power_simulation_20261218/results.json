@@ -1,0 +1,305 @@
+{
+  "status": "finished",
+  "created": "2026-12-18T12:36:53+08:00",
+  "finished": "2026-12-18T12:36:53+08:00",
+  "prereg": "docs/prereg_hardware_power_simulation_20261218.md",
+  "prereg_sha256": "07d0e54734ffa2875841f13febd8743ddf12ebd062382f3497ca385cd5feb8c2",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy_used": false
+  },
+  "inputs": {
+    "batteries": {
+      "CR2032": {
+        "nominal_v": 3.0,
+        "capacity_mah": 235.0
+      },
+      "CR2450": {
+        "nominal_v": 3.0,
+        "capacity_mah": 620.0
+      }
+    },
+    "target_hours": [
+      24,
+      1000
+    ],
+    "derating_phi": [
+      1.0,
+      0.8,
+      0.6
+    ],
+    "idle_mw_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "frame_counts": [
+      1,
+      2
+    ],
+    "camera_mw": [
+      46.0,
+      182.0
+    ],
+    "ble_mw": [
+      10.0,
+      20.0
+    ],
+    "payload_bytes": [
+      50000,
+      150528
+    ],
+    "ble_bit_rate": 1400000.0,
+    "frame_rate": 30.0,
+    "wake_reference_mw": 2.0,
+    "peak_voc": [
+      3.0,
+      2.9
+    ],
+    "peak_series_r_ohm": 10.0,
+    "vmin_v": 2.0,
+    "break_even_n": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "headroom_n": [
+      10,
+      100,
+      1000
+    ]
+  },
+  "headline": {
+    "battery_energy_j": {
+      "CR2032": 2538.0,
+      "CR2450": 6696.0
+    },
+    "average_power_budget_mw": {
+      "CR2032": {
+        "24": 29.375,
+        "1000": 0.705
+      },
+      "CR2450": {
+        "24": 77.5,
+        "1000": 1.86
+      }
+    },
+    "phi1_budget_mw": {
+      "1.0": {
+        "CR2032": {
+          "24": 29.375,
+          "1000": 0.705
+        },
+        "CR2450": {
+          "24": 77.5,
+          "1000": 1.86
+        }
+      },
+      "0.8": {
+        "CR2032": {
+          "24": 23.5,
+          "1000": 0.5640000000000001
+        },
+        "CR2450": {
+          "24": 62.0,
+          "1000": 1.488
+        }
+      },
+      "0.6": {
+        "CR2032": {
+          "24": 17.625,
+          "1000": 0.423
+        },
+        "CR2450": {
+          "24": 46.5,
+          "1000": 1.116
+        }
+      }
+    },
+    "offload_event_energy_mj": {
+      "min": 4.39047619047619,
+      "max": 46.53973333333333,
+      "min_case": {
+        "n_frames": 1,
+        "camera_mw": 46.0,
+        "ble_mw": 10.0,
+        "payload_bytes": 50000,
+        "camera_energy_mj": 1.5333333333333334,
+        "ble_time_s": 0.2857142857142857,
+        "ble_energy_mj": 2.857142857142857,
+        "event_energy_mj": 4.39047619047619
+      },
+      "max_case": {
+        "n_frames": 2,
+        "camera_mw": 182.0,
+        "ble_mw": 20.0,
+        "payload_bytes": 150528,
+        "camera_energy_mj": 12.133333333333333,
+        "ble_time_s": 1.72032,
+        "ble_energy_mj": 34.406400000000005,
+        "event_energy_mj": 46.53973333333333
+      }
+    },
+    "max_events_per_day_zero_idle_phi1": {
+      "CR2032": {
+        "24": {
+          "offload_min": 578069,
+          "offload_max": 54534
+        },
+        "1000": {
+          "offload_min": 13873,
+          "offload_max": 1308
+        }
+      },
+      "CR2450": {
+        "24": {
+          "offload_min": 1525119,
+          "offload_max": 143877
+        },
+        "1000": {
+          "offload_min": 36602,
+          "offload_max": 3453
+        }
+      }
+    },
+    "break_even_event_energy_mj_zero_idle_phi1": {
+      "CR2032": {
+        "24": {
+          "1": 2538000.0,
+          "10": 253800.0,
+          "100": 25380.0,
+          "1000": 2538.0
+        },
+        "1000": {
+          "1": 60912.0,
+          "10": 6091.2,
+          "100": 609.12,
+          "1000": 60.912
+        }
+      },
+      "CR2450": {
+        "24": {
+          "1": 6696000.0,
+          "10": 669600.0,
+          "100": 66960.0,
+          "1000": 6696.0
+        },
+        "1000": {
+          "1": 160704.0,
+          "10": 16070.4,
+          "100": 1607.04,
+          "1000": 160.704
+        }
+      }
+    },
+    "peak_screen_fresh_CR2032": {
+      "pmax_at_cutoff_mw_voc3": 200.0,
+      "pmax_at_cutoff_mw_voc2p9": 180.0,
+      "loads": [
+        {
+          "load_name": "BLE_low",
+          "p_mw": 10.0,
+          "voc_v": 3.0,
+          "terminal_voltage_v": 2.966287829861518,
+          "direct_supply_feasible": true,
+          "max_series_r_ohm": 200.0
+        },
+        {
+          "load_name": "BLE_high",
+          "p_mw": 20.0,
+          "voc_v": 3.0,
+          "terminal_voltage_v": 2.9317821063276353,
+          "direct_supply_feasible": true,
+          "max_series_r_ohm": 100.0
+        },
+        {
+          "load_name": "camera_FHD",
+          "p_mw": 46.0,
+          "voc_v": 3.0,
+          "terminal_voltage_v": 2.837908816025965,
+          "direct_supply_feasible": true,
+          "max_series_r_ohm": 43.47826086956522
+        },
+        {
+          "load_name": "camera_12MP",
+          "p_mw": 182.0,
+          "voc_v": 3.0,
+          "terminal_voltage_v": 2.1557438524302004,
+          "direct_supply_feasible": true,
+          "max_series_r_ohm": 10.989010989010989
+        },
+        {
+          "load_name": "AR1_class_stress",
+          "p_mw": 1000.0,
+          "voc_v": 3.0,
+          "terminal_voltage_v": null,
+          "direct_supply_feasible": false,
+          "max_series_r_ohm": 2.0
+        }
+      ]
+    },
+    "always_on_reference_2mw": {
+      "CR2032": {
+        "24": {
+          "budget_mw": 29.375,
+          "ratio": 0.06808510638297872,
+          "exceeds_budget": false
+        },
+        "1000": {
+          "budget_mw": 0.705,
+          "ratio": 2.8368794326241136,
+          "exceeds_budget": true
+        }
+      },
+      "CR2450": {
+        "24": {
+          "budget_mw": 77.5,
+          "ratio": 0.025806451612903226,
+          "exceeds_budget": false
+        },
+        "1000": {
+          "budget_mw": 1.86,
+          "ratio": 1.075268817204301,
+          "exceeds_budget": true
+        }
+      }
+    }
+  },
+  "validation": {
+    "periodic_runtime_cases": [
+      {
+        "battery": "CR2032",
+        "idle_mw": 0.2,
+        "event_j": 0.02,
+        "events_per_day": 100,
+        "predicted_runtime_days": 131.63888888888889,
+        "simulated_runtime_days": 131.63888888890344,
+        "relative_error": 1.105441967126412e-13
+      },
+      {
+        "battery": "CR2450",
+        "idle_mw": 0.5,
+        "event_j": 0.01,
+        "events_per_day": 20,
+        "predicted_runtime_days": 154.28564814814814,
+        "simulated_runtime_days": 154.28564814814393,
+        "relative_error": 2.7247424967820376e-14
+      }
+    ]
+  },
+  "limitations": [
+    "不是实物测量；不是电化学、电路级、热或成像仿真。",
+    "典型容量是21°C、指定低负载下的典型值，不是保证值；phi<1只是折减压力场景。",
+    "峰值筛查只用CR2032新鲜起始IR约10Ω；IR随放电上升，模型未给出全寿命轨迹。",
+    "BLE只计有效载荷的理想传输，忽略连接、重传、唤醒、主控和手机/云端能耗。",
+    "AR1 Gen 1无公开实测推理功耗；1W只作平台级压力参照，不是AR1负载实测。",
+    "屏幕、音频、镜头执行器、传感器、MCU、PMIC与转换损耗不在该能量账本内。"
+  ]
+}

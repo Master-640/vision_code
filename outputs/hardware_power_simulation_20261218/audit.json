@@ -1,0 +1,140 @@
+{
+  "checks_total": 33,
+  "checks_passed": 33,
+  "failed": [],
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "prereg exists",
+      "pass": true
+    },
+    {
+      "name": "prereg sha256 matches result",
+      "pass": true
+    },
+    {
+      "name": "status finished",
+      "pass": true
+    },
+    {
+      "name": "all result numbers finite",
+      "pass": true
+    },
+    {
+      "name": "all table row counts",
+      "pass": true
+    },
+    {
+      "name": "archived source hashes match register",
+      "pass": true
+    },
+    {
+      "name": "source register has eight entries",
+      "pass": true
+    },
+    {
+      "name": "known energies 2538 J / 6696 J",
+      "pass": true
+    },
+    {
+      "name": "headline power ceilings match",
+      "pass": true
+    },
+    {
+      "name": "all 12 budget rows recompute",
+      "pass": true
+    },
+    {
+      "name": "offload event extrema independent formula",
+      "pass": true
+    },
+    {
+      "name": "offload event extrema equal headline",
+      "pass": true
+    },
+    {
+      "name": "event extrema each occur once",
+      "pass": true
+    },
+    {
+      "name": "all 16 event rows recompute",
+      "pass": true
+    },
+    {
+      "name": "all 192 envelope rows recompute",
+      "pass": true
+    },
+    {
+      "name": "known zero-idle event ceilings",
+      "pass": true
+    },
+    {
+      "name": "any idle >= budget gives zero events",
+      "pass": true
+    },
+    {
+      "name": "envelope nonincreasing with idle",
+      "pass": true
+    },
+    {
+      "name": "low event-energy case has >= event ceiling",
+      "pass": true
+    },
+    {
+      "name": "all 48 break-even rows recompute",
+      "pass": true
+    },
+    {
+      "name": "CR2032 1000h 100/day allows 609.12 mJ",
+      "pass": true
+    },
+    {
+      "name": "all 72 idle-headroom rows recompute",
+      "pass": true
+    },
+    {
+      "name": "CR2032 1000h 100/day offload idle headroom",
+      "pass": true
+    },
+    {
+      "name": "wake thresholds recompute",
+      "pass": true
+    },
+    {
+      "name": "2 mW exceeds both 1000h budgets",
+      "pass": true
+    },
+    {
+      "name": "2 mW fits both 24h budgets",
+      "pass": true
+    },
+    {
+      "name": "all 10 peak rows recompute",
+      "pass": true
+    },
+    {
+      "name": "fresh 2032 Pmax at 2V is 200 mW",
+      "pass": true
+    },
+    {
+      "name": "1 W direct supply infeasible at both OCV",
+      "pass": true
+    },
+    {
+      "name": "182 mW feasible fresh but not at OCV 2.9 V",
+      "pass": true
+    },
+    {
+      "name": "two periodic validation cases",
+      "pass": true
+    },
+    {
+      "name": "simulation relative errors <1e-9",
+      "pass": true
+    },
+    {
+      "name": "validation uses both cells",
+      "pass": true
+    }
+  ]
+}

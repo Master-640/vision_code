@@ -1,0 +1,68 @@
+{
+  "schema": "glassid.arm64_environment.v1",
+  "recorded": "2026-12-19T08:40:05+00:00",
+  "machine": "aarch64",
+  "uname_machine": "aarch64",
+  "system": "Linux",
+  "release": "6.18.58.1-microsoft-standard-WSL2",
+  "os_release": {
+    "PRETTY_NAME": "Ubuntu 24.04.3 LTS",
+    "NAME": "Ubuntu",
+    "VERSION_ID": "24.04",
+    "VERSION": "24.04.3 LTS (Noble Numbat)",
+    "VERSION_CODENAME": "noble",
+    "ID": "ubuntu",
+    "ID_LIKE": "debian",
+    "HOME_URL": "https://www.ubuntu.com/",
+    "SUPPORT_URL": "https://help.ubuntu.com/",
+    "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+    "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+    "UBUNTU_CODENAME": "noble",
+    "LOGO": "ubuntu-logo"
+  },
+  "python": "3.12.3",
+  "python_executable": "/opt/glassid-venv/bin/python",
+  "packages": {
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "onnxruntime": "1.29.0"
+  },
+  "onnxruntime_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "elf_files": [
+    {
+      "path": "/opt/glassid-venv/bin/python",
+      "resolved": "/usr/bin/python3.12",
+      "sha256": "77832184a9edb53ff4ad1610b22239791a593307586fce3594daaf748f74ad66",
+      "elf_type": 2,
+      "e_machine": 183,
+      "elf_machine": "AArch64"
+    },
+    {
+      "path": "/opt/glassid-venv/lib/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-aarch64-linux-gnu.so",
+      "resolved": "/opt/glassid-venv/lib/python3.12/site-packages/numpy/_core/_multiarray_umath.cpython-312-aarch64-linux-gnu.so",
+      "sha256": "3347020b8080190eca489ada679fd60306e54647ab4f0c8dac9165e4814b5740",
+      "elf_type": 3,
+      "e_machine": 183,
+      "elf_machine": "AArch64"
+    },
+    {
+      "path": "/opt/glassid-venv/lib/python3.12/site-packages/cv2/cv2.abi3.so",
+      "resolved": "/opt/glassid-venv/lib/python3.12/site-packages/cv2/cv2.abi3.so",
+      "sha256": "c5ab083267c71df015baf755150c9cf8e85fabf7e1f2a4c6ef4b06a1ae8a26a5",
+      "elf_type": 3,
+      "e_machine": 183,
+      "elf_machine": "AArch64"
+    },
+    {
+      "path": "/opt/glassid-venv/lib/python3.12/site-packages/onnxruntime/capi/onnxruntime_pybind11_state.cpython-312-aarch64-linux-gnu.so",
+      "resolved": "/opt/glassid-venv/lib/python3.12/site-packages/onnxruntime/capi/onnxruntime_pybind11_state.cpython-312-aarch64-linux-gnu.so",
+      "sha256": "03c666fb98294529206d599f602c6786f2ee2503462c4cceaa4a9e4033119499",
+      "elf_type": 3,
+      "e_machine": 183,
+      "elf_machine": "AArch64"
+    }
+  ]
+}

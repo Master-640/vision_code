@@ -1,0 +1,270 @@
+{
+  "study": "experience-oriented low-frequency dynamic cache (trace-driven prototype)",
+  "prereg_sha256": "6cf8df485e38077a21f63489d722a42e24ab9f71fd76adf4ad1e33ceb2d70b9d",
+  "parameters": {
+    "capacity": 8,
+    "window": 512,
+    "min_count": 2,
+    "zipf_exponent": 1.1,
+    "seed": 20261218
+  },
+  "dataset": {
+    "dataset_id": "experience_cache_synthetic_v1",
+    "seed": 20261218,
+    "n_identities": 48,
+    "n_requests": 3016,
+    "recurring_draws": 3000,
+    "transient_identities": 16,
+    "zipf_exponent": 1.1,
+    "generation": "32 recurring identities sampled iid; 16 one-off identities inserted once at random positions",
+    "groups_by_identity_number": {
+      "high": "id_01..id_08",
+      "mid": "id_09..id_24",
+      "low": "id_25..id_32",
+      "transient": "id_33..id_48"
+    },
+    "observed_counts": {
+      "id_01": 827,
+      "id_02": 377,
+      "id_03": 245,
+      "id_04": 204,
+      "id_05": 163,
+      "id_06": 130,
+      "id_07": 101,
+      "id_08": 105,
+      "id_09": 64,
+      "id_10": 73,
+      "id_11": 62,
+      "id_12": 62,
+      "id_13": 47,
+      "id_14": 42,
+      "id_15": 33,
+      "id_16": 25,
+      "id_17": 34,
+      "id_18": 36,
+      "id_19": 31,
+      "id_20": 34,
+      "id_21": 31,
+      "id_22": 28,
+      "id_23": 27,
+      "id_24": 34,
+      "id_25": 25,
+      "id_26": 24,
+      "id_27": 31,
+      "id_28": 20,
+      "id_29": 25,
+      "id_30": 23,
+      "id_31": 24,
+      "id_32": 13,
+      "id_33": 1,
+      "id_34": 1,
+      "id_35": 1,
+      "id_36": 1,
+      "id_37": 1,
+      "id_38": 1,
+      "id_39": 1,
+      "id_40": 1,
+      "id_41": 1,
+      "id_42": 1,
+      "id_43": 1,
+      "id_44": 1,
+      "id_45": 1,
+      "id_46": 1,
+      "id_47": 1,
+      "id_48": 1
+    },
+    "prototype_source": "first 48 sorted G153 known identities; mean of first two embeddings, L2 normalized; names anonymised",
+    "note": "Synthetic access sequence; prototypes are real frozen MobileFaceNet embeddings. Not real user activity.",
+    "files": {
+      "requests.csv": "be4c081a72ae81bbf4b5bddc2f3100fa965509bdd714f6ad86eea1a74cc6c873",
+      "prototypes.npz": "bb15e5da64712a6b8330d1dd33c369998296d995c8ef1af6ed3afe4bb567a658"
+    }
+  },
+  "metrics": {
+    "none": {
+      "requests": 3016,
+      "hits": 0,
+      "hit_rate": 0.0,
+      "by_group": {
+        "high": {
+          "hits": 0,
+          "requests": 2152,
+          "hit_rate": 0.0
+        },
+        "mid": {
+          "hits": 0,
+          "requests": 663,
+          "hit_rate": 0.0
+        },
+        "low": {
+          "hits": 0,
+          "requests": 185,
+          "hit_rate": 0.0
+        },
+        "transient": {
+          "hits": 0,
+          "requests": 16,
+          "hit_rate": 0.0
+        }
+      },
+      "max_cache_size": 0
+    },
+    "lru": {
+      "requests": 3016,
+      "hits": 1727,
+      "hit_rate": 0.5726127320954907,
+      "by_group": {
+        "high": {
+          "hits": 1582,
+          "requests": 2152,
+          "hit_rate": 0.7351301115241635
+        },
+        "mid": {
+          "hits": 120,
+          "requests": 663,
+          "hit_rate": 0.18099547511312217
+        },
+        "low": {
+          "hits": 25,
+          "requests": 185,
+          "hit_rate": 0.13513513513513514
+        },
+        "transient": {
+          "hits": 0,
+          "requests": 16,
+          "hit_rate": 0.0
+        }
+      },
+      "max_cache_size": 8
+    },
+    "lfu": {
+      "requests": 3016,
+      "hits": 2127,
+      "hit_rate": 0.705238726790451,
+      "by_group": {
+        "high": {
+          "hits": 2105,
+          "requests": 2152,
+          "hit_rate": 0.9781598513011153
+        },
+        "mid": {
+          "hits": 19,
+          "requests": 663,
+          "hit_rate": 0.02865761689291101
+        },
+        "low": {
+          "hits": 3,
+          "requests": 185,
+          "hit_rate": 0.016216216216216217
+        },
+        "transient": {
+          "hits": 0,
+          "requests": 16,
+          "hit_rate": 0.0
+        }
+      },
+      "max_cache_size": 8
+    },
+    "low_frequency": {
+      "requests": 3016,
+      "hits": 153,
+      "hit_rate": 0.05072944297082228,
+      "by_group": {
+        "high": {
+          "hits": 24,
+          "requests": 2152,
+          "hit_rate": 0.011152416356877323
+        },
+        "mid": {
+          "hits": 72,
+          "requests": 663,
+          "hit_rate": 0.1085972850678733
+        },
+        "low": {
+          "hits": 57,
+          "requests": 185,
+          "hit_rate": 0.3081081081081081
+        },
+        "transient": {
+          "hits": 0,
+          "requests": 16,
+          "hit_rate": 0.0
+        }
+      },
+      "max_cache_size": 8
+    }
+  },
+  "primary_low_group_hit_rate": {
+    "none": 0.0,
+    "lru": 0.13513513513513514,
+    "lfu": 0.016216216216216217,
+    "low_frequency": 0.3081081081081081
+  },
+  "primary_differences": {
+    "low_frequency_minus_lru": 0.17297297297297298,
+    "low_frequency_minus_lfu": 0.2918918918918919
+  },
+  "primary_direction_supported": true,
+  "replicates": {
+    "n_seeds": 20,
+    "summary": {
+      "none": {
+        "overall_hit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "low_hit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "lru": {
+        "overall_hit_rate": {
+          "mean": 0.5798740053050397,
+          "std": 0.009232105398126068,
+          "min": 0.5603448275862069,
+          "max": 0.6024535809018567
+        },
+        "low_hit_rate": {
+          "mean": 0.09068128933585565,
+          "std": 0.026572749987863638,
+          "min": 0.04790419161676647,
+          "max": 0.15384615384615385
+        }
+      },
+      "lfu": {
+        "overall_hit_rate": {
+          "mean": 0.7053050397877985,
+          "std": 0.008721860934689464,
+          "min": 0.6840185676392573,
+          "max": 0.7211538461538461
+        },
+        "low_hit_rate": {
+          "mean": 0.003034708937612749,
+          "std": 0.0058598121424694475,
+          "min": 0.0,
+          "max": 0.016666666666666666
+        }
+      },
+      "low_frequency": {
+        "overall_hit_rate": {
+          "mean": 0.06021220159151194,
+          "std": 0.004113811651719215,
+          "min": 0.05072944297082228,
+          "max": 0.06697612732095491
+        },
+        "low_hit_rate": {
+          "mean": 0.3890124776335427,
+          "std": 0.043037298527882545,
+          "min": 0.3081081081081081,
+          "max": 0.4702702702702703
+        }
+      }
+    }
+  },
+  "scope": "Synthetic identity-access trace with real frozen prototypes; hit counts only. No recognition execution, latency or human UX measurement."
+}

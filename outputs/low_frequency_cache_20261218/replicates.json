@@ -1,0 +1,422 @@
+[
+  {
+    "seed": 20261218,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5726127320954907,
+        "low_hit_rate": 0.13513513513513514
+      },
+      "lfu": {
+        "overall_hit_rate": 0.705238726790451,
+        "low_hit_rate": 0.016216216216216217
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.05072944297082228,
+        "low_hit_rate": 0.3081081081081081
+      }
+    }
+  },
+  {
+    "seed": 20261219,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5772546419098143,
+        "low_hit_rate": 0.08888888888888889
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7049071618037135,
+        "low_hit_rate": 0.016666666666666666
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0606763925729443,
+        "low_hit_rate": 0.35555555555555557
+      }
+    }
+  },
+  {
+    "seed": 20261220,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5848806366047745,
+        "low_hit_rate": 0.07947019867549669
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7155172413793104,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.05736074270557029,
+        "low_hit_rate": 0.40397350993377484
+      }
+    }
+  },
+  {
+    "seed": 20261221,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5842175066312998,
+        "low_hit_rate": 0.08125
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7005968169761273,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0616710875331565,
+        "low_hit_rate": 0.41875
+      }
+    }
+  },
+  {
+    "seed": 20261222,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5822281167108754,
+        "low_hit_rate": 0.08176100628930817
+      },
+      "lfu": {
+        "overall_hit_rate": 0.696949602122016,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.058687002652519894,
+        "low_hit_rate": 0.4276729559748428
+      }
+    }
+  },
+  {
+    "seed": 20261223,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.583554376657825,
+        "low_hit_rate": 0.10588235294117647
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7049071618037135,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.06399204244031831,
+        "low_hit_rate": 0.4294117647058823
+      }
+    }
+  },
+  {
+    "seed": 20261224,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5812334217506632,
+        "low_hit_rate": 0.15384615384615385
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7092175066312998,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.058355437665782495,
+        "low_hit_rate": 0.38461538461538464
+      }
+    }
+  },
+  {
+    "seed": 20261225,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5742705570291777,
+        "low_hit_rate": 0.04790419161676647
+      },
+      "lfu": {
+        "overall_hit_rate": 0.6999336870026526,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.06001326259946949,
+        "low_hit_rate": 0.3532934131736527
+      }
+    }
+  },
+  {
+    "seed": 20261226,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5911803713527851,
+        "low_hit_rate": 0.07784431137724551
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7158488063660478,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0610079575596817,
+        "low_hit_rate": 0.3413173652694611
+      }
+    }
+  },
+  {
+    "seed": 20261227,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5878647214854111,
+        "low_hit_rate": 0.10526315789473684
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7045755968169761,
+        "low_hit_rate": 0.005847953216374269
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0636604774535809,
+        "low_hit_rate": 0.4444444444444444
+      }
+    }
+  },
+  {
+    "seed": 20261228,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5603448275862069,
+        "low_hit_rate": 0.06321839080459771
+      },
+      "lfu": {
+        "overall_hit_rate": 0.6840185676392573,
+        "low_hit_rate": 0.005747126436781609
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.06465517241379311,
+        "low_hit_rate": 0.40804597701149425
+      }
+    }
+  },
+  {
+    "seed": 20261229,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5805702917771883,
+        "low_hit_rate": 0.06896551724137931
+      },
+      "lfu": {
+        "overall_hit_rate": 0.705238726790451,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.05238726790450928,
+        "low_hit_rate": 0.43448275862068964
+      }
+    }
+  },
+  {
+    "seed": 20261230,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5752652519893899,
+        "low_hit_rate": 0.0935672514619883
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7039124668435013,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.05702917771883289,
+        "low_hit_rate": 0.4152046783625731
+      }
+    }
+  },
+  {
+    "seed": 20261231,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5872015915119363,
+        "low_hit_rate": 0.0975609756097561
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7151856763925729,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0633289124668435,
+        "low_hit_rate": 0.4024390243902439
+      }
+    }
+  },
+  {
+    "seed": 20261232,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5656498673740054,
+        "low_hit_rate": 0.09595959595959595
+      },
+      "lfu": {
+        "overall_hit_rate": 0.6909814323607427,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0613395225464191,
+        "low_hit_rate": 0.3181818181818182
+      }
+    }
+  },
+  {
+    "seed": 20261233,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5775862068965517,
+        "low_hit_rate": 0.050955414012738856
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7122015915119363,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.06631299734748011,
+        "low_hit_rate": 0.3821656050955414
+      }
+    }
+  },
+  {
+    "seed": 20261234,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5749336870026526,
+        "low_hit_rate": 0.1358695652173913
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7088859416445623,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.0603448275862069,
+        "low_hit_rate": 0.3641304347826087
+      }
+    }
+  },
+  {
+    "seed": 20261235,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5855437665782494,
+        "low_hit_rate": 0.06857142857142857
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7102122015915119,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.06001326259946949,
+        "low_hit_rate": 0.38285714285714284
+      }
+    }
+  },
+  {
+    "seed": 20261236,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.6024535809018567,
+        "low_hit_rate": 0.08982035928143713
+      },
+      "lfu": {
+        "overall_hit_rate": 0.7211538461538461,
+        "low_hit_rate": 0.0
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.05570291777188329,
+        "low_hit_rate": 0.33532934131736525
+      }
+    }
+  },
+  {
+    "seed": 20261237,
+    "methods": {
+      "none": {
+        "overall_hit_rate": 0.0,
+        "low_hit_rate": 0.0
+      },
+      "lru": {
+        "overall_hit_rate": 0.5686339522546419,
+        "low_hit_rate": 0.0918918918918919
+      },
+      "lfu": {
+        "overall_hit_rate": 0.6966180371352785,
+        "low_hit_rate": 0.016216216216216217
+      },
+      "low_frequency": {
+        "overall_hit_rate": 0.06697612732095491,
+        "low_hit_rate": 0.4702702702702703
+      }
+    }
+  }
+]

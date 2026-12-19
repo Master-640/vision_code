@@ -1,4 +1,4 @@
-"""Compact, local identity vault.
+"""Compact, local identity vault with an in-process gallery snapshot cache.
 
 The vault keeps one L2-normalised prototype per identity plus its observation
 count. Raw embeddings and source images are not retained. New observations are
@@ -31,6 +31,8 @@ class FaceRegistry:
     def __init__(self, path: Path = DB_PATH) -> None:
         self.path = Path(path)
         self._conn = sqlite3.connect(str(self.path))
+        self._snapshot: tuple[tuple[str, ...], np.ndarray] | None = None
+        self._snapshot_data_version: int | None = None
         self._conn.execute(
             """
             CREATE TABLE IF NOT EXISTS identity_profiles (
@@ -84,6 +86,7 @@ class FaceRegistry:
             """,
             (name, prototype.astype(np.float32).tobytes(), count, self._now()),
         )
+        self._snapshot = None
 
     def enroll(self, name: str, embedding: np.ndarray, source: str = "") -> None:
         """Add an observation to an identity prototype.
@@ -100,14 +103,6 @@ class FaceRegistry:
     def names(self) -> list[str]:
         return [r[0] for r in self._conn.execute(
             "SELECT name FROM identity_profiles ORDER BY name")]
-
-    def all_embeddings(self) -> tuple[list[str], np.ndarray]:
-        rows = self._conn.execute(
-            "SELECT name, embedding FROM identity_profiles ORDER BY name").fetchall()
-        if not rows:
-            return [], np.zeros((0, 512), dtype=np.float32)
-        names = [r[0] for r in rows]
-        return names, np.stack([np.frombuffer(r[1], dtype=np.float32) for r in rows])
 
     def profile(self, name: str) -> tuple[np.ndarray, int] | None:
         row = self._conn.execute(
@@ -128,7 +123,28 @@ class FaceRegistry:
     def remove(self, name: str) -> bool:
         cur = self._conn.execute("DELETE FROM identity_profiles WHERE name=?", (name,))
         self._conn.commit()
+        if cur.rowcount > 0:
+            self._snapshot = None
         return cur.rowcount > 0
+
+    def _read_embeddings(self) -> tuple[list[str], np.ndarray]:
+        rows = self._conn.execute(
+            "SELECT name, embedding FROM identity_profiles ORDER BY name").fetchall()
+        if not rows:
+            return [], np.zeros((0, 512), dtype=np.float32)
+        names = [r[0] for r in rows]
+        return names, np.stack([np.frombuffer(r[1], dtype=np.float32) for r in rows])
+
+    def all_embeddings(self) -> tuple[list[str], np.ndarray]:
+        """Return a name-ordered gallery; the returned matrix is a read-only snapshot."""
+        data_version = int(self._conn.execute("PRAGMA data_version").fetchone()[0])
+        if self._snapshot is None or data_version != self._snapshot_data_version:
+            names, matrix = self._read_embeddings()
+            matrix.setflags(write=False)
+            self._snapshot = (tuple(names), matrix)
+            self._snapshot_data_version = data_version
+        names, matrix = self._snapshot
+        return list(names), matrix
 
     def close(self) -> None:
         self._conn.close()

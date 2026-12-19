@@ -1,0 +1,16 @@
+load_mw,band,first_infeasible_q_mAh,supported_through_q_mAh
+10.0,lower,,205
+20.0,lower,,205
+46.0,lower,194,205
+182.0,lower,4,205
+1000.0,lower,1,205
+10.0,nominal,,205
+20.0,nominal,,205
+46.0,nominal,194,205
+182.0,nominal,4,205
+1000.0,nominal,1,205
+10.0,upper,,205
+20.0,upper,,205
+46.0,upper,195,205
+182.0,upper,5,205
+1000.0,upper,1,205

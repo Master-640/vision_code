@@ -1,0 +1,2029 @@
+{
+  "S1_authorized_arrival": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "one authorized outcome": true,
+      "exactly one unlock and one light command": true,
+      "one unlock actuation and one light actuation": true,
+      "zero alarm actuation": true,
+      "both commands acknowledged": true,
+      "final lock auto-relocked": true,
+      "final light on": true,
+      "final siren off": true,
+      "disarmed after authorized decision": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s1:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s1:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1
+      },
+      "commands": [
+        {
+          "command_id": "s1:arrival:unlock",
+          "event_id": "s1:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        },
+        {
+          "command_id": "s1:arrival:light_on",
+          "event_id": "s1:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 10
+    },
+    "evidence": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s1:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s1:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1
+      },
+      "commands": [
+        {
+          "command_id": "s1:arrival:unlock",
+          "event_id": "s1:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        },
+        {
+          "command_id": "s1:arrival:light_on",
+          "event_id": "s1:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 10,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s1:arrival",
+          "outcome": "authorized",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s1:arrival:unlock",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s1:arrival:light_on",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s1:arrival:unlock",
+          "target": "door_lock",
+          "value": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s1:arrival:unlock",
+          "target": "door_lock",
+          "status": "applied",
+          "state_after": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s1:arrival:light_on",
+          "target": "entry_light",
+          "value": "on"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s1:arrival:light_on",
+          "target": "entry_light",
+          "status": "applied",
+          "state_after": "on"
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s1:arrival:unlock",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s1:arrival:light_on",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 6,
+          "kind": "auto_relock",
+          "target": "door_lock",
+          "state": "locked"
+        }
+      ]
+    }
+  },
+  "S2_abstain_visitor": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "deferred_abstain outcome only": true,
+      "zero commands": true,
+      "zero actuations": true,
+      "still armed": true,
+      "locked_light_off_siren_off": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": true,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 0,
+        "commands_by_target": {
+          "door_lock": 0,
+          "entry_light": 0,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 0,
+        "light_commands": 0,
+        "siren_commands": 0,
+        "unlock_actuations": 0,
+        "light_actuations": 0,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "deferred_abstain": 1
+      },
+      "commands": [],
+      "trace_logged_events": 1
+    },
+    "evidence": {
+      "now": 20,
+      "armed": true,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 0,
+        "commands_by_target": {
+          "door_lock": 0,
+          "entry_light": 0,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 0,
+        "light_commands": 0,
+        "siren_commands": 0,
+        "unlock_actuations": 0,
+        "light_actuations": 0,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "deferred_abstain": 1
+      },
+      "commands": [],
+      "trace_logged_events": 1,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s2:visitor",
+          "outcome": "deferred_abstain",
+          "state": "abstain",
+          "identity": null,
+          "reason": "below_reliability_gate"
+        }
+      ]
+    }
+  },
+  "S3_identified_not_allowlisted": {
+    "initial_armed": true,
+    "allowlist": [
+      "Joe Biden"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "denied_not_allowlisted outcome only": true,
+      "zero commands": true,
+      "zero actuations": true,
+      "still armed": true,
+      "locked_light_off_siren_off": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": true,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 0,
+        "commands_by_target": {
+          "door_lock": 0,
+          "entry_light": 0,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 0,
+        "light_commands": 0,
+        "siren_commands": 0,
+        "unlock_actuations": 0,
+        "light_actuations": 0,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "denied_not_allowlisted": 1
+      },
+      "commands": [],
+      "trace_logged_events": 1
+    },
+    "evidence": {
+      "now": 20,
+      "armed": true,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 0,
+        "commands_by_target": {
+          "door_lock": 0,
+          "entry_light": 0,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 0,
+        "light_commands": 0,
+        "siren_commands": 0,
+        "unlock_actuations": 0,
+        "light_actuations": 0,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "denied_not_allowlisted": 1
+      },
+      "commands": [],
+      "trace_logged_events": 1,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s3:identified-outsider",
+          "outcome": "denied_not_allowlisted",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        }
+      ]
+    }
+  },
+  "S4_forced_entry_alarm": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "forced_entry_alarm outcome only": true,
+      "one siren command and no unlock/light command": true,
+      "one alarm actuation only": true,
+      "siren on and lock/light unchanged": true,
+      "still armed": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": true,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        },
+        "siren": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s4:forced-entry:siren_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 1,
+        "commands_by_target": {
+          "door_lock": 0,
+          "entry_light": 0,
+          "siren": 1
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 0,
+        "light_commands": 0,
+        "siren_commands": 1,
+        "unlock_actuations": 0,
+        "light_actuations": 0,
+        "siren_actuations": 1,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "forced_entry_alarm": 1
+      },
+      "commands": [
+        {
+          "command_id": "s4:forced-entry:siren_on",
+          "event_id": "s4:forced-entry",
+          "target": "siren",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 5
+    },
+    "evidence": {
+      "now": 20,
+      "armed": true,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        },
+        "siren": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s4:forced-entry:siren_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 1,
+        "commands_by_target": {
+          "door_lock": 0,
+          "entry_light": 0,
+          "siren": 1
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 0,
+        "light_commands": 0,
+        "siren_commands": 1,
+        "unlock_actuations": 0,
+        "light_actuations": 0,
+        "siren_actuations": 1,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "forced_entry_alarm": 1
+      },
+      "commands": [
+        {
+          "command_id": "s4:forced-entry:siren_on",
+          "event_id": "s4:forced-entry",
+          "target": "siren",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 5,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s4:forced-entry",
+          "outcome": "forced_entry_alarm",
+          "state": "door_opened"
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s4:forced-entry:siren_on",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s4:forced-entry:siren_on",
+          "target": "siren",
+          "value": "on"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s4:forced-entry:siren_on",
+          "target": "siren",
+          "status": "applied",
+          "state_after": "on"
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s4:forced-entry:siren_on",
+          "status": "applied",
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "S5_duplicate_event_and_delivery": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [
+        "s5:arrival:unlock"
+      ],
+      "drop_first_ack": [],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "one authorized and one duplicate event ignored": true,
+      "one unlock and one light command": true,
+      "duplicate delivery suppressed once": true,
+      "one unlock actuation and one light actuation": true,
+      "no retry needed and zero alarm": true,
+      "final lock relocked/light on": true,
+      "unlock command acknowledged": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s5:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s5:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 1,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 1,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1,
+        "duplicate_event_ignored": 1
+      },
+      "commands": [
+        {
+          "command_id": "s5:arrival:unlock",
+          "event_id": "s5:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 2,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 1,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        },
+        {
+          "command_id": "s5:arrival:light_on",
+          "event_id": "s5:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 13
+    },
+    "evidence": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s5:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s5:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 1,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 1,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1,
+        "duplicate_event_ignored": 1
+      },
+      "commands": [
+        {
+          "command_id": "s5:arrival:unlock",
+          "event_id": "s5:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 2,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 1,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        },
+        {
+          "command_id": "s5:arrival:light_on",
+          "event_id": "s5:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 13,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s5:arrival",
+          "outcome": "authorized",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s5:arrival:unlock",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s5:arrival:light_on",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s5:arrival:unlock",
+          "target": "door_lock",
+          "value": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s5:arrival:unlock",
+          "target": "door_lock",
+          "status": "applied",
+          "state_after": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s5:arrival:light_on",
+          "target": "entry_light",
+          "value": "on"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s5:arrival:light_on",
+          "target": "entry_light",
+          "status": "applied",
+          "state_after": "on"
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s5:arrival:unlock",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s5:arrival:light_on",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 3,
+          "kind": "delivery",
+          "command_id": "s5:arrival:unlock",
+          "target": "door_lock",
+          "status": "duplicate",
+          "state_after": "unlocked"
+        },
+        {
+          "time": 4,
+          "kind": "policy",
+          "event_id": "s5:arrival",
+          "outcome": "duplicate_event_ignored",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 4,
+          "kind": "ack_ignored_after_terminal",
+          "command_id": "s5:arrival:unlock",
+          "status": "duplicate"
+        },
+        {
+          "time": 6,
+          "kind": "auto_relock",
+          "target": "door_lock",
+          "state": "locked"
+        }
+      ]
+    }
+  },
+  "S6_ack_loss_retry": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [
+        "s6:arrival:unlock"
+      ],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "one authorized outcome": true,
+      "one ACK drop and exactly one retry": true,
+      "same command attempted twice": true,
+      "device suppresses retry duplicate": true,
+      "one unlock actuation only": true,
+      "final ACK success after duplicate detection": true,
+      "final lock relocked": true,
+      "zero alarm actuation": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s6:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s6:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 1,
+        "ack_drops": 1,
+        "duplicate_deliveries_suppressed": 1,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1
+      },
+      "commands": [
+        {
+          "command_id": "s6:arrival:unlock",
+          "event_id": "s6:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 2,
+          "retries": 1,
+          "deliveries": 2,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 1,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 1,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "duplicate",
+          "completed_at": 8
+        },
+        {
+          "command_id": "s6:arrival:light_on",
+          "event_id": "s6:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 14
+    },
+    "evidence": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s6:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s6:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 1,
+        "ack_drops": 1,
+        "duplicate_deliveries_suppressed": 1,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1
+      },
+      "commands": [
+        {
+          "command_id": "s6:arrival:unlock",
+          "event_id": "s6:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 2,
+          "retries": 1,
+          "deliveries": 2,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 1,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 1,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "duplicate",
+          "completed_at": 8
+        },
+        {
+          "command_id": "s6:arrival:light_on",
+          "event_id": "s6:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 14,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s6:arrival",
+          "outcome": "authorized",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s6:arrival:unlock",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s6:arrival:light_on",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s6:arrival:unlock",
+          "target": "door_lock",
+          "value": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s6:arrival:unlock",
+          "target": "door_lock",
+          "status": "applied",
+          "state_after": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "ack_dropped",
+          "command_id": "s6:arrival:unlock"
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s6:arrival:light_on",
+          "target": "entry_light",
+          "value": "on"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s6:arrival:light_on",
+          "target": "entry_light",
+          "status": "applied",
+          "state_after": "on"
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s6:arrival:light_on",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 6,
+          "kind": "ack_timeout_retry",
+          "command_id": "s6:arrival:unlock",
+          "attempt": 2
+        },
+        {
+          "time": 6,
+          "kind": "command_sent",
+          "command_id": "s6:arrival:unlock",
+          "attempt": 2,
+          "arrival": 7
+        },
+        {
+          "time": 6,
+          "kind": "auto_relock",
+          "target": "door_lock",
+          "state": "locked"
+        },
+        {
+          "time": 7,
+          "kind": "delivery",
+          "command_id": "s6:arrival:unlock",
+          "target": "door_lock",
+          "status": "duplicate",
+          "state_after": "locked"
+        },
+        {
+          "time": 8,
+          "kind": "command_ack",
+          "command_id": "s6:arrival:unlock",
+          "status": "duplicate",
+          "accepted": true
+        }
+      ]
+    }
+  },
+  "S7_expired_unlock_rejected": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [],
+      "delivery_delay": {
+        "s7:arrival:unlock": 3
+      }
+    },
+    "checks": {
+      "one authorized outcome": true,
+      "expired unlock rejected once": true,
+      "expired command terminal and not acknowledged": true,
+      "door never unlocks": true,
+      "light still on once": true,
+      "zero alarm actuation": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": [
+            {
+              "time": 4,
+              "command_id": "s7:arrival:unlock",
+              "reason": "expired"
+            }
+          ]
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s7:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 1,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 0,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1
+      },
+      "commands": [
+        {
+          "command_id": "s7:arrival:unlock",
+          "event_id": "s7:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 0,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 1,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": false,
+          "final_status": "rejected_expired",
+          "completed_at": 5
+        },
+        {
+          "command_id": "s7:arrival:light_on",
+          "event_id": "s7:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 8
+    },
+    "evidence": {
+      "now": 20,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [],
+          "rejections": [
+            {
+              "time": 4,
+              "command_id": "s7:arrival:unlock",
+              "reason": "expired"
+            }
+          ]
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s7:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 1,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 0,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 0,
+        "controller_restarts": 0
+      },
+      "policy_outcomes": {
+        "authorized": 1
+      },
+      "commands": [
+        {
+          "command_id": "s7:arrival:unlock",
+          "event_id": "s7:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 0,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 1,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": false,
+          "final_status": "rejected_expired",
+          "completed_at": 5
+        },
+        {
+          "command_id": "s7:arrival:light_on",
+          "event_id": "s7:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 8,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s7:arrival",
+          "outcome": "authorized",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s7:arrival:unlock",
+          "attempt": 1,
+          "arrival": 4
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s7:arrival:light_on",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s7:arrival:light_on",
+          "target": "entry_light",
+          "value": "on"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s7:arrival:light_on",
+          "target": "entry_light",
+          "status": "applied",
+          "state_after": "on"
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s7:arrival:light_on",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 4,
+          "kind": "delivery",
+          "command_id": "s7:arrival:unlock",
+          "target": "door_lock",
+          "status": "rejected_expired",
+          "state_after": "locked"
+        },
+        {
+          "time": 5,
+          "kind": "command_ack",
+          "command_id": "s7:arrival:unlock",
+          "status": "rejected_expired",
+          "accepted": false
+        }
+      ]
+    }
+  },
+  "S8_controller_restart_dedup": {
+    "initial_armed": true,
+    "allowlist": [
+      "Barack Obama"
+    ],
+    "faults": {
+      "duplicate_delivery": [],
+      "drop_first_ack": [],
+      "delivery_delay": {}
+    },
+    "checks": {
+      "pre-restart entry succeeded once": true,
+      "controller restart recorded once": true,
+      "same event ignored after restart": true,
+      "post-restart door event disarmed no action": true,
+      "no new unlock command after restart": true,
+      "one unlock actuation over whole trace": true,
+      "no siren command or actuation": true,
+      "persisted disarmed state": true,
+      "final states remain safe and unchanged": true
+    },
+    "passed": true,
+    "observed": {
+      "now": 30,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s8:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s8:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 1,
+        "controller_restarts": 1
+      },
+      "policy_outcomes": {
+        "authorized": 1,
+        "door_opened_disarmed_no_action": 1,
+        "duplicate_event_ignored": 1
+      },
+      "commands": [
+        {
+          "command_id": "s8:arrival:unlock",
+          "event_id": "s8:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        },
+        {
+          "command_id": "s8:arrival:light_on",
+          "event_id": "s8:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 13
+    },
+    "evidence": {
+      "now": 30,
+      "armed": false,
+      "devices": {
+        "door_lock": {
+          "state": "locked",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s8:arrival:unlock",
+              "from": "locked",
+              "to": "unlocked"
+            }
+          ],
+          "rejections": []
+        },
+        "entry_light": {
+          "state": "on",
+          "actuations": [
+            {
+              "time": 1,
+              "command_id": "s8:arrival:light_on",
+              "from": "off",
+              "to": "on"
+            }
+          ],
+          "rejections": []
+        },
+        "siren": {
+          "state": "off",
+          "actuations": [],
+          "rejections": []
+        }
+      },
+      "counts": {
+        "commands_emitted": 2,
+        "commands_by_target": {
+          "door_lock": 1,
+          "entry_light": 1,
+          "siren": 0
+        },
+        "retries": 0,
+        "ack_drops": 0,
+        "duplicate_deliveries_suppressed": 0,
+        "expired_rejections": 0,
+        "stale_rejections": 0,
+        "unlock_commands": 1,
+        "light_commands": 1,
+        "siren_commands": 0,
+        "unlock_actuations": 1,
+        "light_actuations": 1,
+        "siren_actuations": 0,
+        "controller_duplicate_events_ignored": 1,
+        "controller_restarts": 1
+      },
+      "policy_outcomes": {
+        "authorized": 1,
+        "door_opened_disarmed_no_action": 1,
+        "duplicate_event_ignored": 1
+      },
+      "commands": [
+        {
+          "command_id": "s8:arrival:unlock",
+          "event_id": "s8:arrival",
+          "target": "door_lock",
+          "value": "unlocked",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        },
+        {
+          "command_id": "s8:arrival:light_on",
+          "event_id": "s8:arrival",
+          "target": "entry_light",
+          "value": "on",
+          "issued_at": 0,
+          "expires_at": 3,
+          "attempts": 1,
+          "retries": 0,
+          "deliveries": 1,
+          "applied_deliveries": 1,
+          "duplicate_deliveries": 0,
+          "expired_rejections": 0,
+          "stale_rejections": 0,
+          "ack_drops": 0,
+          "terminal": true,
+          "acknowledged": true,
+          "final_status": "applied",
+          "completed_at": 2
+        }
+      ],
+      "trace_logged_events": 13,
+      "trace": [
+        {
+          "time": 0,
+          "kind": "policy",
+          "event_id": "s8:arrival",
+          "outcome": "authorized",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s8:arrival:unlock",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 0,
+          "kind": "command_sent",
+          "command_id": "s8:arrival:light_on",
+          "attempt": 1,
+          "arrival": 1
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s8:arrival:unlock",
+          "target": "door_lock",
+          "value": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s8:arrival:unlock",
+          "target": "door_lock",
+          "status": "applied",
+          "state_after": "unlocked"
+        },
+        {
+          "time": 1,
+          "kind": "actuation",
+          "command_id": "s8:arrival:light_on",
+          "target": "entry_light",
+          "value": "on"
+        },
+        {
+          "time": 1,
+          "kind": "delivery",
+          "command_id": "s8:arrival:light_on",
+          "target": "entry_light",
+          "status": "applied",
+          "state_after": "on"
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s8:arrival:unlock",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 2,
+          "kind": "command_ack",
+          "command_id": "s8:arrival:light_on",
+          "status": "applied",
+          "accepted": true
+        },
+        {
+          "time": 6,
+          "kind": "auto_relock",
+          "target": "door_lock",
+          "state": "locked"
+        },
+        {
+          "time": 12,
+          "kind": "controller_restart",
+          "armed": false,
+          "processed_count": 1
+        },
+        {
+          "time": 12,
+          "kind": "policy",
+          "event_id": "s8:arrival",
+          "outcome": "duplicate_event_ignored",
+          "state": "identified",
+          "identity": "Barack Obama",
+          "reason": "reliable_first_frame"
+        },
+        {
+          "time": 13,
+          "kind": "policy",
+          "event_id": "s8:door-after-restart",
+          "outcome": "door_opened_disarmed_no_action",
+          "state": "door_opened"
+        }
+      ]
+    }
+  }
+}

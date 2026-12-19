@@ -1,0 +1,99 @@
+benchmark gallery 3 ...
+  uncached 0.0359 ms cached 0.0283 ms CI [0.0074, 0.0078]
+benchmark gallery 153 ...
+  uncached 0.2711 ms cached 0.0469 ms CI [0.2231, 0.2256]
+benchmark gallery 1680 ...
+  uncached 8.8118 ms cached 0.4456 ms CI [8.3131, 8.4239]
+benchmark gallery 5749 ...
+  uncached 30.0859 ms cached 0.8502 ms CI [29.1409, 29.344]
+python.exe : [ WARN:0@333.970] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget 
+Targets are not supported by the new graph engine for now
+所在位置 行:1 字符: 181
++ ... ONUTF8='1'; & 'D:\code_in_vscode\vision_code\.venv\Scripts\python.exe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ WARN:0@333.97... engine for now:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[ WARN:0@334.271] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are n
+ot supported by the new graph engine for now
+{
+  "n_identities": 153,
+  "n_queries": 610,
+  "uncached": {
+    "median_of_query_medians_ms": 0.2711,
+    "p95_of_query_medians_ms": 0.3099,
+    "round_median_range_ms": [
+      0.2616,
+      0.336
+    ],
+    "median": 0.2712,
+    "p95": 0.6053,
+    "min": 0.2443,
+    "max": 6.3373
+  },
+  "cached": {
+    "median_of_query_medians_ms": 0.0469,
+    "p95_of_query_medians_ms": 0.0565,
+    "round_median_range_ms": [
+      0.044,
+      0.0595
+    ],
+    "median": 0.0468,
+    "p95": 0.1387,
+    "min": 0.0344,
+    "max": 1.2859
+  },
+  "paired_median_difference_ms": 0.2242,
+  "paired_median_difference_ci95_ms": [
+    0.2231,
+    0.2256
+  ],
+  "speedup": 5.78,
+  "median_reduction_pct": 82.7,
+  "correctness": {
+    "array_equal": true,
+    "read_only_snapshot": true,
+    "exact_evidence": 610,
+    "exact_decisions": 610,
+    "legacy": {
+      "legacy_csv": "outputs/quantization/per_query_fp32_test.csv",
+      "queries": 610,
+      "top1_mismatch": 0,
+      "max_abs_score_diff": 1.1920928955078125e-07
+    }
+  },
+  "memory": {
+    "matrix_nbytes": 313344,
+    "name_strings_nbytes": 8315,
+    "snapshot_tuple_nbytes": 1264
+  }
+}
+full pipeline {
+  "timed_segment": "in-memory BGR image -> observe -> identify(max_frames=1)",
+  "calibration": "outputs\\reliability\\calibration.json",
+  "enrolled_identities": 3,
+  "n_frames_per_round": 100,
+  "rounds": 6,
+  "uncached": {
+    "median": 34.0306,
+    "p95": 53.7344,
+    "min": 25.5157,
+    "max": 257.0186,
+    "round_median_range_ms": [
+      31.0855,
+      35.6715
+    ]
+  },
+  "cached": {
+    "median": 35.8417,
+    "p95": 57.2774,
+    "min": 25.8563,
+    "max": 145.5839,
+    "round_median_range_ms": [
+      33.0981,
+      39.1486
+    ]
+  },
+  "difference_of_medians_ms": -1.8111,
+  "median_reduction_pct": -5.32
+}

@@ -1,0 +1,180 @@
+{
+  "float_tolerance": 0.0001,
+  "checks": [
+    {
+      "name": "windows control platform is win32",
+      "passed": true
+    },
+    {
+      "name": "linux run platform is linux",
+      "passed": true
+    },
+    {
+      "name": "linux run is inside WSL with a distro",
+      "passed": true
+    },
+    {
+      "name": "both smoke runs passed their own checks",
+      "passed": true
+    },
+    {
+      "name": "same three enrolled identities",
+      "passed": true
+    },
+    {
+      "name": "health reports same identity count",
+      "passed": true
+    },
+    {
+      "name": "same query images by filename and sha256",
+      "passed": true
+    },
+    {
+      "name": "obama2.jpg: same HTTP status and categorical decision",
+      "passed": true
+    },
+    {
+      "name": "obama2.jpg: similarity/margin differ by less than 0.0001",
+      "passed": true
+    },
+    {
+      "name": "obama-240p.jpg: same HTTP status and categorical decision",
+      "passed": true
+    },
+    {
+      "name": "obama-240p.jpg: similarity/margin differ by less than 0.0001",
+      "passed": true
+    },
+    {
+      "name": "alex-lacamoire.png: same HTTP status and categorical decision",
+      "passed": true
+    },
+    {
+      "name": "alex-lacamoire.png: similarity/margin differ by less than 0.0001",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "queries": [
+    {
+      "image": "obama2.jpg",
+      "windows": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.5871460437774658,
+        "margin": 0.49383699893951416,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      },
+      "linux": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.5871460437774658,
+        "margin": 0.49383699893951416,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      },
+      "abs_similarity_diff": 0.0,
+      "abs_margin_diff": 0.0,
+      "categorical_match": true,
+      "windows_roundtrip_ms": 31.4233,
+      "linux_roundtrip_ms": 53.3584
+    },
+    {
+      "image": "obama-240p.jpg",
+      "windows": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.9123965501785278,
+        "margin": 0.8985517621040344,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      },
+      "linux": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.9123965501785278,
+        "margin": 0.8985517621040344,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      },
+      "abs_similarity_diff": 0.0,
+      "abs_margin_diff": 0.0,
+      "categorical_match": true,
+      "windows_roundtrip_ms": 9.4501,
+      "linux_roundtrip_ms": 15.971
+    },
+    {
+      "image": "alex-lacamoire.png",
+      "windows": {
+        "state": "abstain",
+        "identity": null,
+        "similarity": 0.00226774625480175,
+        "margin": 0.09878141433000565,
+        "frames_used": 1,
+        "reason": "below_reliability_gate"
+      },
+      "linux": {
+        "state": "abstain",
+        "identity": null,
+        "similarity": 0.00226774625480175,
+        "margin": 0.09878141433000565,
+        "frames_used": 1,
+        "reason": "below_reliability_gate"
+      },
+      "abs_similarity_diff": 0.0,
+      "abs_margin_diff": 0.0,
+      "categorical_match": true,
+      "windows_roundtrip_ms": 12.4591,
+      "linux_roundtrip_ms": 22.4289
+    }
+  ],
+  "runtime": {
+    "windows": {
+      "sys_platform": "win32",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.10",
+      "kernel": "11",
+      "executable": "D:\\code_in_vscode\\vision_code\\.venv\\Scripts\\python.exe",
+      "os_release": {},
+      "wsl_distro_name": null,
+      "wsl_interop": false
+    },
+    "linux": {
+      "sys_platform": "linux",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "python": "3.12.3",
+      "kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "executable": "/root/glassid/.venv/bin/python",
+      "os_release": {
+        "PRETTY_NAME": "Ubuntu 24.04 LTS",
+        "NAME": "Ubuntu",
+        "VERSION_ID": "24.04",
+        "VERSION": "24.04 LTS (Noble Numbat)",
+        "VERSION_CODENAME": "noble",
+        "ID": "ubuntu",
+        "ID_LIKE": "debian",
+        "HOME_URL": "https://www.ubuntu.com/",
+        "SUPPORT_URL": "https://help.ubuntu.com/",
+        "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+        "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+        "UBUNTU_CODENAME": "noble",
+        "LOGO": "ubuntu-logo"
+      },
+      "wsl_distro_name": "Ubuntu",
+      "wsl_interop": true
+    }
+  },
+  "versions": {
+    "windows": {
+      "numpy": "2.5.2",
+      "opencv": "5.0.0",
+      "onnxruntime": "1.29.0"
+    },
+    "linux": {
+      "numpy": "2.5.2",
+      "opencv": "5.0.0",
+      "onnxruntime": "1.29.0"
+    }
+  }
+}

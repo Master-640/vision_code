@@ -1,0 +1,857 @@
+{
+  "all_passed": true,
+  "checks_passed": 170,
+  "checks_total": 170,
+  "checks": [
+    {
+      "name": "prereg hash unchanged",
+      "passed": true,
+      "detail": "7739b2c7826138b657f61c3d60efd08deb222d5aef75928f8dd92273b83b81c4"
+    },
+    {
+      "name": "person-disjoint split",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixed split counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "parquet digest matches prior protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FP32 calibration reproduces prior results",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FP32 test reproduces prior results",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "channel energy shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "channel energy finite nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "hidden ranking is stable descending energy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output ranking is stable descending energy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "channel energy used calibration files only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all 13 preregistered structured candidates present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured CSV count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K56: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K48: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K40: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K32: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K24: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K16: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H512_K8: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K32: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H384_K16: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K32: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H256_K16: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: tar drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K16: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: hash and bytes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: dependent shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: parameter count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: infeasible threshold recorded as missing TAR",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: calibration gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_H128_K8: channel surgery reproduces saved model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selection follows frozen rule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "qualified list matches rule",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected not None",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected model deterministically reproduced from frozen ranking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "per-query CSV split sizes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected calibration threshold recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected calibration metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected test metrics recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected test top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected size reduction arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected embeddings order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected embeddings shapes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "FP32 embeddings unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected metrics recomputed from saved embeddings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "selected fidelity arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned INT8 config source hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned INT8 file hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned INT8 calibration recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned INT8 test recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned INT8 test recomputed from saved embeddings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned INT8 fidelity arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "five unstructured sparsities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S10: dense model file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S10: exact zero count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S10: zero fraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S10: dense file size unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S10: descriptive top1 counts valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S30: dense model file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S30: exact zero count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S30: zero fraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S30: dense file size unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S30: descriptive top1 counts valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S50: dense model file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S50: exact zero count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S50: zero fraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S50: dense file size unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S50: descriptive top1 counts valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S70: dense model file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S70: exact zero count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S70: zero fraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S70: dense file size unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S70: descriptive top1 counts valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S90: dense model file",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S90: exact zero count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S90: zero fraction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S90: dense file size unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unstructured_S90: descriptive top1 counts valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "latency CSV header and rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fp32: latency n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fp32: latency mean recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fp32: latency quantiles recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_fp32: latency n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_fp32: latency mean recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "structured_fp32: latency quantiles recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "original_int8: latency n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "original_int8: latency mean recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "original_int8: latency quantiles recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned_int8: latency n",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned_int8: latency mean recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pruned_int8: latency quantiles recomputed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "decision top1 drop arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "quality gate matches prereg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "size gate arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "latency gate arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "primary gates combine quality and efficiency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "recommendation follows primary gates",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

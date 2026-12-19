@@ -1,0 +1,143 @@
+{
+  "schema": "glassid.hardware_port.smoke.v1",
+  "finished": "2026-12-19T08:38:07+00:00",
+  "elapsed_s": 11.995,
+  "prereg_sha256": "9cee3c9fdb059cc357e0fe8f757e9bdc3e08db77499f4ec450b9278a7f574159",
+  "runtime": {
+    "platform_machine": "aarch64",
+    "uname_machine": "aarch64",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-aarch64-with-glibc2.39",
+    "sys_platform": "linux",
+    "python": "3.12.3",
+    "python_executable": "/opt/glassid-venv/bin/python",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "onnxruntime": "1.29.0",
+    "numpy_file": "/opt/glassid-venv/lib/python3.12/site-packages/numpy/__init__.py",
+    "opencv_file": "/opt/glassid-venv/lib/python3.12/site-packages/cv2/__init__.py",
+    "onnxruntime_file": "/opt/glassid-venv/lib/python3.12/site-packages/onnxruntime/__init__.py",
+    "os_release": {
+      "PRETTY_NAME": "Ubuntu 24.04.3 LTS",
+      "NAME": "Ubuntu",
+      "VERSION_ID": "24.04",
+      "VERSION": "24.04.3 LTS (Noble Numbat)",
+      "VERSION_CODENAME": "noble",
+      "ID": "ubuntu",
+      "ID_LIKE": "debian",
+      "HOME_URL": "https://www.ubuntu.com/",
+      "SUPPORT_URL": "https://help.ubuntu.com/",
+      "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+      "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+      "UBUNTU_CODENAME": "noble",
+      "LOGO": "ubuntu-logo"
+    },
+    "wsl_distro_name": "Ubuntu",
+    "cpu_count": 12
+  },
+  "code_sha256": {
+    "src/face_demo/hardware_port.py": "bc0cbe8f0dfae97bae30ca2b2a191ddf90d754e8ca7005a5c0bd17f73ef163c0",
+    "src/face_demo/engine.py": "e44cd1fd330c8556e54b726b9d3bcda5192295e3bc623ad3cc58b067aa64ac5d",
+    "src/face_demo/detector.py": "095ff3e1168a664cef6faabf8bb9c9079bd08b03f6b3e2b661b678e1874d3527",
+    "src/face_demo/embedder.py": "7d1c6b11f3942bc94f5b64210afca352fb20c1564cc5d09713e1b61664f6231d",
+    "scripts/hardware_port_smoke.py": "cc6a423c32cdd4264064f28206020d2ce2ab990ba06b35052b960e7d6632eeff"
+  },
+  "inputs": {
+    "models": {
+      "face_detection_yunet_2023mar.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "mobilefacenet.onnx": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f"
+    },
+    "calibration_sha256": "1643636dd7a294b331d69e719dca8614882886ad6d6a6d197796dbdb5fa4231e",
+    "images": {
+      "obama.jpg": "0930e3aa8cae5920329c0c8cbc6a2ab70f47b0e67b432875beaa95cbf7e741f6",
+      "biden.jpg": "3c17508bb91554c637a2eabddfae790e5bb1caba93130814fc2ac50be9760c4c",
+      "lin-manuel-miranda.png": "1f29c132951d7741431b32aaaf569d79a11bc690b04b843f12b7e306f080599a",
+      "obama2.jpg": "a7efcc907375274796f39646510704aa86672d59f6d5469d69af3c85590976a6",
+      "obama-240p.jpg": "c2ee0d1070d2bdb9da76da876e3312bc8a07d543b6664af5390b8c3612d8cf62",
+      "alex-lacamoire.png": "affd4bba70510b20286c5b392e6a73ef149f4dff02105a09e19ce80d7d138707"
+    },
+    "frames_manifest_sha256": "de660e6bb20b55f6051da3294d26da9f01976623e282450596fdaef6586b1a27"
+  },
+  "enrollments": [
+    {
+      "image": "obama.jpg",
+      "label": "Barack Obama",
+      "enrolled": true
+    },
+    {
+      "image": "biden.jpg",
+      "label": "Joe Biden",
+      "enrolled": true
+    },
+    {
+      "image": "lin-manuel-miranda.png",
+      "label": "Lin-Manuel Miranda",
+      "enrolled": true
+    }
+  ],
+  "records": [
+    {
+      "frame": {
+        "sequence": 0,
+        "timestamp_ns": 1000000000,
+        "source_id": "obama2.jpg",
+        "width": 626,
+        "height": 1200,
+        "exposure_us": null,
+        "gain": null
+      },
+      "faces": 1,
+      "decision": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.5871769189834595,
+        "margin": 0.49388810992240906,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      }
+    },
+    {
+      "frame": {
+        "sequence": 1,
+        "timestamp_ns": 1033000000,
+        "source_id": "obama-240p.jpg",
+        "width": 427,
+        "height": 240,
+        "exposure_us": null,
+        "gain": null
+      },
+      "faces": 1,
+      "decision": {
+        "state": "identified",
+        "identity": "Barack Obama",
+        "similarity": 0.9123931527137756,
+        "margin": 0.8985481262207031,
+        "frames_used": 1,
+        "reason": "reliable_first_frame"
+      }
+    },
+    {
+      "frame": {
+        "sequence": 2,
+        "timestamp_ns": 1066000000,
+        "source_id": "alex-lacamoire.png",
+        "width": 424,
+        "height": 394,
+        "exposure_us": null,
+        "gain": null
+      },
+      "faces": 1,
+      "decision": {
+        "state": "abstain",
+        "identity": null,
+        "similarity": 0.0022808685898780823,
+        "margin": 0.09879452735185623,
+        "frames_used": 1,
+        "reason": "below_reliability_gate"
+      }
+    }
+  ],
+  "checks": {
+    "all_enrollments": true,
+    "all_queries_have_one_face": true
+  }
+}

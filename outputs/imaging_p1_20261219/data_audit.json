@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "issues": [],
+  "n_conditions": 39,
+  "stored_images": 23790,
+  "stored_images_expected": 23790,
+  "equal_checks": 766,
+  "checked_groups": {
+    "clean": 1,
+    "resolution": 9,
+    "lowlight": 6,
+    "backlight": 12,
+    "motion": 11
+  },
+  "clean_exact_bytes_vs_lfw_decode": true,
+  "method": "all file hashes/shapes/keys; fixed 4 rows per condition recomputed from raw parquet; all 610 clean rows exact"
+}

@@ -1,0 +1,59 @@
+{
+  "status": "finished",
+  "average_power_budget_mw": {
+    "CR2032": {
+      "24": 29.375,
+      "1000": 0.705
+    },
+    "CR2450": {
+      "24": 77.5,
+      "1000": 1.86
+    }
+  },
+  "offload_event_energy_mj": {
+    "min": 4.39047619047619,
+    "max": 46.53973333333333
+  },
+  "max_events_per_day_zero_idle_phi1": {
+    "CR2032": {
+      "24": {
+        "offload_min": 578069,
+        "offload_max": 54534
+      },
+      "1000": {
+        "offload_min": 13873,
+        "offload_max": 1308
+      }
+    },
+    "CR2450": {
+      "24": {
+        "offload_min": 1525119,
+        "offload_max": 143877
+      },
+      "1000": {
+        "offload_min": 36602,
+        "offload_max": 3453
+      }
+    }
+  },
+  "simulation_validation": [
+    {
+      "battery": "CR2032",
+      "idle_mw": 0.2,
+      "event_j": 0.02,
+      "events_per_day": 100,
+      "predicted_runtime_days": 131.63888888888889,
+      "simulated_runtime_days": 131.63888888890344,
+      "relative_error": 1.105441967126412e-13
+    },
+    {
+      "battery": "CR2450",
+      "idle_mw": 0.5,
+      "event_j": 0.01,
+      "events_per_day": 20,
+      "predicted_runtime_days": 154.28564814814814,
+      "simulated_runtime_days": 154.28564814814393,
+      "relative_error": 2.7247424967820376e-14
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "outputs\\identity_decision_extension_20261218\\results.json",
+    "sha256": "a6fb493527607edac4548615194382c9cc6e3941167583779447956de5e28a01"
+  },
+  {
+    "path": "outputs\\identity_decision_extension_20261218\\summary.json",
+    "sha256": "e1b101e768ba37f002994127dbe80570d7c6b1da46d2a80fe60f650a4f756076"
+  },
+  {
+    "path": "outputs\\identity_decision_extension_20261218\\audit.json",
+    "sha256": "eec5de6cb3e3261b4a366d8ca7dbe8da8e9385e58c54c1856172df6330913a85"
+  },
+  {
+    "path": "outputs\\reliability\\results.json",
+    "sha256": "84fdf99c0c69a520e167bcc608ba7fcff5069c2fb902289acfd97f805c28040c"
+  },
+  {
+    "path": "outputs\\expanded_lfw\\results.json",
+    "sha256": "fa873296f5f6bd61f8db4b355d22d2a8b524c26728f9ea44183955063d2cddc7"
+  },
+  {
+    "path": "outputs\\far_exploration_20261218_aligned\\results.json",
+    "sha256": "de4f8ec230cb3f83f4ef4bdded037832a2a4a1b57a22e67ee703071132440b95"
+  }
+]

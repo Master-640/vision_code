@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checked_items": 78773,
+  "independent_issue_count": 0,
+  "issues": [],
+  "dataset_manifest_sha256": "c9b23584fbcc053cfeb58c2a53756840ce429451fe9a23f3f3739c2f0f69d4d0",
+  "payloads_checked": 5490,
+  "conditions_checked": 9,
+  "queries_checked": 610,
+  "checks": [
+    "prereg/code/model hashes",
+    "query split",
+    "condition grid",
+    "offset/length/SHA",
+    "loopback receipt flags and sent/received hashes",
+    "independent full re-encode",
+    "PNG pixel exactness and JPEG decodability",
+    "BLE recomputation",
+    "old A2 anchors"
+  ],
+  "note": "HTTP was executed by compression_relay_data.py; this audit rechecks its persisted byte hashes and flags."
+}

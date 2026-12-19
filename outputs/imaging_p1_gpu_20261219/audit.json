@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checked_items": 24417,
+  "independent_issue_count": 0,
+  "issues": [],
+  "groups_checked": 39,
+  "per_query_rows_checked": 23790,
+  "metrics_recomputed": [
+    "closed_set_top1",
+    "far",
+    "tar",
+    "detected_n",
+    "TAR/FAR events",
+    "Wilson",
+    "delta vs clean",
+    "clean baseline"
+  ],
+  "note": "bootstrap intervals checked for ordering and point delta; draws are not re-seeded in this audit; GPU provider and clean anchors checked"
+}

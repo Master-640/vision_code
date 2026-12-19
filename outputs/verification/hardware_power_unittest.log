@@ -1,0 +1,90 @@
+python.exe : test_frame_rejects_oversize_payload (test_emergency_tools.MtlsFrameTests.test_frame_rejects_oversize_paylo
+ad) ... ok
+所在位置 行:1 字符: 160
++ ... NG='utf-8'; &.\.venv\Scripts\python.exe -X utf8 -m unittest discover  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_frame_reje...payload) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_length_prefixed_frames_preserve_payload (test_emergency_tools.MtlsFrameTests.test_length_prefixed_frames_preserve_
+payload) ... ok
+test_threshold_respects_calibration_far_and_maximises_correct (test_emergency_tools.QuantizationHelperTests.test_thresh
+old_respects_calibration_far_and_maximises_correct) ... ok
+test_folds_cover_every_identity_once_and_balance_roles (test_expanded_eval.ExpandedDesignTests.test_folds_cover_every_i
+dentity_once_and_balance_roles) ... ok
+test_gate_matches_bruteforce_grid (test_expanded_eval.ExpandedDesignTests.test_gate_matches_bruteforce_grid) ... ok
+test_gate_respects_calibration_budget (test_expanded_eval.ExpandedDesignTests.test_gate_respects_calibration_budget) ..
+. ok
+test_roles_are_balanced_and_order_invariant (test_expanded_eval.ExpandedDesignTests.test_roles_are_balanced_and_order_i
+nvariant) ... ok
+test_reliable_demo_path (test_glassid.EngineIntegrationTests.test_reliable_demo_path) ... [ WARN:0@1.046] global net_im
+pl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph e
+ngine for now
+ok
+test_legacy_rows_are_consolidated_not_replayed (test_glassid.RegistryTests.test_legacy_rows_are_consolidated_not_replay
+ed) ... ok
+test_running_prototype_equals_normalised_mean (test_glassid.RegistryTests.test_running_prototype_equals_normalised_mean
+) ... ok
+test_calibration_artifact_is_from_frozen_protocol (test_glassid.ResolverTests.test_calibration_artifact_is_from_frozen_
+protocol) ... ok
+test_confident_frame_is_immediate (test_glassid.ResolverTests.test_confident_frame_is_immediate) ... ok
+test_narrow_margin_defers_then_fuses (test_glassid.ResolverTests.test_narrow_margin_defers_then_fuses) ... ok
+test_unknown_stays_abstained_after_budget (test_glassid.ResolverTests.test_unknown_stays_abstained_after_budget) ... ok
+test_break_even_energy (test_hardware_power_simulation.HardwarePowerSimulationTests.test_break_even_energy) ... ok
+test_event_driven_simulation_matches_closed_form (test_hardware_power_simulation.HardwarePowerSimulationTests.test_even
+t_driven_simulation_matches_closed_form) ... ok
+test_event_envelope_known_boundaries_and_clamp (test_hardware_power_simulation.HardwarePowerSimulationTests.test_event_
+envelope_known_boundaries_and_clamp) ... ok
+test_fresh_cell_peak_screen (test_hardware_power_simulation.HardwarePowerSimulationTests.test_fresh_cell_peak_screen) .
+.. ok
+test_known_battery_energies_and_power_ceilings (test_hardware_power_simulation.HardwarePowerSimulationTests.test_known_
+battery_energies_and_power_ceilings) ... ok
+test_offload_event_extrema (test_hardware_power_simulation.HardwarePowerSimulationTests.test_offload_event_extrema) ...
+ ok
+test_accept_threshold_meets_crc_budget (test_multimodal_fusion.MultimodalFusionTest.test_accept_threshold_meets_crc_bud
+get) ... ok
+test_det_curve_is_monotone_in_far_and_tar (test_multimodal_fusion.MultimodalFusionTest.test_det_curve_is_monotone_in_fa
+r_and_tar) ... ok
+test_fit_logistic_handles_one_class_without_blowing_up (test_multimodal_fusion.MultimodalFusionTest.test_fit_logistic_h
+andles_one_class_without_blowing_up) ... ok
+test_fit_logistic_learns_a_monotone_signal (test_multimodal_fusion.MultimodalFusionTest.test_fit_logistic_learns_a_mono
+tone_signal) ... ok
+test_normalized_weights (test_multimodal_fusion.MultimodalFusionTest.test_normalized_weights) ... ok
+test_paired_cluster_bootstrap_beats_none (test_multimodal_fusion.MultimodalFusionTest.test_paired_cluster_bootstrap_bea
+ts_none) ... ok
+test_paired_cluster_bootstrap_identical_zero (test_multimodal_fusion.MultimodalFusionTest.test_paired_cluster_bootstrap
+_identical_zero) ... ok
+test_roc_auc (test_multimodal_fusion.MultimodalFusionTest.test_roc_auc) ... ok
+test_sigmoid_is_stable (test_multimodal_fusion.MultimodalFusionTest.test_sigmoid_is_stable) ... ok
+test_standardized_quality_bounds_and_monotonic_direction (test_multimodal_fusion.MultimodalFusionTest.test_standardized
+_quality_bounds_and_monotonic_direction) ... ok
+test_top1_scores (test_multimodal_fusion.MultimodalFusionTest.test_top1_scores) ... ok
+test_cohort_normalization_preserves_ranking_and_outputs_affine_scores (test_protocol_extension.ProtocolExtensionTests.t
+est_cohort_normalization_preserves_ranking_and_outputs_affine_scores) ... ok
+test_crc_rejects_a_loss_that_increases_with_threshold (test_protocol_extension.ProtocolExtensionTests.test_crc_rejects_
+a_loss_that_increases_with_threshold) ... ok
+test_crc_uses_the_bounded_loss_n_plus_one_formula (test_protocol_extension.ProtocolExtensionTests.test_crc_uses_the_bou
+nded_loss_n_plus_one_formula) ... ok
+test_empirical_threshold_counts_correct_known_accepts_and_resolves_ties_up (test_protocol_extension.ProtocolExtensionTe
+sts.test_empirical_threshold_counts_correct_known_accepts_and_resolves_ties_up) ... ok
+test_first_run_and_cached_quality_rows_agree_on_validity (test_protocol_extension.ProtocolExtensionTests.test_first_run
+_and_cached_quality_rows_agree_on_validity) ... ok
+test_fusion_skips_zero_weight_observations_and_abstains_when_none_valid (test_protocol_extension.ProtocolExtensionTests
+.test_fusion_skips_zero_weight_observations_and_abstains_when_none_valid) ... ok
+test_pose_proxy_is_zero_for_symmetric_landmarks (test_protocol_extension.ProtocolExtensionTests.test_pose_proxy_is_zero
+_for_symmetric_landmarks) ... ok
+test_quality_weight_penalizes_bad_pose_and_ignores_fallback (test_protocol_extension.ProtocolExtensionTests.test_qualit
+y_weight_penalizes_bad_pose_and_ignores_fallback) ... ok
+test_empty_registry_returns_empty_snapshot (test_registry_cache.RegistryCacheTests.test_empty_registry_returns_empty_sn
+apshot) ... ok
+test_enroll_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_enroll_invalidates_snapshot) ... ok
+test_external_commit_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_external_commit_invalidates_snap
+shot) ... ok
+test_remove_invalidates_snapshot (test_registry_cache.RegistryCacheTests.test_remove_invalidates_snapshot) ... ok
+test_second_read_reuses_readonly_snapshot (test_registry_cache.RegistryCacheTests.test_second_read_reuses_readonly_snap
+shot) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 1.889s
+
+OK

@@ -1,0 +1,9 @@
+python.exe : [ WARN:0@0.134] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Ta
+rgets are not supported by the new graph engine for now
+所在位置 行:1 字符: 228
++ ... g"; $text = & 'D:\code_in_vscode\vision_code\.venv\Scripts\python.exe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ WARN:0@0.134]... engine for now:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"primary_gate_passed": true, "curated": {"total": 8, "passed": 8, "all_passed": true, "checks_total": 54, "checks_passed": 54, "failed": []}, "randomized": {"trials": 256, "passed_trials": 256, "all_passed": true, "violation_counts": {}, "unlock_commands": 1792, "unlock_actuations": 1536, "expired_rejections": 384, "retries": 356, "duplicate_deliveries_suppressed": 679, "siren_actuations": 171}}
