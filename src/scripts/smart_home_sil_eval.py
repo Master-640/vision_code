@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from face_demo.config import IMAGES_DIR  # noqa: E402
 from face_demo.edge_http import serve  # noqa: E402
 from face_demo.engine import GlassIDEngine  # noqa: E402
+from face_demo.image_io import imread  # noqa: E402
 from face_demo.smart_home_sil import (  # noqa: E402
     ACK_TIMEOUT_TICKS,
     AUTO_RELOCK_TICKS,
@@ -83,7 +84,7 @@ def run_recognizer(out: Path) -> dict:
     enrollments = []
     try:
         for image_name, label in DOMAIN["enrolled"]:
-            image = cv2.imread(str(IMAGES_DIR / image_name))
+            image = imread(IMAGES_DIR / image_name)
             ok = bool(image is not None and engine.enroll_image(label, image))
             enrollments.append({"image": image_name, "label": label, "enrolled": ok})
             if not ok:

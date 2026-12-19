@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
 from face_demo.engine import GlassIDEngine  # noqa: E402
+from face_demo.image_io import imread  # noqa: E402
 from face_demo.registry import FaceRegistry  # noqa: E402
 from face_demo.resolver import ReliabilityCalibration, ReliabilityResolver  # noqa: E402
 
@@ -250,8 +251,6 @@ def _gallery_bench(path: Path, names: list[str], prototypes: np.ndarray,
 
 
 def _run_full_pipeline(calibration: ReliabilityCalibration) -> dict:
-    import cv2
-
     work = OUT / "tmp_pipeline"
     if work.exists():
         shutil.rmtree(work)
@@ -261,13 +260,13 @@ def _run_full_pipeline(calibration: ReliabilityCalibration) -> dict:
         ("biden.jpg", "Joe Biden"),
         ("lin-manuel-miranda.png", "Lin-Manuel Miranda"),
     ]
-    query = cv2.imread(str(ROOT / "assets" / "images" / "obama2.jpg"))
+    query = imread(ROOT / "assets" / "images" / "obama2.jpg")
     assert query is not None
 
     def make_engine(path: Path, uncached: bool) -> GlassIDEngine:
         engine = GlassIDEngine(path)
         for filename, identity in named_images:
-            image = cv2.imread(str(ROOT / "assets" / "images" / filename))
+            image = imread(ROOT / "assets" / "images" / filename)
             assert image is not None and engine.enroll_image(identity, image)
         if uncached:
             old = engine.registry

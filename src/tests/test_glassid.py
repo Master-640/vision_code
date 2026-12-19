@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
 from face_demo.config import IMAGES_DIR, MODELS_DIR, RELIABILITY_CALIBRATION  # noqa: E402
+from face_demo.image_io import imread, imwrite  # noqa: E402
 from face_demo.registry import FaceRegistry  # noqa: E402
 from face_demo.resolver import ReliabilityCalibration, ReliabilityResolver  # noqa: E402
 
@@ -104,7 +105,6 @@ class ResolverTests(unittest.TestCase):
                      (IMAGES_DIR / "obama.jpg").exists(), "local assets not downloaded")
 class EngineIntegrationTests(unittest.TestCase):
     def test_reliable_demo_path(self) -> None:
-        import cv2
         from face_demo.engine import GlassIDEngine
 
         tmp = ROOT / ".test_tmp" / self._testMethodName
@@ -114,8 +114,8 @@ class EngineIntegrationTests(unittest.TestCase):
         try:
             for img, name in (("obama.jpg", "Barack Obama"), ("biden.jpg", "Joe Biden"),
                               ("lin-manuel-miranda.png", "Lin-Manuel Miranda")):
-                self.assertTrue(engine.enroll_image(name, cv2.imread(str(IMAGES_DIR / img))))
-            obs = engine.observe(cv2.imread(str(IMAGES_DIR / "obama2.jpg")))
+                self.assertTrue(engine.enroll_image(name, imread(IMAGES_DIR / img)))
+            obs = engine.observe(imread(IMAGES_DIR / "obama2.jpg"))
             decision = engine.identify(obs, max_frames=1)
             self.assertEqual(decision.state, "identified")
             self.assertEqual(decision.identity, "Barack Obama")
@@ -123,6 +123,19 @@ class EngineIntegrationTests(unittest.TestCase):
             self.assertEqual(engine.registry.count_samples(), 3)
         finally:
             engine.close()
+
+
+class UnicodePathTests(unittest.TestCase):
+    def test_image_round_trip_in_chinese_path(self) -> None:
+        tmp = ROOT / ".test_tmp" / self._testMethodName
+        path = tmp / "中文目录" / "人物.png"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self.addCleanup(shutil.rmtree, tmp, True)
+        image = np.zeros((8, 8, 3), dtype=np.uint8)
+        image[:, :, 1] = 73
+        self.assertTrue(imwrite(path, image))
+        np.testing.assert_array_equal(imread(path), image)
+        self.assertIsNone(imread(path.with_name("缺失.png")))
 
 
 if __name__ == "__main__":

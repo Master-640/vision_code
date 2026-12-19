@@ -14,8 +14,9 @@ class FaceDetector:
                  top_k: int = 5000):
         if not DET_MODEL.exists():
             raise FileNotFoundError(f"检测模型缺失: {DET_MODEL}\n请先运行 src/scripts/download_assets.py")
+        # 按字节加载，避开 OpenCV 的 ONNX 路径接口在中文目录下读取失败。
         self._det = cv2.FaceDetectorYN_create(
-            str(DET_MODEL), "", (320, 320),
+            "onnx", DET_MODEL.read_bytes(), "", (320, 320),
             score_threshold, nms_threshold, top_k,
         )
 

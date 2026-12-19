@@ -30,6 +30,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from face_demo.engine import GlassIDEngine, Observation  # noqa: E402
 from face_demo.config import IMAGES_DIR  # noqa: E402
+from face_demo.image_io import imread  # noqa: E402
 
 WARMUP = 20
 LATENCY_FRAMES = 500
@@ -109,7 +110,7 @@ def disable_windows_power_throttling() -> dict:
 
 
 def load_benchmark_image() -> np.ndarray:
-    image = cv2.imread(str(IMAGES_DIR / QUERY))
+    image = imread(IMAGES_DIR / QUERY)
     if image is None:
         raise FileNotFoundError(IMAGES_DIR / QUERY)
     return image
@@ -128,7 +129,7 @@ def new_engine(out_dir: Path) -> GlassIDEngine:
         db.unlink()
     engine = GlassIDEngine(db)
     for name, filename in ENROLL:
-        image = cv2.imread(str(IMAGES_DIR / filename))
+        image = imread(IMAGES_DIR / filename)
         if image is None or not engine.enroll_image(name, image):
             engine.close()
             raise RuntimeError(f"enrollment failed: {filename}")

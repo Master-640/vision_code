@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from face_demo.config import IMAGES_DIR  # noqa: E402
 from face_demo.edge_http import serve  # noqa: E402
 from face_demo.engine import GlassIDEngine  # noqa: E402
+from face_demo.image_io import imread  # noqa: E402
 
 
 def call(url: str, data: bytes | None = None, content_type: str | None = None) -> tuple[int, dict, float]:
@@ -59,7 +60,7 @@ def main() -> None:
         enrollments = []
         for image_name, label in (("obama.jpg", "Barack Obama"), ("biden.jpg", "Joe Biden"),
                                   ("lin-manuel-miranda.png", "Lin-Manuel Miranda")):
-            ok = engine.enroll_image(label, cv2.imread(str(IMAGES_DIR / image_name)))
+            ok = engine.enroll_image(label, imread(IMAGES_DIR / image_name))
             if not ok:
                 raise RuntimeError(f"enrollment failed for {image_name}")
             enrollments.append({"image": image_name, "label": label, "enrolled": ok})

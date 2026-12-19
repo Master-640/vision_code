@@ -20,6 +20,7 @@ from face_demo.aligner import align_face  # noqa: E402
 from face_demo.config import IMAGES_DIR, OUTPUT_DIR  # noqa: E402
 from face_demo.detector import FaceDetector  # noqa: E402
 from face_demo.embedder import FaceEmbedder  # noqa: E402
+from face_demo.image_io import imread, imwrite  # noqa: E402
 from face_demo.matcher import FaceMatcher  # noqa: E402
 from face_demo.registry import FaceRegistry  # noqa: E402
 
@@ -49,7 +50,7 @@ def main() -> None:
         ("lin-manuel-miranda.png", "Lin-Manuel Miranda"),
     ]
     for img_name, person in enroll_plan:
-        img = cv2.imread(str(IMAGES_DIR / img_name))
+        img = imread(IMAGES_DIR / img_name)
         faces = det.detect(img)
         if not faces:
             print(f"[enroll] {img_name}: 未检测到人脸，跳过")
@@ -67,7 +68,7 @@ def main() -> None:
         ("alex-lacamoire.png", "期望 Unknown（未注册）"),
     ]
     for img_name, expect in tests:
-        img = cv2.imread(str(IMAGES_DIR / img_name))
+        img = imread(IMAGES_DIR / img_name)
         res = pipeline(det, emb, matcher, img)
         if not res:
             print(f"[test ] {img_name:20s} 未检测到人脸 ({expect})")
@@ -77,7 +78,7 @@ def main() -> None:
         print(f"[test ] {img_name:20s} -> {shown:20s} score={score:.3f}  ({expect})")
 
     # --- 3) 双人图标注 ---
-    img = cv2.imread(str(IMAGES_DIR / "two_people.jpg"))
+    img = imread(IMAGES_DIR / "two_people.jpg")
     res = pipeline(det, emb, matcher, img)
     for (x, y, w, h), name, score in res:
         label = f"{name if name is not None else 'UNKNOWN'} {score:.2f}"
@@ -85,7 +86,7 @@ def main() -> None:
         cv2.rectangle(img, (x, y), (x + w, y + h), color, 2)
         cv2.putText(img, label, (x, max(12, y - 6)),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.7, color, 2)
-    cv2.imwrite(str(OUTPUT_DIR / "demo_result.jpg"), img)
+    imwrite(OUTPUT_DIR / "demo_result.jpg", img)
     print(f"[visual] output/demo_result.jpg 已保存（{len(res)} 张脸标注）")
 
     # --- 4) 注册库内容 ---

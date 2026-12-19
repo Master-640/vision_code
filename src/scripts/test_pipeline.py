@@ -7,7 +7,6 @@
 import sys
 from pathlib import Path
 
-import cv2
 import numpy as np
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -17,6 +16,7 @@ from face_demo.aligner import align_face  # noqa: E402
 from face_demo.config import ALIGN_SIZE, IMAGES_DIR, OUTPUT_DIR  # noqa: E402
 from face_demo.detector import FaceDetector, draw_faces  # noqa: E402
 from face_demo.embedder import FaceEmbedder  # noqa: E402
+from face_demo.image_io import imread, imwrite  # noqa: E402
 
 
 def largest_face(detector, img):
@@ -33,10 +33,10 @@ def main() -> None:
 
     # --- 检测可视化 ---
     for name in ["obama.jpg", "two_people.jpg"]:
-        img = cv2.imread(str(IMAGES_DIR / name))
+        img = imread(IMAGES_DIR / name)
         faces = det.detect(img)
         out = draw_faces(img, faces)
-        cv2.imwrite(str(OUTPUT_DIR / f"detect_{name.replace('.', '_')}.jpg"), out)
+        imwrite(OUTPUT_DIR / f"detect_{name.replace('.', '_')}.jpg", out)
         print(f"[detect] {name}: {len(faces)} 张脸 -> output/detect_{name}")
 
     # --- 逐图取最大脸：对齐 + 特征 ---
@@ -44,7 +44,7 @@ def main() -> None:
                "lin-manuel-miranda.png", "alex-lacamoire.png"]
     feats: dict[str, np.ndarray] = {}
     for name in persons:
-        img = cv2.imread(str(IMAGES_DIR / name))
+        img = imread(IMAGES_DIR / name)
         f = largest_face(det, img)
         if f is None:
             print(f"[skip] {name}: 未检测到人脸")
@@ -53,7 +53,7 @@ def main() -> None:
         vec = emb.embed(aligned)
         feats[name] = vec
         # 对齐结果存成网格一角
-        cv2.imwrite(str(OUTPUT_DIR / f"aligned_{name.replace('.', '_')}.jpg"), aligned)
+        imwrite(OUTPUT_DIR / f"aligned_{name.replace('.', '_')}.jpg", aligned)
         print(f"[embed] {name}: score={f['score']:.2f} vec_norm={np.linalg.norm(vec):.3f}")
 
     # --- 相似度矩阵 ---

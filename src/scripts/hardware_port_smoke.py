@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from face_demo.config import DET_MODEL, EMB_MODEL, IMAGES_DIR, RELIABILITY_CALIBRATION  # noqa: E402
 from face_demo.engine import GlassIDEngine  # noqa: E402
+from face_demo.image_io import imread  # noqa: E402
 from face_demo.hardware_port import (  # noqa: E402
     HardwareBridge,
     HttpRelayPeer,
@@ -69,7 +70,7 @@ def main() -> None:
     try:
         enrollments = []
         for image_name, label in ENROLL:
-            enrolled = bool(engine.enroll_image(label, cv2.imread(str(IMAGES_DIR / image_name))))
+            enrolled = bool(engine.enroll_image(label, imread(IMAGES_DIR / image_name)))
             enrollments.append({"image": image_name, "label": label, "enrolled": enrolled})
         relay = HttpRelayPeer(args.relay_url) if args.relay_url else None
         records = HardwareBridge(engine, ReplayCameraSource(manifest), relay).run()

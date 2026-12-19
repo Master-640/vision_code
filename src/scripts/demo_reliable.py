@@ -9,17 +9,16 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-import cv2
-
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 from face_demo.config import DB_PATH, IMAGES_DIR  # noqa: E402
 from face_demo.engine import GlassIDEngine  # noqa: E402
+from face_demo.image_io import imread  # noqa: E402
 
 
 def load(name: str):
-    image = cv2.imread(str(IMAGES_DIR / name))
+    image = imread(IMAGES_DIR / name)
     if image is None:
         raise FileNotFoundError(IMAGES_DIR / name)
     return image
