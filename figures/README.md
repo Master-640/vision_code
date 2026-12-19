@@ -16,6 +16,12 @@
 身份决策扩展图在
 [`outputs/identity_decision_extension_20261218/`](../outputs/identity_decision_extension_20261218)。
 
+## 项目结构示意
+
+- [vision_code_folder_tree_20261219.png](vision_code_folder_tree_20261219.png)：
+  整理后的项目总目录树，展开 `src/` 的三个子目录和 `docs/` 的四章，并标出
+  仅本地 / NAS 保留的内容。
+
 ## 历史快照
 
 除当前任务树外，其余 `identity_decision_tree_*` 图和

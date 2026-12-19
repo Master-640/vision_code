@@ -12,6 +12,7 @@
 
 ## NAS
 
-文档和 slide 已按个人文件夹的形式上传至 NAS。NAS 保存汇报交付副本；代码以
-GitHub 为准，文档和 slide 的版本入口分别是仓库的 [`docs/`](../README.md) 与
+完整项目文件夹已归档到 NAS 的 `Z:\个人文件夹\刘睿涵\vision_code`。该副本保留
+`.git/`、`.venv/`、`assets/`、`data/` 和 `outputs/` 原始大件；GitHub 负责规范
+版本，文档和 slide 的版本入口分别是仓库的 [`docs/`](../README.md) 与
 [`slides/`](../../slides/README.md)。

@@ -45,12 +45,17 @@ vision_code/
 ├─ src/
 │  ├─ face_demo/       可复用实现：检测、对齐、嵌入、原型库、决策与仿真模块
 │  ├─ scripts/         可复现实验入口
-│  └─ tests/           98 项回归测试
+│  └─ tests/           99 项回归测试
 ├─ docs/               按 slide 四部分组织的文档与预注册
 ├─ figures/            主图、历史图与生成脚本
 ├─ outputs/            核心结果、审计与哈希；原始大件不入 Git
 └─ slides/             最终汇报稿及源文件
 ```
+
+![vision_code 文件夹结构示意](figures/vision_code_folder_tree_20261219.png)
+
+图中展开 `src/` 的三个子目录和 `docs/` 的四章；灰色虚线框表示仅保留在本地与
+NAS 完整副本中的内容，不进入 Git。颜色仅用于区分五个一级目录。
 
 ## 结果与边界
 
@@ -62,7 +67,9 @@ vision_code/
 
 ## 交付、许可与引用
 
-- 代码以 GitHub 仓库为准；文档和 slide 另按个人文件夹上传 NAS，见
+- 版本管理以 GitHub 仓库为准；完整项目目录（含 `data/`、`assets/`、原始
+  `outputs/` 大件与 `.venv/`）已归档到 NAS 的
+  `Z:\个人文件夹\刘睿涵\vision_code`，见
   [04 自定义章节](docs/04_自定义章节/README.md)。
 - 许可见 [LICENSE](LICENSE)；引用见 [CITATION.cff](CITATION.cff)。
 - 当前汇报稿：[slides/GlassID_工作汇报_20261219.pptx](slides/GlassID_工作汇报_20261219.pptx)。
